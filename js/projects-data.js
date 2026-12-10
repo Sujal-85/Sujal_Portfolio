@@ -370,7 +370,7 @@ window.PROJECTS = [
   {
     slug: 'delegra',
     name: 'Delegra',
-    logo: 'images/projects/delegra/logo.png',
+    logo: 'images/projects/delegra/logo-dark.svg',
     tagline: 'Orchestrate every agent — on the AI plans you already have.',
     kind: 'Own product',
     client: null,
@@ -631,7 +631,7 @@ window.PROFILE = {
   socials: [
     { label: 'GitHub', url: 'https://github.com/Sujal-85' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/sujal-khedekar/' },
-    { label: 'Play Store', url: 'https://play.google.com/store/apps/dev?id=7016254060856930064' },
+    { label: 'Play Store', url: 'https://play.google.com/store/apps/dev?id=9180043787061745803' },
     { label: 'WhatsApp', url: 'https://wa.me/919359742537' }
   ],
 

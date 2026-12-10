@@ -543,7 +543,41 @@
     });
   }
 
+  /* Project reel: tilted screenshot cards that drift sideways (Zoomcar-style) */
+  function initReel() {
+    var section = $('#reel');
+    var track = section && $('.reel__track', section);
+    if (!track) return;
+    var all = Array.isArray(window.PROJECTS) ? window.PROJECTS : [];
+    var list = all.filter(function (p) { return p && p.cover && p.featured; });
+    if (!list.length) { section.remove(); return; }
+    track.innerHTML = list.map(function (p, i) {
+      return '<a class="rcard" style="--r:' + ([-5, 4, -3, 6, -6, 3, -4, 5][i % 8]) + 'deg" href="project.html?p=' + encodeURIComponent(p.slug) + '" data-cursor="view">' +
+        '<img class="rcard__img" src="' + esc(p.cover) + '" alt="' + esc(p.name) + ' preview" loading="lazy" decoding="async">' +
+        '<span class="rcard__label">' + (p.logo ? '<img src="' + esc(p.logo) + '" alt="" width="22" height="22">' : '') + esc(p.name) + '</span></a>';
+    }).join('');
+    track.setAttribute('data-marquee', '');
+    track.setAttribute('data-speed', '42');
+    if (window.Core && typeof Core.initReveals === 'function') Core.initReveals(section);
+  }
+
+  /* Service tags: show the tool's logo next to its name */
+  function initTagIcons() {
+    if (!window.techIcon) return;
+    $$('.acc__tags .tag').forEach(function (t) {
+      if (t.querySelector('img')) return;
+      var ic = window.techIcon(t.textContent);
+      if (!ic) return;
+      var img = doc.createElement('img');
+      img.src = ic; img.alt = ''; img.width = 16; img.height = 16; img.className = 'tag__icon';
+      t.insertBefore(img, t.firstChild);
+      t.classList.add('tag--icon');
+    });
+  }
+
   function boot() {
+    safe('reel', initReel);
+    safe('tags', initTagIcons);
     safe('about', initAboutFill);
     safe('hero', initHero);
     safe('work', initWork);
