@@ -569,8 +569,11 @@
       var ic = window.techIcon(t.textContent);
       if (!ic) return;
       var img = doc.createElement('img');
-      img.src = ic; img.alt = ''; img.width = 16; img.height = 16; img.className = 'tag__icon';
-      t.insertBefore(img, t.firstChild);
+      var label = t.textContent.trim();
+      img.src = ic; img.alt = label; img.width = 32; img.height = 32; img.className = 'tag__icon';
+      t.textContent = '';
+      t.appendChild(img);
+      t.title = label;
       t.classList.add('tag--icon');
     });
   }
