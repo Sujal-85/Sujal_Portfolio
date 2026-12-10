@@ -1,11 +1,10 @@
 {
-  "name": "clark-backend",
+  "name": "portfolio-contact-api",
   "version": "1.0.0",
-  "description": "Backend for Clark Portfolio Contact Form",
+  "description": "Nodemailer contact API for portfolio.creoai.in",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -13,7 +12,7 @@
     "express": "^4.19.2",
     "nodemailer": "^6.9.13"
   },
-  "devDependencies": {
-    "nodemon": "^3.1.0"
+  "engines": {
+    "node": ">=18"
   }
 }

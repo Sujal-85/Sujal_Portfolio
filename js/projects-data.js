@@ -342,8 +342,8 @@ window.PROJECTS = [
     categories: ['web', 'ai'],
     color: '#3A2E1F',
     textOnColor: '#F2EFE9',
-    featured: true,
-    order: 8,
+    featured: false,
+    order: 10,
     metrics: [],
     summary: 'CoachIQ is a proof of concept I am building at Dynamisch LLP, where I work as a Junior Software Engineer. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
     problem: 'Coaching depends on time and attention, which are hard to scale. The team wanted to know quickly whether AI could help — without committing to a full build first.',
@@ -430,8 +430,8 @@ window.PROJECTS = [
     categories: ['mobile', 'ai'],
     color: '#14304A',
     textOnColor: '#F2EFE9',
-    featured: true,
-    order: 9,
+    featured: false,
+    order: 11,
     metrics: [
       { value: 3, suffix: '', label: 'Published packages' },
       { value: 160, suffix: '/160', label: 'pub.dev points each' },
@@ -478,7 +478,7 @@ window.PROJECTS = [
     color: '#5B3A22',
     textOnColor: '#F2EFE9',
     featured: false,
-    order: 10,
+    order: 12,
     metrics: [
       { value: 60, suffix: '%+', label: 'Less manual work' }
     ],
@@ -526,7 +526,7 @@ window.PROJECTS = [
     color: '#2F3034',
     textOnColor: '#F2EFE9',
     featured: false,
-    order: 11,
+    order: 13,
     metrics: [],
     summary: 'WebTestPro is an AI web-testing platform that checks a website for performance, SEO, accessibility and security issues. I built it as a college project — from the interface to the automated testing pipeline.',
     problem: 'Testing a website properly takes many tools and a lot of time. Reports are long and technical, and teams often do not know what to fix first.',
@@ -573,8 +573,8 @@ window.PROJECTS = [
     categories: ['web', 'automation'],
     color: '#D9C9A6',
     textOnColor: '#16302F',
-    featured: false,
-    order: 12,
+    featured: true,
+    order: 9,
     metrics: [
       { value: 3, suffix: '', label: 'Automated flows — booking, payment, feedback' }
     ],
@@ -704,7 +704,8 @@ window.PROFILE = {
       name: 'Shamang Events LLP',
       role: 'Events company · Flowza client',
       project: 'whatsapp-crm',
-      photo: 'images/testimonials/shamang_events.jpg'
+      photo: 'images/testimonials/shamang_events.jpg',
+      logo: true
     },
     {
       quote: 'Sujal digitized our organic waste management with incredible efficiency. His integration of WhatsApp API and automated workflows completely transformed how we handle customer service.',

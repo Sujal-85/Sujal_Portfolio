@@ -1,0 +1,106 @@
+/* =========================================================================
+   v3 Typography — Poppins (Google Fonts), cleaner & more product-like.
+   Loaded last on every page so it overrides the older serif styles.
+   ========================================================================= */
+:root {
+  --font-serif: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --w-serif: var(--font-serif);
+  --fs-hero: clamp(2.4rem, 5.4vw, 5.25rem);
+  --fs-h1: clamp(1.9rem, 3.6vw, 3.4rem);
+  --fs-h2: clamp(1.5rem, 2.5vw, 2.35rem);
+  --fs-h3: clamp(1.1rem, 1.3vw, 1.3rem);
+  --fs-body: 1rem;
+  --section-y: clamp(56px, 6.5vw, 104px);
+}
+body { font-family: var(--font-sans); font-weight: 400; letter-spacing: -0.005em; }
+
+/* No italics anywhere — emphasis is a lighter weight instead */
+em, i, .italic, [class*="__name"], [class*="__title"], [class*="__text"] { font-style: normal !important; }
+
+/* Display & heading styles */
+.display, .h1, .h2, .h3,
+.hero__title, .work-hero__title, .case-hero__title, .case-404__title, .case-next__name,
+.contact__title, .footer__big, .footer__headline, .band__title,
+.about__statement, .quote__text, .marquee__item, .roles,
+.work-row__name, .wcard__name, .wrow__name, .tcover__name, .cover__name,
+.acc__title, .exp__role, .process__title, .case-section__title, .case-hero__tagline,
+.stats__num, .case-metric__value, .intro__name--serif, .intro__counter, .nav__logo, .menu__link, .menu__links a {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.display, .hero__title, .work-hero__title, .case-hero__title, .case-404__title,
+.case-next__name, .contact__title, .footer__big, .footer__headline, .band__title { line-height: 1.02; }
+.h1, .h2, .work-row__name, .wcard__name, .wrow__name, .tcover__name, .cover__name,
+.acc__title, .exp__role, .process__title, .case-section__title, .marquee__item { line-height: 1.1; }
+.about__statement, .quote__text, .case-hero__tagline, .roles { line-height: 1.3; font-weight: 500; letter-spacing: -0.02em; }
+.stats__num, .case-metric__value { line-height: 1; }
+.intro__counter { line-height: .9; font-weight: 600; }
+
+/* Emphasis inside headings: light weight + accent, no italics */
+.display em, .h1 em, .h2 em, .hero__title em, .work-hero__title em, .case-hero__title em,
+.contact__title em, .footer__big em, .footer__headline em, .band__title em,
+.about__statement em, .case-section__title em, .case-404__title em { font-weight: 300; color: var(--accent); }
+.case-next__name em { font-weight: 600; color: inherit; }
+
+/* Hover states that used to switch to italic */
+.work-row__link:hover .work-row__name, .work-row__link:focus-visible .work-row__name,
+.wcard__link:hover .wcard__name, .wrow:hover .wrow__name,
+.menu__links a:hover, .menu ul a:hover, .menu__link:hover, .acc__item.is-open .acc__title { color: var(--accent); }
+
+/* Size tuning for a wider typeface */
+.hero__title { font-size: clamp(2.6rem, 6.2vw, 6rem); }
+.contact__title { font-size: clamp(2.4rem, 6.5vw, 6rem); }
+.footer__big, .footer__headline { font-size: clamp(2.2rem, 6vw, 5.75rem); }
+.band__title { font-size: clamp(1.9rem, 4.2vw, 4rem); }
+.marquee__item { font-size: clamp(1.9rem, 4.2vw, 4.2rem); font-weight: 500; }
+.work-row__name { font-size: clamp(1.5rem, 2.6vw, 2.5rem); }
+.wcard__name { font-size: clamp(1.5rem, 2.4vw, 2.35rem); }
+.stats__num { font-size: clamp(2rem, 3.4vw, 3.25rem); }
+.case-metric__value { font-size: clamp(2.4rem, 5vw, 4.75rem); }
+.about__statement { font-size: clamp(1.3rem, 2.2vw, 2.15rem); }
+.quote__text { font-size: clamp(1.25rem, 2.1vw, 2.05rem); max-width: 26em; }
+.roles { font-size: clamp(1.25rem, 2vw, 1.9rem); }
+.exp__role { font-size: clamp(1.2rem, 1.8vw, 1.75rem); }
+.acc__title { font-size: clamp(1.2rem, 2vw, 1.85rem); }
+.process__title { font-size: clamp(1.3rem, 2.2vw, 2rem); }
+.case-hero__tagline { font-size: clamp(1.1rem, 1.6vw, 1.45rem); }
+.cover__name { font-size: 11cqw; }
+.tcover__name { font-size: 13cqi; }
+.intro__counter, .intro [data-intro-counter] { font-size: clamp(4.5rem, 18vw, 15rem); }
+.intro__name--serif { font-size: clamp(1.4rem, 3vw, 2.4rem); }
+.menu__link, .menu__links a, .menu ul a { font-size: clamp(2.2rem, 8vw, 4.5rem); }
+.nav__logo { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.03em; }
+.footer__email { font-weight: 500; letter-spacing: -0.02em; }
+
+/* Footer: the email gets two columns so it never collides with the phone */
+.footer__col:has(.footer__email) { grid-column: span 2; }
+.footer__email { font-size: clamp(1.05rem, 1.6vw, 1.5rem) !important; overflow-wrap: anywhere; }
+@media (max-width: 899px) { .footer__col:has(.footer__email) { grid-column: 1 / -1; } }
+
+/* Catch-all: the new type system has no italics */
+body *:not(code):not(pre) { font-style: normal !important; }
+
+/* Tighter rhythm between sections */
+:root { --section-y: clamp(48px, 5.5vw, 88px); }
+.quotes__controls { margin-top: clamp(28px, 3vw, 40px); }
+.quote__by { margin-top: clamp(24px, 3vw, 36px); }
+.about__grid { margin-top: clamp(40px, 5vw, 80px); }
+.work__head, .services__head, .case-hero__sub, .work-controls { margin-bottom: clamp(32px, 4vw, 64px); }
+.exp { margin-top: clamp(32px, 4vw, 64px); }
+.quotes.is-slider .quotes__controls { margin-top: clamp(28px, 3.5vw, 48px); }
+.contact__grid { margin-top: clamp(36px, 5vw, 72px); }
+.band { padding-block: clamp(72px, 9vw, 140px); }
+.work-hero { padding-top: clamp(112px, 12vw, 170px); }
+.case-hero { padding-top: clamp(108px, 11vw, 160px); }
+.case-hero__top { margin-bottom: clamp(32px, 4vw, 64px); }
+.case-section { padding-block: clamp(56px, 7vw, 104px); }
+.case-section--tight { padding-block: clamp(40px, 5vw, 72px); }
+.wcard--b, .wcard--d { margin-top: clamp(48px, 8vw, 140px); }
+.gallery__item--sm:nth-of-type(3n) { margin-top: clamp(0px, 4vw, 64px); }
+.feature__n { margin-bottom: clamp(18px, 2.5vw, 32px); }
+.case-overview__summary, .case-outcome__text {
+  font-family: var(--font-sans); font-weight: 400; letter-spacing: -0.02em; line-height: 1.35;
+  font-size: clamp(1.3rem, 2.3vw, 2.1rem);
+}

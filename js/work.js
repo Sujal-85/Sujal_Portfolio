@@ -396,7 +396,7 @@
     ];
     var links = arr(p.links).filter(function (l) { return l && l.url; });
     html += '' +
-      '<section class="case-hero case-hero--photo' + (isLight(p.color) ? ' case-hero--light' : '') + '" style="--c:' + c + ';--t:' + t + '" data-case-hero' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '>' +
+      '<section class="case-hero case-hero--photo" style="--c:#0E0E0E;--t:#F2EFE9" data-case-hero>' +
         '<div class="container">' +
           '<div class="case-hero__top' + (p.cover ? ' case-hero__top--shot' : '') + '"><div class="case-hero__text">' +
           '<nav class="case-hero__crumb mono" aria-label="Breadcrumb"><a class="link-line" href="projects.html">Work</a><span aria-hidden="true">/</span><span>' + pad(idx) + '</span><span class="case-hero__kind">' + esc(p.kind || '') + '</span></nav>' +
@@ -546,8 +546,8 @@
 
     /* 11. Next project */
     if (next && next !== p) {
-      html += '<a class="case-next" href="project.html?p=' + encodeURIComponent(next.slug) + '" style="--c:' + esc(next.color || '#1A1A1A') + ';--t:' + esc(next.textOnColor || '#F2EFE9') + '" data-cursor="view"' + (isLight(next.color) ? ' data-cursor-theme="light"' : '') + ' aria-label="Next project: ' + esc(next.name) + '">' +
-        '<span class="case-next__fill" aria-hidden="true"></span>' +
+      html += '<a class="case-next" href="project.html?p=' + encodeURIComponent(next.slug) + '" style="--c:#0E0E0E;--t:#F2EFE9" data-cursor="view" aria-label="Next project: ' + esc(next.name) + '">' +
+        '<span class="case-next__fill" aria-hidden="true"><img class="case-next__img" src="' + esc(next.cover || 'images/bg_1.jpg') + '" alt="" loading="lazy" decoding="async"></span>' +
         '<span class="container case-next__inner">' +
           '<span class="case-next__row mono"><span>Next project</span><span>(' + pad(nextIdx) + ') — ' + esc(next.kind || '') + '</span></span>' +
           '<span class="case-next__name"><span class="case-next__pre">Next — </span><em>' + esc(next.name) + '</em></span>' +

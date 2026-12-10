@@ -844,3 +844,15 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .wcard__media:has(.wcard__img) { aspect-ratio: auto; background: transparent; border-radius: 6px; }
 .wcard__media .wcard__img { position: relative; inset: auto; }
 .wcard__img img { height: auto; padding: 0; object-fit: initial; }
+
+/* ===== v3 — neutral headers, image behind "Next project" ===== */
+.case-hero--photo::after { background: #0E0E0E; opacity: .7; }
+.case-hero--light::after { opacity: .7; }
+.case-hero__logo { padding: 8px; }
+.case-next { background: #0E0E0E; }
+.case-next__fill { background: #0E0E0E; clip-path: inset(clamp(12px, 2vw, 28px) clamp(16px, 3vw, 40px) round 14px); }
+.case-next__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; transform: scale(1.06); transition: transform 1.2s var(--w-ease); }
+.case-next__fill::after { content: ""; position: absolute; inset: 0; background: rgba(14, 14, 14, .78); transition: background .6s var(--w-ease); }
+.case-next:hover .case-next__fill::after, .case-next:focus-visible .case-next__fill::after { background: rgba(14, 14, 14, .66); }
+.case-next:hover .case-next__img { transform: scale(1); }
+.case-next__inner { padding-block: clamp(64px, 8vw, 128px); }
