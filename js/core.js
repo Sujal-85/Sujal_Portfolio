@@ -93,7 +93,7 @@
   if (!reduced && hasLenis) {
     try {
       lenis = new win.Lenis({
-        duration: 1.15,
+        duration: 0.9,
         easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
         smoothWheel: true,
         wheelMultiplier: 1,
@@ -284,14 +284,14 @@
     var delay = parseFloat(el.getAttribute('data-delay')) || 0;
     var cfg = {
       yPercent: 0,
-      duration: 1.1,
+      duration: 0.7,
       ease: EASE,
-      stagger: 0.08,
+      stagger: 0.05,
       delay: delay,
       onComplete: function () { el.classList.add('is-revealed'); gsap.set(lines, { clearProps: 'transform' }); }
     };
     if (el._splitTween) { el._splitTween.scrollTrigger && el._splitTween.scrollTrigger.kill(); el._splitTween.kill(); }
-    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 85%', once: true };
+    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 97%', once: true };
     el._splitTween = gsap.to(lines, cfg);
   }
 
@@ -336,28 +336,28 @@
     if (!hasGsap) { ioReveal(el); return; }
     var delay = parseFloat(el.getAttribute('data-reveal')) || parseFloat(el.getAttribute('data-delay')) || 0;
     var cfg = {
-      opacity: 1, y: 0, duration: 1, ease: EASE, delay: delay,
+      opacity: 1, y: 0, duration: 0.6, ease: EASE, delay: delay,
       onComplete: function () { el.classList.add('is-revealed'); gsap.set(el, { clearProps: 'opacity,transform' }); }
     };
-    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 88%', once: true };
-    gsap.fromTo(el, { opacity: 0, y: 40 }, cfg);
+    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 96%', once: true };
+    gsap.fromTo(el, { opacity: 0, y: 24 }, cfg);
   }
 
   function initStagger(el) {
     var kids = Array.prototype.slice.call(el.children);
     if (reduced || !kids.length) { el.classList.add('is-revealed'); return; }
-    var stagger = parseFloat(el.getAttribute('data-reveal-stagger')) || 0.08;
+    var stagger = Math.min(parseFloat(el.getAttribute('data-reveal-stagger')) || 0.05, 0.05);
     if (!hasGsap) {
       kids.forEach(function (k, i) { k.style.transitionDelay = (i * stagger) + 's'; });
       ioReveal(el);
       return;
     }
     var cfg = {
-      opacity: 1, y: 0, duration: 1, ease: EASE, stagger: stagger,
+      opacity: 1, y: 0, duration: 0.6, ease: EASE, stagger: stagger,
       onComplete: function () { el.classList.add('is-revealed'); gsap.set(kids, { clearProps: 'opacity,transform' }); }
     };
-    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 88%', once: true };
-    gsap.fromTo(kids, { opacity: 0, y: 40 }, cfg);
+    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 96%', once: true };
+    gsap.fromTo(kids, { opacity: 0, y: 24 }, cfg);
   }
 
   /* ======================================================================

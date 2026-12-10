@@ -254,7 +254,8 @@
         quote: t.quote || t.text || '',
         name: t.name || '',
         role: t.role || t.company || t.position || t.org || '',
-        photo: t.photo || t.image || t.img || t.avatar || ''
+        photo: t.photo || t.image || t.img || t.avatar || '',
+        logo: !!t.logo
       };
     }).filter(function (t) { return t.quote; });
   }
@@ -285,7 +286,7 @@
     if (data) {
       listEl.innerHTML = data.map(function (t) {
         var photo = t.photo
-          ? '<img class="quote__photo" src="' + esc(t.photo) + '" alt="" width="56" height="56" loading="lazy">'
+          ? '<img class="quote__photo' + (t.logo ? ' quote__photo--logo' : '') + '" src="' + esc(t.photo) + '" alt="' + esc(t.logo ? t.name + ' logo' : t.name) + '" width="72" height="72" loading="lazy">'
           : '<span class="quote__photo quote__photo--empty" aria-hidden="true">' + esc((t.name || '?').charAt(0)) + '</span>';
         return '<li class="quote"><blockquote class="quote__text">“' + esc(t.quote.replace(/^[“"]|[”"]$/g, '')) + '”</blockquote>' +
           '<div class="quote__by">' + photo + '<span><strong>' + esc(t.name) + '</strong><span class="mono muted">' + esc(t.role) + '</span></span></div></li>';
@@ -324,6 +325,8 @@
 
     function resplitAll() { slides.forEach(function (s) { splitLines($('.quote__text', s)); }); }
     resplitAll();
+    // Re-measure once web fonts finish loading, or lines break at the wrong words
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(resplitAll);
     var rw;
     window.addEventListener('resize', function () {
       clearTimeout(rw);
