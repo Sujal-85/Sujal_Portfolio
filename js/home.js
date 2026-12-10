@@ -100,7 +100,7 @@
   function coverHTML(p, idx) {
     var num = pad(idx + 1);
     if (p.cover) {
-      return '<div class="cover cover--img" style="background-color:' + esc(p.color || '#161616') + '">' +
+      return '<div class="cover cover--img">' +
         '<img src="' + esc(p.cover) + '" alt="' + esc(p.name) + ' cover" loading="lazy" decoding="async" width="1200" height="900">' +
         '</div>';
     }

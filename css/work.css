@@ -839,3 +839,8 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .case-hero__shot { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) { .case-hero__shot { transform: none; transition: none; } }
+
+/* ===== v2.2 — full-bleed images, no coloured frame ===== */
+.wcard__media:has(.wcard__img) { aspect-ratio: auto; background: transparent; border-radius: 6px; }
+.wcard__media .wcard__img { position: relative; inset: auto; }
+.wcard__img img { height: auto; padding: 0; object-fit: initial; }
