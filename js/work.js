@@ -396,7 +396,7 @@
     ];
     var links = arr(p.links).filter(function (l) { return l && l.url; });
     html += '' +
-      '<section class="case-hero" style="--c:' + c + ';--t:' + t + '" data-case-hero' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '>' +
+      '<section class="case-hero' + (p.cover ? ' case-hero--bg' : '') + '" style="--c:' + c + ';--t:' + t + (p.cover ? ';--bg:url(&quot;' + esc(new URL(p.cover, location.href).href) + '&quot;)' : '') + '" data-case-hero' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '>' +
         '<div class="container">' +
           '<nav class="case-hero__crumb mono" aria-label="Breadcrumb"><a class="link-line" href="projects.html">Work</a><span aria-hidden="true">/</span><span>' + pad(idx) + '</span><span class="case-hero__kind">' + esc(p.kind || '') + '</span></nav>' +
           '<h1 class="case-hero__title" data-split>' + esc(p.name) + '</h1>' +
@@ -420,7 +420,7 @@
 
     /* 2. Cover */
     if (p.cover) {
-      html += '<figure class="case-cover" style="--c:' + c + '"' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '><div class="case-cover__frame"><div class="case-cover__inner" data-parallax="0.15">' +
+      html += '<figure class="case-cover" style="--c:' + c + '"' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '><div class="case-cover__frame"><div class="case-cover__inner">' +
         img(p.cover, p.name + ' — project cover', 'case-cover__img', ' fetchpriority="high"') +
         '</div></div></figure>';
     } else {

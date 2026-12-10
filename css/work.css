@@ -768,3 +768,33 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .case-next__fill, .case-next__name, .gallery__img, .tcover__device { transition: none !important; }
   .process__fill { transform: none !important; }
 }
+
+/* ===== v2.1 refinements ===== */
+/* Show whole images (no cropping), framed on the project's flat colour */
+.wcard__img img { object-fit: contain; object-position: center; padding: 7%; }
+.case-cover__frame { aspect-ratio: auto; overflow: visible; }
+.case-cover__inner { position: static; }
+.case-cover__img { height: auto; object-fit: contain; border: 1px solid rgba(255,255,255,.08); }
+.case-cover--type .case-cover__frame { aspect-ratio: 16 / 9; overflow: hidden; }
+@media (max-width: 700px) {
+  .case-cover__frame { aspect-ratio: auto; }
+  .case-cover--type .case-cover__frame { aspect-ratio: 4 / 5; }
+}
+.gallery__img { object-fit: contain; object-position: center; }
+.gallery__btn, .gallery__item--sm .gallery__btn { aspect-ratio: auto; }
+.gallery__btn .gallery__img { height: auto; }
+.gallery--phones .gallery__btn { aspect-ratio: 9 / 16; }
+.gallery--phones .gallery__btn .gallery__img { height: 100%; }
+
+/* Project image as a soft background behind the case-study header */
+.case-hero--bg { position: relative; isolation: isolate; overflow: hidden; }
+.case-hero--bg::before {
+  content: ""; position: absolute; inset: -4%; z-index: -2;
+  background: var(--bg) center top / cover no-repeat;
+  filter: blur(6px) saturate(1.1);
+}
+.case-hero--bg::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--c); opacity: .9; }
+/* Image cards: landscape frame so full screenshots read large */
+.wcard__media:has(.wcard__img) { aspect-ratio: 16 / 11; }
+.wcard__img img { padding: 5%; }
+.case-hero--bg::after { opacity: .84; }

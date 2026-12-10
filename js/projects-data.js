@@ -272,11 +272,11 @@ window.PROJECTS = [
     name: 'CoachIQ',
     tagline: 'An AI coaching assistant, being proven at work.',
     kind: 'Work POC',
-    client: null,
+    client: 'Dynamisch LLP',
     status: 'building',
     statusLabel: 'Proof of concept · In progress',
     year: '2026',
-    role: 'Engineer · Proof of concept',
+    role: 'Junior Software Engineer · Proof of concept',
     platforms: ['Web'],
     categories: ['web', 'ai'],
     color: '#3A2E1F',
@@ -284,7 +284,7 @@ window.PROJECTS = [
     featured: true,
     order: 6,
     metrics: [],
-    summary: 'CoachIQ is a proof of concept I am building at my office. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
+    summary: 'CoachIQ is a proof of concept I am building at Dynamisch LLP, where I work as a Junior Software Engineer. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
     problem: 'Coaching depends on time and attention, which are hard to scale. The team wanted to know quickly whether AI could help — without committing to a full build first.',
     solution: 'A focused proof of concept: a small, working version of the core idea that the team can try, measure and learn from. More details will be shared once the POC is complete.',
     features: [
@@ -398,24 +398,22 @@ window.PROJECTS = [
     slug: 'webtestpro',
     name: 'WebTestPro',
     tagline: 'AI-powered website testing that tells you exactly what to fix.',
-    kind: 'Internship',
-    client: 'WebTestPro',
+    kind: 'Academic',
+    client: null,
     status: 'live',
     statusLabel: 'Live',
     year: '2025',
-    role: 'Software Engineer Intern',
+    role: 'College project · Full-stack & AI',
     platforms: ['Web'],
     categories: ['web', 'ai', 'automation'],
     color: '#2F3034',
     textOnColor: '#F2EFE9',
     featured: false,
     order: 9,
-    metrics: [
-      { value: 35, suffix: '%', label: 'Better mobile responsiveness' }
-    ],
-    summary: 'WebTestPro is an AI web-testing platform that checks a website for performance, SEO, accessibility and security issues. During my internship I worked on its interface and its automated testing pipeline.',
+    metrics: [],
+    summary: 'WebTestPro is an AI web-testing platform that checks a website for performance, SEO, accessibility and security issues. I built it as a college project — from the interface to the automated testing pipeline.',
     problem: 'Testing a website properly takes many tools and a lot of time. Reports are long and technical, and teams often do not know what to fix first.',
-    solution: 'The platform runs automated tests with Playwright and Python AI agents, then explains the results in plain language. I revamped the UI/UX, improved mobile responsiveness by 35% and automated Lighthouse checks.',
+    solution: 'The platform runs automated tests with Playwright and Python AI agents, then explains the results in plain language. I designed a mobile-first UI and automated Lighthouse checks so every report is consistent.',
     features: [
       { title: 'AI test agents', text: 'Python AI agents explore a site and find real issues.' },
       { title: 'Browser automation', text: 'Playwright runs tests in real browsers.' },
@@ -425,11 +423,11 @@ window.PROJECTS = [
     ],
     stack: ['Next.js', 'Python', 'AI agents', 'n8n', 'Playwright', 'Docker', 'GCP'],
     process: [
-      { step: 'Audit', text: 'Reviewed the existing interface and found the biggest usability gaps.' },
-      { step: 'Redesign', text: 'Revamped the UI/UX with a mobile-first approach.' },
-      { step: 'Automate', text: 'Added automated Lighthouse checks to the testing pipeline.' }
+      { step: 'Idea', text: 'Set out to make website testing simple enough for anyone to act on.' },
+      { step: 'Build', text: 'Built the Next.js app, Python AI agents and Playwright test runners.' },
+      { step: 'Deploy', text: 'Containerised it with Docker and deployed on Google Cloud.' }
     ],
-    outcome: 'The product became easier to use on every screen, with 35% better mobile responsiveness and automated Lighthouse reporting — real work shipped to a live product during my internship.',
+    outcome: 'A working AI testing platform, live on the web — and the project where I learned to combine AI agents, browser automation and cloud deployment in one product.',
     gallery: [
       'images/projects/webtestpro/Screenshot%202026-04-07%20214634.png',
       'images/projects/webtestpro/Screenshot%202026-04-07%20214707.png',
@@ -526,27 +524,10 @@ window.PROFILE = {
   ],
 
   experience: [
-    {
-      period: 'Dec 2025 — Present',
-      role: 'Full Stack Developer Intern',
-      company: 'Aivalytics',
-      location: 'Remote',
-      impact: 'Building scalable modules and AI/ML API integrations, with 40% faster deployments.'
-    },
-    {
-      period: 'Apr 2025 — Sep 2025',
-      role: 'Software Engineer Intern',
-      company: 'WebTestPro',
-      location: '',
-      impact: 'Revamped the UI/UX, improved mobile responsiveness by 35% and automated Lighthouse checks.'
-    },
-    {
-      period: 'Jun 2024',
-      role: 'Web Developer Intern',
-      company: 'Gadre Infotech',
-      location: '',
-      impact: 'Worked in a team of 6, cut server load time by 25% and shipped 10+ features.'
-    }
+    { period: 'Jun 2026 — Present', role: 'Junior Software Engineer · React Native', company: 'Dynamisch LLP', location: 'Hinjawadi, Pune · On-site', impact: 'Building production mobile apps with React Native and Flutter — including the CoachIQ POC.' },
+    { period: 'May 2026 — Present', role: 'Founder', company: 'Creoai.ai', location: 'Remote', impact: 'Running my own product studio — Flowza and apps and automations for client businesses.' },
+    { period: 'Dec 2025 — Jun 2026', role: 'Full Stack Developer Intern', company: 'Aivalytics', location: 'Remote', impact: 'Building scalable modules and AI/ML API integrations, with 40% faster deployments.' },
+    { period: 'Jun 2024', role: 'Web Developer Intern', company: 'Gadre Infotech', location: '', impact: 'Worked in a team of 6, cut server load time by 25% and shipped 10+ features.' }
   ],
 
   services: [
@@ -587,7 +568,7 @@ window.PROFILE = {
   stats: [
     { value: 10, suffix: '+', label: 'Shipped projects' },
     { value: 5, suffix: '', label: 'Client businesses' },
-    { value: 3, suffix: '', label: 'Internships' },
+    { value: 2, suffix: '', label: 'Companies' },
     { value: 100, suffix: '+', label: 'App downloads (Cashly)' },
     { value: 9.3, suffix: '', label: 'CGPA', decimals: 1 }
   ],
