@@ -375,7 +375,7 @@
     function n() { secN += 1; return pad(secN); }
 
     document.title = p.name + ' — Sujal Khedekar';
-    var desc = p.tagline ? (p.name + ' — ' + p.tagline + '. ' + (p.summary || '')) : (p.summary || p.name);
+    var desc = p.tagline ? (p.name + ' — ' + String(p.tagline).replace(/[.!?]+\s*$/, '') + '. ' + (p.summary || '')) : (p.summary || p.name);
     desc = desc.replace(/\s+/g, ' ').trim().slice(0, 300);
     setMeta('description', desc);
     setMeta('og:title', p.name + ' — Sujal Khedekar', 'property');
@@ -650,7 +650,7 @@
       document.documentElement.classList.add('lb-open');
       if (window.Core && Core.lenis && Core.lenis.stop) { try { Core.lenis.stop(); } catch (e) { /* noop */ } }
       if (hasGsap && !reduced) {
-        gsap.fromTo(lb, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4, ease: 'power2.out' });
+        gsap.fromTo(lb, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'power2.out' });
         gsap.fromTo(imgEl, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: EASE });
       }
       var closeBtn = $('[data-lb-close]', lb);
@@ -666,7 +666,7 @@
         if (window.Core && Core.lenis && Core.lenis.start) { try { Core.lenis.start(); } catch (e) { /* noop */ } }
         if (lastFocus && lastFocus.focus) lastFocus.focus();
       }
-      if (hasGsap && !reduced) gsap.to(lb, { autoAlpha: 0, duration: 0.3, ease: 'power2.in', onComplete: function () { gsap.set(lb, { clearProps: 'opacity,visibility' }); done(); } });
+      if (hasGsap && !reduced) gsap.to(lb, { opacity: 0, duration: 0.3, ease: 'power2.in', onComplete: function () { gsap.set(lb, { clearProps: 'opacity' }); done(); } });
       else done();
     }
     function onKey(e) {
