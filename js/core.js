@@ -771,6 +771,40 @@
     });
   }
 
+  /* ======================================================================
+     Extras: giant footer wordmark + floating "Let's talk" pill
+     ====================================================================== */
+  function initExtras() {
+    var footer = document.querySelector('.footer');
+    if (footer && !footer.querySelector('.footer__wordmark')) {
+      var wm = document.createElement('div');
+      wm.className = 'footer__wordmark';
+      wm.setAttribute('aria-hidden', 'true');
+      wm.innerHTML = '<svg viewBox="0 0 1000 205" preserveAspectRatio="none"><text x="0" y="200" textLength="1000" lengthAdjust="spacingAndGlyphs">SUJAL</text></svg>';
+      footer.appendChild(wm);
+      if (hasGsap && hasST && !reduced) {
+        gsap.fromTo(wm.firstChild, { yPercent: 55 }, {
+          yPercent: 0, ease: 'none',
+          scrollTrigger: { trigger: wm, start: 'top bottom', end: 'bottom bottom', scrub: 0.6 }
+        });
+      }
+    }
+    if (!document.querySelector('.talk-pill')) {
+      var pill = document.createElement('a');
+      pill.className = 'talk-pill';
+      pill.href = 'https://wa.me/919359742537?text=' + encodeURIComponent('Hi Sujal, I saw your portfolio and would like to talk about a project.');
+      pill.target = '_blank'; pill.rel = 'noopener';
+      pill.setAttribute('aria-label', "Let's talk on WhatsApp");
+      pill.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Let’s talk</span>';
+      document.body.appendChild(pill);
+      var onScroll = function () { pill.classList.toggle('is-shown', (win.scrollY || 0) > 500); };
+      win.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initExtras);
+  else initExtras();
+
   function boot() {
     fontsReady().then(function () {
       transitionIn(function () {

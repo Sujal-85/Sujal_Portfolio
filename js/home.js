@@ -517,7 +517,34 @@
   /* ------------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------------ */
+  /* About statement: words light up one by one as you scroll (scrubbed) */
+  function initAboutFill() {
+    var el = $('[data-fill]');
+    if (!el) return;
+    // Wrap every word, keeping <em> highlights
+    function wrap(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = doc.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(doc.createTextNode(part)); return; }
+            var w = doc.createElement('span'); w.className = 'fw'; w.textContent = part; frag.appendChild(w);
+          });
+          node.replaceChild(frag, n);
+        } else if (n.nodeType === 1) wrap(n);
+      });
+    }
+    wrap(el);
+    if (reduceMotion || !hasGsap || typeof window.ScrollTrigger === 'undefined') { el.classList.add('is-filled'); return; }
+    gsap.fromTo($$('.fw', el), { opacity: 0.18 }, {
+      opacity: 1, ease: 'none', stagger: 0.1,
+      scrollTrigger: { trigger: el, start: 'top 85%', end: 'bottom 50%', scrub: 0.5 }
+    });
+  }
+
   function boot() {
+    safe('about', initAboutFill);
     safe('hero', initHero);
     safe('work', initWork);
     safe('accordion', initAccordion);
