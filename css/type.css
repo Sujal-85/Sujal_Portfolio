@@ -245,3 +245,54 @@ a.acct:hover { border-color: var(--accent); transform: translateY(-4px); }
   .ltile__name { font-size: .95rem; }
   .rcard { width: 210px; border-width: 5px; border-radius: 22px; }
 }
+
+/* SpringOne keeps its white logo tile */
+.wcard__logo[src*="springone"], .case-hero__logo[src*="springone"], .rcard__label img[src*="springone"] { background: #fff !important; }
+
+/* Project reel: mobile only, full uncropped screenshots */
+@media (min-width: 901px) { .reel { display: none; } }
+@media (max-width: 900px) {
+  .reel { padding-block: 28px 36px; }
+  .reel .marquee__group { padding-block: 22px; }
+  .rcard {
+    width: min(78vw, 420px); aspect-ratio: 16 / 10; margin-right: 16px;
+    border-width: 4px; border-radius: 18px;
+    transform: rotate(calc(var(--r, 0deg) * .45));
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .4);
+  }
+  .rcard:hover { transform: rotate(0deg) translateY(-6px); }
+  .rcard__img { object-fit: cover; object-position: center top; }
+  .rcard__label { left: 8px; bottom: 8px; padding: 5px 10px 5px 6px; font-size: .8rem; }
+  .rcard__label img { width: 18px; height: 18px; }
+}
+
+/* Home stack: one "Featured In"-style row on a black band */
+.stack__rows--one {
+  margin-top: clamp(32px, 4vw, 56px);
+  background: #000; border-block: 1px solid #1d1d1d;
+  padding-block: clamp(28px, 3.5vw, 48px);
+}
+.stack__rows--one .chip {
+  gap: 14px; margin-right: clamp(40px, 5vw, 72px); padding: 0;
+  border: 0; border-radius: 0; background: none;
+  opacity: .45; transition: opacity .35s, transform .35s;
+}
+.stack__rows--one .chip:hover { opacity: 1; transform: translateY(-3px); border: 0; }
+.stack__rows--one .chip__logo { width: clamp(40px, 4vw, 56px); height: clamp(40px, 4vw, 56px); background: none; border-radius: 0; }
+.stack__rows--one .chip__logo img { width: 100%; height: 100%; filter: grayscale(1) brightness(0) invert(1); }
+.stack__rows--one .chip__name { font-size: clamp(1.15rem, 1.9vw, 1.75rem); font-weight: 600; letter-spacing: -0.02em; color: #EDEAE4; }
+.stack__rows--one .chip { opacity: .6; }
+.stack__rows--one .chip__logo img { filter: grayscale(1) brightness(1.15); transition: filter .35s; }
+.stack__rows--one .chip:hover .chip__logo img { filter: none; }
+.stack__rows--one .chip__logo img[src*="nextjs"], .stack__rows--one .chip__logo img[src*="github"],
+.stack__rows--one .chip__logo img[src*="express"], .stack__rows--one .chip__logo img[src*="vercel"],
+.stack__rows--one .chip__logo img[src*="flask"],
+.stack__rows--one .chip:hover .chip__logo img[src*="nextjs"], .stack__rows--one .chip:hover .chip__logo img[src*="github"],
+.stack__rows--one .chip:hover .chip__logo img[src*="express"], .stack__rows--one .chip:hover .chip__logo img[src*="vercel"],
+.stack__rows--one .chip:hover .chip__logo img[src*="flask"] { filter: grayscale(1) invert(1); }
+/* Logos only, larger */
+.stack__rows--one .chip__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.stack__rows--one .chip { margin-right: clamp(48px, 6vw, 96px); }
+.stack__rows--one .chip__logo { width: clamp(56px, 6vw, 88px); height: clamp(56px, 6vw, 88px); }
+/* No visible band: logos float on the section background */
+.stack__rows--one { background: none; border-block: 0; padding-block: clamp(8px, 1.5vw, 20px); }
