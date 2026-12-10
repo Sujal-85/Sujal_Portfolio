@@ -1,2126 +1,487 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Sujal Khedekar | Full Stack Developer & Flutter Engineer</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('pt'))document.documentElement.classList.add('pt-in')}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sujal Khedekar — Full Stack &amp; Flutter Engineer</title>
+  <meta name="description" content="Sujal Khedekar is a full-stack developer, Flutter engineer and automation builder from Ratnagiri, India — designing and engineering apps, CRMs and WhatsApp automations for real businesses.">
+  <meta name="author" content="Sujal Khedekar">
+  <meta name="theme-color" content="#0E0E0E">
+  <link rel="canonical" href="https://portfolio.creoai.in/">
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sujal Khedekar">
+  <meta property="og:title" content="Sujal Khedekar — Full Stack &amp; Flutter Engineer">
+  <meta property="og:description" content="I design &amp; engineer products — apps, CRMs and automations — for real businesses.">
+  <meta property="og:url" content="https://portfolio.creoai.in">
+  <meta property="og:image" content="https://portfolio.creoai.in/images/bg_1.png">
+  <meta property="og:locale" content="en_IN">
 
-    <link rel="stylesheet" href="css/aos.css">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sujal Khedekar — Full Stack &amp; Flutter Engineer">
+  <meta name="twitter:description" content="I design &amp; engineer products — apps, CRMs and automations — for real businesses.">
+  <meta name="twitter:image" content="https://portfolio.creoai.in/images/bg_1.png">
 
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Typing Effect Library -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E0E0E'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FF5B1F'/%3E%3C/svg%3E">
 
-    <!-- GSAP & Lenis for Advanced Animations -->
-    <style>
-      #custom-loader {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: #000;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        z-index: 9999;
-        transition: opacity 0.5s ease;
-      }
-      .loader-content {
-        text-align: center;
-      }
-      .loader-text {
-        color: #ffbd39;
-        font-size: 24px;
-        font-weight: 700;
-        letter-spacing: 5px;
-        text-transform: uppercase;
-        margin-top: 20px;
-        opacity: 0;
-      }
-      .loader-circle {
-        width: 100px;
-        height: 100px;
-        border: 3px solid transparent;
-        border-top-color: #ffbd39;
-        border-radius: 50%;
-        animation: spin 1s linear infinite;
-      }
-      @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      
-      /* 3D Scroll Styles */
-      .reveal-3d {
-        perspective: 1000px;
-      }
-      .reveal-3d-inner {
-        transform: rotateX(20deg) translateY(50px);
-        opacity: 0;
-        transition: transform 0.8s ease, opacity 0.8s ease;
-      }
-      .reveal-3d-inner.active {
-        transform: rotateX(0deg) translateY(0);
-        opacity: 1;
-      }
-      
-      html.lenis {
-        height: auto;
-      }
-      .lenis-smooth {
-        scroll-behavior: auto !important;
-      }
-      .lenis-smooth [data-lenis-prevent] {
-        overscroll-behavior: contain;
-      }
-      .lenis-stopped {
-        overflow: hidden;
-      }
-      .ftco-animate {
-        /* We let GSAP handle the initial state. If JS is disabled, they remain visible. */
-        visibility: visible;
-      }
-      /* Premium Glassmorphism Project Cards */
-      .project-zigzag {
-        background: rgba(20, 20, 20, 0.6) !important;
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 40px;
-        padding: 50px;
-        transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
-        box-shadow: 0 40px 80px rgba(0,0,0,0.5);
-        margin-bottom: 60px;
-        overflow: hidden;
-      }
-      
-      /* Project Image Adjustments */
-      .project-img {
-        background: transparent !important; /* No bg gradient as requested */
-        display: flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        overflow: hidden;
-        border-radius: 20px;
-        position: relative;
-        width: 100%;
-        aspect-ratio: 16/9;
-        margin-bottom: 0 !important;
-        padding: 0;
-      }
-      
-      .project-img img {
-        width: auto;
-        height: auto;
-        max-width: 100%;
-        max-height: 100%;
-        display: block;
-        object-fit: contain;
-        transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
-        z-index: 2;
-        margin: 0 auto;
-      }
-      
-      .project-img:hover img {
-        transform: scale(1.05);
-      }
-      
-      .carousel, .carousel-inner, .carousel-item {
-        height: 100%;
-        width: 100%;
-        background: transparent !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter+Tight:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 
-      /* Modern Glassmorphism Navbar */
-      .ftco_navbar {
-        background: rgba(0, 0, 0, 0.7) !important;
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        border-bottom: 1px solid rgba(255, 189, 57, 0.1);
-        padding: 15px 0;
-        transition: all 0.4s ease;
-        top: 0 !important;
-      }
-      .ftco_navbar.scrolled {
-        padding: 10px 0;
-        background: rgba(0, 0, 0, 0.85) !important;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-      }
-      
-      .navbar-toggler {
-        color: #ffbd39 !important;
-        border-color: rgba(255, 189, 57, 0.5) !important;
-        padding: 10px 15px !important;
-        font-size: 14px !important;
-        border-radius: 10px !important;
-        background: rgba(255, 255, 255, 0.05) !important;
-        backdrop-filter: blur(10px) !important;
-      }
-      
-      .ftco_navbar.scrolled .navbar-toggler {
-        color: #ffbd39 !important;
-        background: rgba(255, 255, 255, 0.1) !important;
-      }
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-      /* Global Reset for Top Margins */
-      html, body {
-        margin: 0 !important;
-        padding: 0 !important;
-      }
-      
-      .hero, #home-section {
-        margin-top: 0 !important;
-        padding-top: 0 !important;
-      }
+  <!-- ========== Intro curtain ========== -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro__top"><span>Sujal Khedekar</span><span>Portfolio ©2026</span></div>
+    <div class="intro__bottom">
+      <span class="intro__name intro__name--serif">Full Stack &amp; Flutter Engineer</span>
+      <span class="intro__counter" data-intro-counter>0</span>
+    </div>
+    <span class="intro__bar"></span>
+  </div>
 
-      /* Global Spacing Reductions */
-      .ftco-section {
-        padding: 60px 0 !important; /* Reduced from 7em */
-      }
+  <!-- ========== Page transition panel ========== -->
+  <div class="transition" aria-hidden="true"></div>
 
-      @media (max-width: 991.98px) {
-        .ftco_navbar {
-          position: fixed !important;
-          top: 0 !important;
-          background: rgba(0, 0, 0, 0.9) !important;
-          margin-top: 0 !important;
-          padding: 10px 0 !important;
-        }
-        .navbar-collapse {
-          background: rgba(0, 0, 0, 0.95) !important;
-          backdrop-filter: blur(20px);
-          border-radius: 20px;
-          margin-top: 15px;
-          padding: 20px !important;
-          border: 1px solid rgba(255, 189, 57, 0.2);
-        }
-      }
+  <!-- ========== Cursor ========== -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><em>View</em></span></div>
 
-      @media (max-width: 767.98px) {
-        .ftco-section {
-          padding: 40px 0 !important;
-        }
-        .hero .slider-text {
-          min-height: auto !important;
-          padding-top: 80px !important; /* Space for fixed navbar */
-          padding-bottom: 40px !important;
-        }
-        .hero .slider-text .col-md-6 {
-          min-height: auto !important;
-        }
-        .hero .slider-text img {
-          max-height: 40vh !important;
-          margin-top: -20px !important;
-          margin-bottom: 20px !important;
-        }
-        .hero .slider-text .text {
-          text-align: center !important;
-        }
-        .hero .slider-text .text h1 {
-          font-size: 40px !important;
-        }
-        .hero .slider-text .text h2 {
-          font-size: 20px !important;
-        }
-      }
+  <!-- ========== Header ========== -->
+  <header class="nav">
+    <a class="nav__logo" href="index.html" aria-label="Sujal Khedekar — home">Sujal Khedekar<span class="nav__logo-dot" aria-hidden="true"></span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="projects.html">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav__cta btn" href="Sujal_Resume.pdf" target="_blank" rel="noopener" data-magnetic>Resume ↗</a>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+  </header>
 
-      /* Standardized Premium Button Styling */
-      .btn-primary, .btn {
-        background: linear-gradient(135deg, #ffbd39 0%, #ff9f1a 100%) !important;
-        border: none !important;
-        color: #000 !important;
-        font-weight: 800 !important;
-        text-transform: uppercase;
-        letter-spacing: 1.5px;
-        padding: 15px 40px !important;
-        border-radius: 50px !important;
-        box-shadow: 0 10px 25px rgba(255, 189, 57, 0.3) !important;
-        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
-        display: inline-block;
-        position: relative;
-        overflow: hidden;
-        z-index: 1;
-      }
-      .btn-primary:hover, .btn:hover {
-        transform: translateY(-5px) scale(1.02) !important;
-        box-shadow: 0 20px 40px rgba(255, 189, 57, 0.5) !important;
-        color: #000 !important;
-        text-decoration: none !important;
-      }
-      .btn-primary::after, .btn::after {
-        content: '';
-        position: absolute;
-        top: -50%;
-        left: -50%;
-        width: 200%;
-        height: 200%;
-        background: rgba(255,255,255,0.2);
-        transform: rotate(45deg);
-        transition: 0.6s;
-        pointer-events: none;
-        z-index: -1;
-      }
-      .btn-primary:hover::after, .btn:hover::after {
-        left: 100%;
-      }
-      .btn-outline-white {
-        background: transparent !important;
-        border: 2px solid rgba(255,255,255,0.3) !important;
-        color: #fff !important;
-        padding: 15px 40px !important;
-        border-radius: 50px !important;
-        font-weight: 700 !important;
-        transition: all 0.3s ease !important;
-        backdrop-filter: blur(5px);
-      }
-      .btn-outline-white:hover {
-        background: #fff !important;
-        color: #000 !important;
-        border-color: #fff !important;
-        transform: translateY(-5px) !important;
-        box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2) !important;
-      }
+  <div class="menu" id="site-menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Mobile">
+      <ul>
+        <li><a class="menu__link" href="projects.html">Work</a></li>
+        <li><a class="menu__link" href="index.html#about">About</a></li>
+        <li><a class="menu__link" href="index.html#experience">Experience</a></li>
+        <li><a class="menu__link" href="index.html#contact">Contact</a></li>
+        <li><a class="menu__link" href="Sujal_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+      </ul>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a>
+      <span>Ratnagiri, IN</span>
+    </div>
+  </div>
 
-      /* Tech Stack Styling */
-      .tech-icon-item {
-        padding: 20px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.3s ease;
-      }
-      .tech-icon-item img {
-        width: 180px !important; 
-        height: 180px !important;
-        object-fit: contain;
-        margin: 0 auto !important;
-        filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
-        transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      }
-      .tech-icon-item:hover img {
-        transform: scale(1.15) translateY(-10px);
-        filter: drop-shadow(0 20px 30px rgba(255, 189, 57, 0.3));
-      }
-      .tech-icon-item span {
-        display: block;
-        margin-top: 15px;
-        font-size: 16px;
-        font-weight: 700;
-        letter-spacing: 1.5px;
-        text-transform: uppercase;
-        color: #fff;
-        transition: all 0.3s ease;
-      }
-      .tech-icon-item:hover span {
-        color: #ffbd39;
-        text-shadow: 0 0 10px rgba(255, 189, 57, 0.5);
-      }
+  <main id="main">
 
-      /* Modern Progress Bar Styling */
-      .progress-wrap h3 {
-        font-size: 18px;
-        font-weight: 700;
-        color: #fff;
-        margin-bottom: 15px;
-        display: flex;
-        align-items: center;
-      }
-      .progress-wrap h3 span {
-        font-size: 24px;
-        background: linear-gradient(135deg, #ffbd39 0%, #ff9f1a 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-      .progress {
-        height: 10px;
-        background: rgba(255, 255, 255, 0.05);
-        border-radius: 20px;
-        overflow: visible !important;
-        margin-bottom: 40px;
-        box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
-      }
-      .progress-bar {
-        background: linear-gradient(90deg, #ffbd39 0%, #ff9f1a 100%) !important;
-        border-radius: 20px;
-        position: relative;
-        box-shadow: 0 0 20px rgba(255, 189, 57, 0.4);
-      }
-      .progress-bar span {
-        position: absolute;
-        right: 0;
-        top: -38px;
-        font-size: 14px;
-        font-weight: 800;
-        color: #ffbd39;
-        background: rgba(255, 255, 255, 0.05);
-        padding: 4px 10px;
-        border-radius: 8px;
-        backdrop-filter: blur(5px);
-        border: 1px solid rgba(255, 189, 57, 0.2);
-      }
-      .progress-bar::after {
-        content: '';
-        position: absolute;
-        top: 0; left: 0; right: 0; bottom: 0;
-        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-        animation: progress-shine 2s infinite;
-        border-radius: 20px;
-      }
-      @keyframes progress-shine {
-        0% { transform: translateX(-100%); }
-        100% { transform: translateX(100%); }
-      }
+    <!-- ========== Hero ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__meta mono">
+          <span class="hero__fade">Portfolio ©2026</span>
+          <span class="hero__fade">Ratnagiri, IN</span>
+          <span class="hero__fade hero__avail"><span class="hero__avail-dot" aria-hidden="true"></span>Available for work</span>
+        </div>
 
-      /* Premium Glassmorphism Project Cards */
-      .project-zigzag {
-        background: rgba(20, 20, 20, 0.6) !important;
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 40px;
-        padding: 50px;
-        transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
-        box-shadow: 0 40px 80px rgba(0,0,0,0.5);
-      }
-      .project-zigzag:hover {
-        transform: translateY(-15px);
-        border-color: rgba(255, 189, 57, 0.4);
-        box-shadow: 0 60px 100px rgba(0,0,0,0.7), 0 0 40px rgba(255, 189, 57, 0.1);
-      }
-      .category-badge {
-        background: rgba(255, 189, 57, 0.1);
-        color: #ffbd39;
-        padding: 8px 20px;
-        border-radius: 50px;
-        font-size: 12px;
-        font-weight: 800;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        border: 1px solid rgba(255, 189, 57, 0.2);
-        display: inline-block;
-        margin-bottom: 20px;
-      }
-      .tech-stack .badge {
-        background: rgba(255, 255, 255, 0.05) !important;
-        border: 1px solid rgba(255, 255, 255, 0.1) !important;
-        padding: 8px 15px !important;
-        font-weight: 600 !important;
-        transition: all 0.3s ease;
-      }
-      .tech-stack .badge:hover {
-        background: rgba(255, 189, 57, 0.1) !important;
-        border-color: #ffbd39 !important;
-        color: #ffbd39 !important;
-      }
+        <h1 class="hero__title display" id="hero-title" aria-label="Sujal Khedekar">
+          <span class="hero__line hero__line--1" aria-hidden="true"><span>Sujal</span></span>
+          <span class="hero__line hero__line--2" aria-hidden="true"><span class="italic">Khedekar</span></span>
+        </h1>
 
-      /* Modern Resume Styling */
-      .resume-wrap {
-        background: rgba(255, 255, 255, 0.03) !important;
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border: 1px solid rgba(255, 255, 255, 0.05) !important;
-        border-radius: 20px !important;
-        padding: 40px !important;
-        margin-bottom: 30px;
-        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        position: relative;
-        overflow: hidden;
-      }
-      .resume-wrap:hover {
-        transform: translateY(-10px) scale(1.02);
-        background: rgba(255, 255, 255, 0.06) !important;
-        border-color: rgba(255, 189, 57, 0.3) !important;
-        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-      }
-      .resume-wrap::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 4px;
-        height: 100%;
-        background: linear-gradient(to bottom, #ffbd39, #ff9f1a);
-        opacity: 0.5;
-        transition: opacity 0.3s ease;
-      }
-      .resume-wrap:hover::before {
-        opacity: 1;
-      }
-      .resume-wrap .date {
-        font-weight: 800 !important;
-        font-size: 20px !important;
-        color: #ffbd39 !important;
-        display: block;
-        margin-bottom: 10px;
-        letter-spacing: 1px;
-      }
-      .resume-wrap h2 {
-        font-size: 24px !important;
-        font-weight: 700 !important;
-        color: #fff !important;
-        margin-bottom: 5px !important;
-      }
-      .resume-wrap .position {
-        font-size: 14px !important;
-        font-weight: 600 !important;
-        color: rgba(255, 255, 255, 0.6) !important;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        display: block;
-        margin-bottom: 15px;
-      }
-      .resume-wrap p {
-        font-size: 15px !important;
-        line-height: 1.7 !important;
-        color: rgba(255, 255, 255, 0.7) !important;
-      }
+        <figure class="hero__portrait">
+          <div class="hero__frame">
+            <img src="images/bg_1.png" alt="Portrait of Sujal Khedekar" width="912" height="1092" data-parallax="0.12" fetchpriority="high">
+          </div>
+          <figcaption class="mono muted hero__fade">Fig. 01 — Sujal, 2026</figcaption>
+        </figure>
 
-      /* Mobile Responsiveness Fixes */
-      @media (max-width: 767.98px) {
-        .container {
-          padding-left: 15px !important;
-          padding-right: 15px !important;
-        }
-        /* Fix hero height and spacing on mobile */
-        .hero, .slider-item, .slider-text {
-          height: auto !important;
-          min-height: 100vh !important;
-          padding: 80px 0 !important;
-        }
-        .hero .text {
-          text-align: center;
-          margin-top: 20px;
-        }
-        .hero .text h1 {
-          font-size: 36px !important;
-        }
-        .hero .text h2 {
-          font-size: 22px !important;
-          height: auto !important;
-          margin-bottom: 20px !important;
-        }
-        .hero .text .subheading {
-          font-size: 12px !important;
-          letter-spacing: 2px !important;
-        }
-        .hero .img {
-          height: 300px !important;
-          min-height: 300px !important;
-          margin-bottom: 30px !important;
-        }
-        /* Project Image Adjustments */
-        .project-img {
-          height: auto !important;
-          aspect-ratio: 16/9 !important;
-          background: transparent !important;
-          margin-bottom: 0px !important;
-          border-radius: 20px 20px 0 0 !important;
-        }
-        .carousel-item img,
-        .project-img img {
-          max-height: 100% !important;
-          width: auto !important;
-          max-width: 100% !important;
-          object-fit: contain !important;
-          margin: 0 auto !important;
-        }
-        .project-zigzag {
-          padding: 0 !important;
-          margin-bottom: 30px !important;
-          border-radius: 24px !important;
-          background: #0a0a0a !important;
-          border: 1px solid rgba(255, 255, 255, 0.08) !important;
-          box-shadow: 0 20px 40px rgba(0,0,0,0.6) !important;
-          overflow: hidden;
-        }
-        /* Tighten vertical spacing */
-        .mb-5.col-md-12 {
-          margin-bottom: 20px !important;
-        }
-        .project-info {
-          padding: 20px 15px !important;
-        }
-        .project-info h2 a {
-          font-size: 26px !important;
-          line-height: 1.2;
-        }
-        .project-info p {
-          font-size: 14px !important;
-          line-height: 1.5;
-          margin-bottom: 15px !important;
-          padding: 0 !important;
-          text-align: left !important;
-          color: rgba(255,255,255,0.7) !important;
-        }
-        /* Correct Button UI on Mobile */
-        .btn {
-          padding: 12px 20px !important;
-          font-size: 13px !important;
-          width: 100% !important;
-          margin: 0 0 10px 0 !important;
-          display: flex !important;
-          align-items: center;
-          justify-content: center;
-          border-radius: 12px !important;
-        }
-        .hero .text .d-flex .btn {
-          width: calc(50% - 10px) !important;
-          margin: 5px !important;
-          font-size: 12px !important;
-          padding: 12px 10px !important;
-          white-space: nowrap;
-        }
-        .ftco-section {
-          padding: 30px 0 !important;
-        }
-        .heading-section h2 {
-          font-size: 28px !important;
-          margin-bottom: 15px !important;
-        }
-        /* Contact Section Mobile Optimization */
-        .contact-info .col-3 {
-          padding-left: 5px !important;
-          padding-right: 5px !important;
-        }
-        .contact-info .box {
-          padding: 15px 5px !important;
-          margin-bottom: 0 !important;
-        }
-        .contact-info .icon {
-          width: 50px !important;
-          height: 50px !important;
-          margin-bottom: 10px !important;
-        }
-        .contact-info .icon span {
-          font-size: 20px !important;
-        }
-        .contact-info h3 {
-          font-size: 10px !important;
-          margin-bottom: 5px !important;
-          white-space: nowrap;
-          overflow: hidden;
-          text-overflow: ellipsis;
-        }
-        .contact-info p, .contact-info p a {
-          font-size: 9px !important;
-          word-break: break-word;
-        }
-        /* About Info Mobile Fix */
-        .about-info li {
-          display: block !important;
-          margin-bottom: 10px;
-        }
-        .about-info li span:first-child {
-          width: 100% !important;
-          display: block;
-          font-weight: 700;
-          color: #ffbd39;
-        }
-        .about-info li span:last-child {
-          width: 100% !important;
-          display: block;
-          color: #fff;
-        }
+        <div class="hero__intro">
+          <p class="lead hero__lead hero__fade">I design &amp; engineer products — apps, CRMs and automations — for real businesses.</p>
+          <div class="hero__actions hero__fade">
+            <a class="btn btn--solid" href="#work" data-magnetic>View work</a>
+            <a class="btn" href="#contact" data-magnetic>Get in touch</a>
+          </div>
+        </div>
 
-        /* Premium Zoom/Preview indicator */
-        .project-img::after {
-          content: '🔍 Tap to View';
-          position: absolute;
-          bottom: 12px;
-          right: 12px;
-          background: rgba(255, 189, 57, 0.9);
-          color: #000;
-          font-size: 10px;
-          font-weight: 800;
-          padding: 5px 12px;
-          border-radius: 50px;
-          pointer-events: none;
-          box-shadow: 0 4px 10px rgba(0,0,0,0.5);
-          z-index: 20;
-          text-transform: uppercase;
-        }
-      }
-      body {
-        overflow-x: hidden;
-      }
-      
-      /* Tech Icon Slider Styling - Consistently Styled */
-      .tech-section-wrapper {
-        background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
-        padding: 100px 0 !important;
-        position: relative;
-        overflow: hidden;
-      }
-      .tech-section-wrapper::before {
-        content: '';
-        position: absolute;
-        top: 0; left: 0; right: 0; height: 1px;
-        background: linear-gradient(90deg, transparent, rgba(255,189,57,0.3), transparent);
-      }
-      .tech-icon-item {
-        padding: 40px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.5s ease;
-      }
-      .tech-icon-item img {
-        width: 180px !important;
-        height: 180px !important;
-        object-fit: contain;
-        filter: grayscale(100%) brightness(0.8);
-        opacity: 0.5;
-        transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
-        margin: 0 auto !important;
-      }
-      .tech-icon-item:hover img {
-        filter: grayscale(0%) brightness(1.1);
-        opacity: 1;
-        transform: scale(1.25) translateY(-15px);
-        drop-shadow: 0 10px 30px rgba(255,189,57,0.3);
-      }
-      .tech-icon-item span {
-        margin-top: 25px;
-        font-size: 16px;
-        font-weight: 800;
-        color: #fff;
-        opacity: 0;
-        transform: translateY(10px);
-        transition: all 0.4s ease;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-      }
-      .tech-icon-item:hover span {
-        opacity: 0.8;
-        transform: translateY(0);
-        color: #ffbd39;
-      }
-      /* Social Sidebar Styles */
-      .social-sidebar {
-        position: fixed;
-        right: 25px;
-        top: 50%;
-        transform: translateY(-50%);
-        z-index: 9999;
-        display: flex;
-        flex-direction: column;
-        gap: 15px;
-      }
-      .social-sidebar a {
-        width: 50px;
-        height: 50px;
-        background: rgba(0, 0, 0, 0.7);
-        border: 1px solid rgba(255, 189, 57, 0.3);
-        backdrop-filter: blur(15px);
-        -webkit-backdrop-filter: blur(15px);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #ffbd39;
-        font-size: 22px;
-        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-        text-decoration: none;
-        position: relative;
-      }
-      .social-sidebar a:hover {
-        background: #ffbd39;
-        color: #000;
-        transform: scale(1.15) translateX(-5px);
-        box-shadow: 0 15px 35px rgba(255, 189, 57, 0.5);
-      }
-      /* Tooltip */
-      .social-sidebar a::before {
-        content: attr(data-label);
-        position: absolute;
-        right: 65px;
-        background: #ffbd39;
-        color: #000;
-        padding: 6px 14px;
-        border-radius: 8px;
-        font-size: 13px;
-        font-weight: 800;
-        opacity: 0;
-        visibility: hidden;
-        transition: all 0.3s ease;
-        white-space: nowrap;
-        pointer-events: none;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        text-transform: uppercase;
-        letter-spacing: 1px;
-      }
-      .social-sidebar a:hover::before {
-        opacity: 1;
-        visibility: visible;
-        right: 75px;
-      }
-      @media (max-width: 767.98px) {
-        .social-sidebar {
-          right: 15px;
-          gap: 12px;
-        }
-        .social-sidebar a {
-          width: 45px;
-          height: 45px;
-          font-size: 20px;
-        }
-        .social-sidebar a::before {
-          display: none;
-        }
-      }
-      
-      /* Mouse Follower Styling */
-      .mouse-follower {
-        position: fixed;
-        width: 300px;
-        height: 300px;
-        background: radial-gradient(circle, rgba(255, 189, 57, 0.08) 0%, transparent 70%);
-        border-radius: 50%;
-        pointer-events: none;
-        z-index: 0;
-        transform: translate(-50%, -50%);
-        mix-blend-mode: screen;
-        filter: blur(40px);
-        transition: opacity 0.3s ease;
-      }
+        <div class="hero__bottom">
+          <p class="hero__role hero__fade">
+            <span class="mono muted">Currently building —</span>
+            <span class="roles" aria-live="off">
+              <span class="roles__track">
+                <span class="roles__item">Flutter apps</span>
+                <span class="roles__item">Web platforms</span>
+                <span class="roles__item">WhatsApp automation</span>
+                <span class="roles__item">AI agents</span>
+                <span class="roles__item" aria-hidden="true">Flutter apps</span>
+              </span>
+            </span>
+          </p>
+          <a class="hero__scroll mono hero__fade" href="#about" aria-label="Scroll to about">
+            <span>Scroll</span><span class="hero__scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      /* Mobile: reduce hero image top space */
-      @media (max-width: 767.98px) {
-        .hero .col-md-6.order-md-last,
-        .hero [class*="col-"][class*="order-md-last"] {
-          min-height: 10vh !important;
-          max-height: 60vh;
-          height: auto !important;
-          align-items: flex-end !important;
-          padding-top: 80px !important; /* Added space for navbar */
-          margin-top: 0 !important;
-        }
-        .hero [class*="col-"][class*="order-md-last"] img {
-          max-height: 55vh;
-          width: auto;
-          max-width: 85%;
-          margin: 0 auto;
-          display: block;
-          object-position: bottom;
-        }
-        .hero .slider-text {
-          min-height: unset !important;
-          padding-top: 0 !important;
-          padding-bottom: 0 !important;
-          gap: 0 !important;
-        }
-        .hero .slider-item {
-          padding-top: 0 !important;
-          padding-bottom: 0 !important;
-        }
-        /* Collapse row min-height on mobile */
-        .hero .row.slider-text {
-          min-height: unset !important;
-        }
-        /* Remove bottom margin from buttons to tighten gap */
-        .hero .text .d-flex.flex-wrap {
-          margin-bottom: 0 !important;
-        }
-        .hero .text .d-flex.flex-wrap a {
-          margin-bottom: 0.5rem !important;
-        }
-      }
-    </style>
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-    
-    <div id="custom-loader">
-      <div class="loader-content">
-        <div class="loader-circle"></div>
-        <div class="loader-text">SUJAL</div>
+    <!-- ========== Stats ========== -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container">
+        <ul class="stats__list" data-reveal-stagger>
+          <li class="stats__item"><span class="stats__num"><span data-count="10" data-suffix="+">10+</span></span><span class="mono muted">Shipped projects</span></li>
+          <li class="stats__item"><span class="stats__num"><span data-count="5">5</span></span><span class="mono muted">Client businesses</span></li>
+          <li class="stats__item"><span class="stats__num"><span data-count="3">3</span></span><span class="mono muted">Internships</span></li>
+          <li class="stats__item"><span class="stats__num"><span data-count="100" data-suffix="+">100+</span></span><span class="mono muted">App downloads</span></li>
+          <li class="stats__item"><span class="stats__num"><span data-count="9.3" data-decimals="1">9.3</span></span><span class="mono muted">CGPA, B.E. IT</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== (01) About ========== -->
+    <section class="section section--paper about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(01)</span><span>About</span><span class="meta">Ratnagiri, Maharashtra</span></div>
+        <h2 class="sr-only" id="about-title">About Sujal</h2>
+
+        <p class="about__statement" data-split>
+          I’m a full-stack developer and <em>Flutter engineer</em> who builds the quiet machinery behind real businesses — <em>apps, CRMs and automations</em> that teams open every morning and customers never have to think about.
+        </p>
+
+        <div class="about__grid">
+          <div class="about__copy" data-reveal>
+            <p>From a compost &amp; biogas company’s full operations app to a clinic’s patient-growth platform, I take products from the first conversation to the Play Store and production — design, frontend, backend, WhatsApp flows and the cloud they run on.</p>
+            <p>I care about the boring details that make software trustworthy: fast loads, clear states, sensible data and handover that a small team can actually own.</p>
+            <a class="link-line" href="Sujal_Resume.pdf" target="_blank" rel="noopener">Download résumé ↗</a>
+          </div>
+
+          <div class="about__edu" data-reveal>
+            <h3 class="mono about__edu-title">Education</h3>
+            <table class="edu">
+              <tbody>
+                <tr>
+                  <th scope="row" class="mono">2022 — 2026</th>
+                  <td><strong>B.E. Information Technology</strong><span>Finolex Academy of Management and Technology</span></td>
+                  <td class="mono edu__res">CGPA 9.3</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">HSC</th>
+                  <td><strong>Higher Secondary</strong><span>DBJ College, Chiplun</span></td>
+                  <td class="mono edu__res">85.5%</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="mono">SSC</th>
+                  <td><strong>Secondary School</strong><span>Paranjape Motiwale Highschool</span></td>
+                  <td class="mono edu__res">94.2% · Rank 1</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== (02) Selected Work ========== -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(02)</span><span>Selected Work</span><span class="meta">2022 — 2026</span></div>
+        <div class="work__head">
+          <h2 class="h1" id="work-title" data-split>Selected <em class="italic">work</em></h2>
+          <p class="work__intro muted" data-reveal>Products I’ve designed, engineered and shipped — own products, client platforms and the odd experiment.</p>
+        </div>
+
+        <div class="work__cols mono muted" aria-hidden="true">
+          <span>No.</span><span>Project</span><span>Type</span><span>Status</span><span>Year</span><span></span>
+        </div>
+        <ol class="work__list" id="work-list" data-reveal-stagger></ol>
+        <noscript>
+          <p class="work__noscript"><a class="link-line" href="projects.html">Browse all projects →</a></p>
+        </noscript>
+
+        <div class="work__all">
+          <a class="btn" href="projects.html" data-magnetic>All projects <span class="work__count">(10)</span> →</a>
+        </div>
+      </div>
+      <div class="preview" aria-hidden="true"><div class="preview__inner"><div class="preview__track"></div></div></div>
+    </section>
+
+    <!-- ========== Marquee ========== -->
+    <section class="marquee-band" aria-label="Services">
+      <div class="marquee" data-marquee data-speed="80">
+        <span class="marquee__item">Full-stack web</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Flutter apps</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">WhatsApp &amp; n8n automation</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">AI agents</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Cloud &amp; DevOps</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Product UI/UX</span><span class="marquee__sep" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <!-- ========== (03) Services ========== -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(03)</span><span>Services</span><span class="meta">06 disciplines</span></div>
+        <div class="services__head">
+          <h2 class="h1" id="services-title" data-split>What I <em class="italic">do</em></h2>
+          <p class="muted services__intro" data-reveal>One person from idea to production. Pick a row to see how I work on it.</p>
+        </div>
+
+        <ul class="acc" data-reveal-stagger>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-1" aria-expanded="false" aria-controls="svc-1-panel">
+                <span class="acc__idx mono">01</span><span class="acc__title">Full-stack web</span><span class="acc__sub mono muted">Next.js · MERN · TanStack</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-1-panel" role="region" aria-labelledby="svc-1">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Production web platforms — dashboards, CRMs, booking flows and brand sites — built on typed, tested, fast stacks and deployed so they stay fast.</p>
+                <ul class="acc__tags"><li class="tag">Next.js</li><li class="tag">React</li><li class="tag">TanStack Start</li><li class="tag">Node.js</li><li class="tag">Supabase</li><li class="tag">MongoDB</li></ul>
+              </div></div>
+            </div>
+          </li>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-2" aria-expanded="false" aria-controls="svc-2-panel">
+                <span class="acc__idx mono">02</span><span class="acc__title">Flutter apps</span><span class="acc__sub mono muted">Android · iOS · Play Store</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-2-panel" role="region" aria-labelledby="svc-2">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Cross-platform apps shipped to the Play Store — orders, billing, chat, maps and push notifications, with over-the-air updates so fixes land the same day.</p>
+                <ul class="acc__tags"><li class="tag">Flutter</li><li class="tag">Dart</li><li class="tag">Firebase</li><li class="tag">Shorebird</li><li class="tag">Google Maps</li></ul>
+              </div></div>
+            </div>
+          </li>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-3" aria-expanded="false" aria-controls="svc-3-panel">
+                <span class="acc__idx mono">03</span><span class="acc__title">WhatsApp &amp; n8n automation</span><span class="acc__sub mono muted">Bookings · payments · follow-ups</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-3-panel" role="region" aria-labelledby="svc-3">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Booking, payment, feedback and OTP flows on the WhatsApp Business Cloud API, orchestrated in n8n — so small teams stop copy-pasting and customers get answers instantly.</p>
+                <ul class="acc__tags"><li class="tag">WhatsApp Cloud API</li><li class="tag">n8n</li><li class="tag">Webhooks</li><li class="tag">Node.js</li><li class="tag">MongoDB</li></ul>
+              </div></div>
+            </div>
+          </li>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-4" aria-expanded="false" aria-controls="svc-4-panel">
+                <span class="acc__idx mono">04</span><span class="acc__title">AI integrations &amp; agents</span><span class="acc__sub mono muted">RAG · assistants · MCP</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-4-panel" role="region" aria-labelledby="svc-4">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Reply assistants, knowledge bases and analytics — wired into the product where they genuinely save time, not bolted on for the demo.</p>
+                <ul class="acc__tags"><li class="tag">Gemini</li><li class="tag">RAG</li><li class="tag">pgvector</li><li class="tag">MCP</li><li class="tag">Python</li></ul>
+              </div></div>
+            </div>
+          </li>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-5" aria-expanded="false" aria-controls="svc-5-panel">
+                <span class="acc__idx mono">05</span><span class="acc__title">Cloud &amp; DevOps</span><span class="acc__sub mono muted">GCP · AWS · Docker</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-5-panel" role="region" aria-labelledby="svc-5">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Containerised services on Google Cloud Run and AWS, sensible environments and deploy pipelines that keep releases boring — in the best way.</p>
+                <ul class="acc__tags"><li class="tag">Docker</li><li class="tag">Cloud Run</li><li class="tag">GCP</li><li class="tag">AWS</li><li class="tag">Vercel</li></ul>
+              </div></div>
+            </div>
+          </li>
+          <li class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__btn" type="button" id="svc-6" aria-expanded="false" aria-controls="svc-6-panel">
+                <span class="acc__idx mono">06</span><span class="acc__title">Product UI/UX</span><span class="acc__sub mono muted">Flows · systems · motion</span><span class="acc__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="svc-6-panel" role="region" aria-labelledby="svc-6">
+              <div class="acc__inner"><div class="acc__body">
+                <p>Interfaces that feel considered: information architecture, flows and small design systems in Figma before a line of code, then motion that explains rather than decorates.</p>
+                <ul class="acc__tags"><li class="tag">Figma</li><li class="tag">Design systems</li><li class="tag">Tailwind</li><li class="tag">shadcn/ui</li><li class="tag">GSAP</li></ul>
+              </div></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== (04) Experience ========== -->
+    <section class="section experience" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(04)</span><span>Experience</span><span class="meta">2024 — Present</span></div>
+        <h2 class="h1" id="exp-title" data-split>Where I’ve <em class="italic">worked</em></h2>
+
+        <ol class="exp" data-reveal-stagger>
+          <li class="exp__row">
+            <span class="exp__period mono">Dec 2025 — Present</span>
+            <h3 class="exp__role">Full Stack Developer Intern</h3>
+            <span class="exp__company">Aivalytics <span class="muted">· Remote</span></span>
+            <p class="exp__impact muted">Built scalable product modules and integrated AI/ML APIs — deployments now 40% faster.</p>
+          </li>
+          <li class="exp__row">
+            <span class="exp__period mono">Apr — Sep 2025</span>
+            <h3 class="exp__role">Software Engineer Intern</h3>
+            <span class="exp__company">WebTestPro</span>
+            <p class="exp__impact muted">Led a UI/UX revamp, lifted mobile responsiveness by 35% and automated Lighthouse audits.</p>
+          </li>
+          <li class="exp__row">
+            <span class="exp__period mono">Jun 2024</span>
+            <h3 class="exp__role">Web Developer Intern</h3>
+            <span class="exp__company">Gadre Infotech</span>
+            <p class="exp__impact muted">Shipped 10+ features in a team of six and cut server load time by 25%.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== (05) Testimonials ========== -->
+    <section class="section quotes" id="testimonials" aria-labelledby="quotes-title" aria-roledescription="carousel">
+      <div class="container">
+        <div class="section-label"><span class="idx">(05)</span><span>Words from clients</span><span class="meta"><span class="quotes__counter" aria-hidden="true">01 / 03</span></span></div>
+        <h2 class="sr-only" id="quotes-title">Words from clients</h2>
+
+        <div class="quotes__stage" id="quotes-stage">
+          <ul class="quotes__list" id="quotes-list">
+            <li class="quote">
+              <blockquote class="quote__text">“Sujal digitized our organic waste management with incredible efficiency. His integration of WhatsApp API and automated workflows completely transformed how we handle customer service.”</blockquote>
+              <div class="quote__by"><img class="quote__photo" src="images/testimonials/manish_apte.jpg" alt="" width="56" height="56" loading="lazy"><span><strong>Manish Apte</strong><span class="mono muted">Ratnagreen Techno Services</span></span></div>
+            </li>
+            <li class="quote">
+              <blockquote class="quote__text">“The mess management app Sujal developed reduced our manual workload by over 60%. His ability to simplify complex billing and booking systems is truly impressive for an engineer.”</blockquote>
+              <div class="quote__by"><img class="quote__photo" src="images/testimonials/sandeep_tambe.jpg" alt="" width="56" height="56" loading="lazy"><span><strong>Sandeep Tambe</strong><span class="mono muted">Prasanna Caterers</span></span></div>
+            </li>
+            <li class="quote">
+              <blockquote class="quote__text">“Sujal delivered a stunning brand website that perfectly captured our premium vision. His technical expertise paired with an eye for modern UI design made him our top choice.”</blockquote>
+              <div class="quote__by"><img class="quote__photo" src="images/testimonials/prashant_paranjape.png" alt="" width="56" height="56" loading="lazy"><span><strong>Dr. Prashant Paranjape</strong><span class="mono muted">Amrapali Homestay</span></span></div>
+            </li>
+          </ul>
+
+          <div class="quotes__controls">
+            <button class="quotes__btn" type="button" data-quote="prev" aria-label="Previous testimonial" data-magnetic>←</button>
+            <span class="quotes__count mono" aria-live="polite"><span class="quotes__current">01</span> / <span class="quotes__total">03</span></span>
+            <button class="quotes__btn" type="button" data-quote="next" aria-label="Next testimonial" data-magnetic>→</button>
+            <span class="quotes__progress" aria-hidden="true"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== (06) Stack ========== -->
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(06)</span><span>Stack</span><span class="meta">21 tools</span></div>
+        <div class="stack__grid">
+          <h2 class="h2" id="stack-title" data-split>Tools I reach for, <em class="italic">daily.</em></h2>
+          <ul class="stack__tags" data-reveal-stagger>
+            <li class="tag">Flutter</li><li class="tag">Dart</li><li class="tag">React</li><li class="tag">Next.js</li><li class="tag">TanStack</li><li class="tag">TypeScript</li><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">Python</li><li class="tag">Flask</li><li class="tag">Firebase</li><li class="tag">Supabase</li><li class="tag">MongoDB</li><li class="tag">MySQL</li><li class="tag">PostgreSQL</li><li class="tag">n8n</li><li class="tag">Docker</li><li class="tag">GCP</li><li class="tag">AWS</li><li class="tag">Git</li><li class="tag">Figma</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== (07) Contact ========== -->
+    <section class="section section--paper contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-label"><span class="idx">(07)</span><span>Contact</span><span class="meta">Replies within 24h</span></div>
+        <h2 class="contact__title display" id="contact-title" data-split>Let’s <em class="italic">talk.</em></h2>
+
+        <div class="contact__grid">
+          <div class="contact__aside" data-reveal>
+            <p class="lead">Have a product, a process that eats your team’s day, or an idea that needs a first version? Tell me about it.</p>
+            <dl class="contact__links">
+              <div><dt class="mono">Email</dt><dd><a class="link-line" href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a></dd></div>
+              <div><dt class="mono">Phone</dt><dd><a class="link-line" href="tel:+919359742537">+91 9359742537</a></dd></div>
+              <div><dt class="mono">WhatsApp</dt><dd><a class="link-line" href="https://wa.me/919359742537" target="_blank" rel="noopener">Message me ↗</a></dd></div>
+              <div><dt class="mono">Elsewhere</dt><dd><a class="link-line" href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank" rel="noopener">LinkedIn ↗</a> <a class="link-line" href="https://github.com/Sujal-85" target="_blank" rel="noopener">GitHub ↗</a></dd></div>
+            </dl>
+          </div>
+
+          <form class="form" id="contactForm" novalidate data-reveal>
+            <div class="form__row form__row--2">
+              <div class="field">
+                <input class="field__input" type="text" id="name" name="name" placeholder=" " autocomplete="name" required>
+                <label class="field__label" for="name">Your name</label>
+              </div>
+              <div class="field">
+                <input class="field__input" type="email" id="email" name="email" placeholder=" " autocomplete="email" required>
+                <label class="field__label" for="email">Email address</label>
+              </div>
+            </div>
+            <div class="field">
+              <input class="field__input" type="text" id="subject" name="subject" placeholder=" " required>
+              <label class="field__label" for="subject">Subject</label>
+            </div>
+            <div class="field">
+              <textarea class="field__input field__input--area" id="message" name="message" rows="4" placeholder=" " required></textarea>
+              <label class="field__label" for="message">Tell me about the project</label>
+            </div>
+            <div class="form__foot">
+              <button class="btn btn--solid form__submit" type="submit" id="submitBtn" data-magnetic><span class="form__btn-label">Send message</span> <span aria-hidden="true">→</span></button>
+              <p class="form__status mono" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__big display">Let’s build something <em class="italic">rare.</em></p>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <span class="mono">Say hello</span>
+          <ul>
+            <li><a class="footer__email" href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a></li>
+            <li><a href="tel:+919359742537">+91 9359742537</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <span class="mono">Elsewhere</span>
+          <ul>
+            <li><a href="https://github.com/Sujal-85" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://play.google.com/store/apps/dev?id=7016254060856930064" target="_blank" rel="noopener">Play Store ↗</a></li>
+            <li><a href="https://wa.me/919359742537" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <span class="mono">Based in</span>
+          <ul><li>Ratnagiri, Maharashtra</li><li>India</li></ul>
+        </div>
+        <div class="footer__col">
+          <span class="mono">Local time</span>
+          <ul><li><span data-clock>IST</span></li></ul>
+        </div>
+      </div>
+      <div class="footer__bottom mono muted">
+        <span>© 2026 Sujal Khedekar</span>
+        <a href="#main">Back to top ↑</a>
       </div>
     </div>
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Sujal<span>.</span></a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+  </footer>
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li>
-	          <li class="nav-item"><a href="#skills-section" class="nav-link"><span>Skills</span></a></li>
-	          <li class="nav-item"><a href="projects.html" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#testimony-section" class="nav-link"><span>Testimonials</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-            <li class="nav-item"><a href="Sujal_Resume.pdf" download="Sujal_Khedekar_Resume.pdf" class="btn btn-primary py-2 px-2">Download CV</a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-    <section id="home-section" class="hero">
-      <div class="slider-item" style="min-height: 100vh; background: radial-gradient(circle at 70% 30%, #1a1a1a 0%, #000 100%); position: relative; overflow: hidden;">
-        <!-- Animated Background Elements -->
-        <div style="position: absolute; top: -10%; right: -10%; width: 40%; height: 40%; background: radial-gradient(circle, rgba(255, 189, 57, 0.05) 0%, transparent 70%); filter: blur(80px); z-index: 0;"></div>
-        <div style="position: absolute; bottom: -5%; left: -5%; width: 30%; height: 30%; background: radial-gradient(circle, rgba(255, 189, 57, 0.03) 0%, transparent 70%); filter: blur(60px); z-index: 0;"></div>
-        
-      	<div class="overlay"></div>
-        <div class="container" style="position: relative; z-index: 1;">
-          <div class="row d-md-flex no-gutters slider-text align-items-center" style="min-height: 100vh;">
-            <div class="col-md-6 order-md-last d-flex align-items-end justify-content-center" style="min-height: 80vh;">
-              <img src="images/bg_1.png" alt="Sujal Khedekar" style="width: 100%; height: auto; max-height: 85vh; object-fit: contain; mix-blend-mode: screen; filter: drop-shadow(0 10px 40px rgba(255,189,57,0.15)); position: relative; z-index: 2; -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 90%); mask-image: radial-gradient(circle at center, black 40%, transparent 90%);">
-            </div>
-	          <div class="col-md-6 d-flex align-items-center">
-	          	<div class="text" style="width: 100%;">
-	          		<span class="subheading" style="color: #ffbd39; font-weight: 800; letter-spacing: 6px; text-transform: uppercase; display: block; margin-bottom: 20px; opacity: 0.8;">Full Stack Craftsman</span>
-		            <h1 class="mb-4" style="font-size: 72px; line-height: 1; font-weight: 900; letter-spacing: -2px;">Hello, I'm <br><span style="background: linear-gradient(135deg, #ffbd39 0%, #ff9f1a 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Sujal Khedekar</span></h1>
-		            <h2 class="mb-5" style="font-size: 28px; color: rgba(255,255,255,0.8); font-weight: 500;">Creative <span id="typed-text" style="color: #ffbd39; font-weight: 700;"></span></h2>
-		            <div class="d-flex flex-wrap justify-content-center justify-content-md-start">
-                  <a href="#contact-section" class="btn btn-primary py-3 px-5 mr-3 mb-3">Let's Connect</a> 
-                  <a href="projects.html" class="btn btn-outline-white py-3 px-5 mb-3">Explore Work</a>
-                </div>
-	            </div>
-	          </div>
-        	</div>
-        </div>
-      </div>
-    </section>
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        var typed = new Typed('#typed-text', {
-          strings: ['Full Stack Developer', 'Flutter Engineer', 'Automation Expert', 'UI/UX Enthusiast'],
-          typeSpeed: 60,
-          backSpeed: 30,
-          loop: true,
-          backDelay: 2000
-        });
-
-        // Hero Content Animation
-        gsap.from(".hero .text > *", {
-          opacity: 0,
-          y: 50,
-          duration: 1,
-          stagger: 0.2,
-          ease: "power4.out",
-          delay: 2 // After loader
-        });
-
-        gsap.from(".hero .img", {
-          opacity: 0,
-          scale: 0.8,
-          duration: 1.5,
-          ease: "expo.out",
-          delay: 1.8,
-          onComplete: () => {
-            // Floating animation
-            gsap.to(".hero .img", {
-              y: 20,
-              duration: 3,
-              repeat: -1,
-              yoyo: true,
-              ease: "sine.inOut"
-            });
-          }
-        });
-      });
-    </script>
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-    		<div class="row d-flex">
-    			<div class="col-md-6 col-lg-5 d-none d-md-flex">
-    				<div class="img-about img d-flex align-items-stretch">
-    					<div class="overlay"></div>
-	    				<div class="img d-flex align-self-stretch align-items-center justify-content-center" style="background: transparent !important;">
-                <img src="images/bg_1.png" alt="About Sujal" style="width: 100%; height: auto; max-height: 100%; object-fit: contain; mix-blend-mode: screen; filter: brightness(1.1); -webkit-mask-image: radial-gradient(circle at center, black 50%, transparent 95%); mask-image: radial-gradient(circle at center, black 50%, transparent 95%);">
-	    				</div>
-    				</div>
-    			</div>
-    			<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-    				<div class="row justify-content-start pb-3">
-		          <div class="col-md-12 heading-section">
-		            <h2 class="mb-4">About Me</h2>
-		            <p>Highly motivated final-year IT engineering student with a 9.3 CGPA. Strong expertise in full stack web development, Flutter mobile apps, cloud platforms (AWS, GCP), and AI/ML API integrations. Has delivered real-world freelancing projects, sponsored college projects, and 3 professional internships.</p>
-		            <ul class="about-info mt-4 px-md-0 px-2">
-		            	<li class="d-flex"><span>Name:</span> <span>Sujal Khedekar</span></li>
-		            	<li class="d-flex"><span>Date of birth:</span> <span>December 02, 2004</span></li>
-		            	<li class="d-flex"><span>Address:</span> <span>Ratnagiri, Maharashtra, India</span></li>
-		            	<li class="d-flex"><span>Zip code:</span> <span>415612</span></li>
-		            	<li class="d-flex"><span>Email:</span> <span>khedekarsujay720@gmail.com</span></li>
-		            	<li class="d-flex"><span>Phone: </span> <span>+91 9359742537</span></li>
-		            </ul>
-		          </div>
-		        </div>
-	          <div class="counter-wrap ftco-animate d-flex mt-md-3">
-              <div class="text">
-              	<p class="mb-4">
-	                <span class="number" data-number="20">0</span>
-	                <span>Projects Handled</span>
-                </p>
-                <p><span class="number" data-number="3">0</span> <span>Internships Completed</span></p>
-                <p><a href="#contact-section" class="btn btn-primary py-3 px-3">Hire Me</a></p>
-              </div>
-	          </div>
-	        </div>
-        </div>
-    	</div>
-    </section>
-
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Highly motivated final-year IT engineering student with a 9.3 CGPA. Strong expertise in full stack web development, Flutter mobile apps, and cloud platforms.</p>
-          </div>
-        </div>
-    		<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2022-2026</span>
-    					<h2>Bachelor of Engineering - IT</h2>
-    					<span class="position">Finolex Academy of Management and Technology</span>
-    					<p class="mt-4">Current CGPA: 9.3 (Sem 7). Focusing on Advanced Web Technologies and Mobile Application Development.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2020-2022</span>
-    					<h2>HSC - Science</h2>
-    					<span class="position">DBJ College, Chiplun</span>
-    					<p class="mt-4">Percentage: 85.50%. Core subjects: Physics, Chemistry, Mathematics, and Computer Science.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2010-2020</span>
-    					<h2>SSC</h2>
-    					<span class="position">Paranjape Motiwale Highschool, Ratnagiri</span>
-    					<p class="mt-4">Percentage: 94.20%. School Rank 1 in SSC Board Examination.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Dec 2025 - Present</span>
-    					<h2>Full Stack Developer Intern</h2>
-    					<span class="position">Aivalytics (Remote)</span>
-    					<p class="mt-4">Building scalable full stack modules — reduced deployment time by 40%. Integrating AI/ML APIs and cloud-based services for internal dashboards.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Apr 2025 - Sep 2025</span>
-    					<h2>Software Engineer Intern</h2>
-    					<span class="position">WebTestPro / Software Engineering</span>
-    					<p class="mt-4">Revamped UI/UX for a high-traffic testing platform — improved mobile responsiveness by 35% and integrated automated Lighthouse auditing tools.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Jun 2024</span>
-    					<h2>Web Developer Intern</h2>
-    					<span class="position">Gadre Infotech Pvt. Ltd.</span>
-    					<p class="mt-4">Built a web-based fantasy project with a team of 6. Reduced server-side load time by 25%. Implemented 10+ interactive features.</p>
-    				</div>
-    			</div>
-    		</div>
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="Sujal_Resume.pdf" download="Sujal_Khedekar_Resume.pdf" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div>
-    	</div>
-    </section>
-
-    <section class="ftco-section" id="services-section">
-    	<div class="container">
-    		<div class="row justify-content-center py-5 mt-5">
-          <div class="col-md-12 heading-section text-center">
-          	<h1 class="big big-2">Services</h1>
-            <h2 class="mb-4">Services</h2>
-            <p>Specialized in building scalable web applications, cross-platform mobile apps, and automated business workflows.</p>
-          </div>
-        </div>
-    		<div class="row">
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-analysis"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Full Stack Web Development</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-flasks"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Flutter App Development</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-ideas"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">n8n Business Automation</h3>
-							</div>
-						</a>
-					</div>
-
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-analysis"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Cloud &amp; DevOps (AWS/GCP)</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-flasks"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">AI/ML API Integration</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#" class="services-1">
-							<span class="icon">
-								<i class="flaticon-ideas"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">UI/UX Design</h3>
-							</div>
-						</a>
-					</div>
-				</div>
-    	</div>
-    </section>
-
-		
-		<section class="ftco-section" id="skills-section">
-			<div class="container">
-				<div class="row justify-content-center pb-5">
-          <div class="col-md-12 heading-section text-center">
-          	<h1 class="big big-2" style="opacity: 0.03; font-weight: 900; letter-spacing: 15px;">Skills</h1>
-            <h2 class="mb-4" style="font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">My Technical Expertise</h2>
-            <p style="color: rgba(255,255,255,0.6); max-width: 700px; margin: 0 auto 50px;">A comprehensive overview of my expertise in full-stack development, mobile applications, and automation.</p>
-          </div>
-        </div>
-				<div class="row">
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-code mr-2" style="color: #ffbd39;"></span>Full Stack Development (Next.js/MERN)</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="95"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:95%">
-							    <span>95%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-mobile mr-2" style="color: #ffbd39;"></span>Flutter Mobile Apps</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-2" role="progressbar" aria-valuenow="90"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:90%">
-							    <span>90%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-gears mr-2" style="color: #ffbd39;"></span>n8n & Business Automation</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="92"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:92%">
-							    <span>92%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-cloud mr-2" style="color: #ffbd39;"></span>Cloud & DevOps (AWS/GCP)</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-4" role="progressbar" aria-valuenow="80"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:80%">
-							    <span>80%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-microchip mr-2" style="color: #ffbd39;"></span>AI/ML API Integration</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-5" role="progressbar" aria-valuenow="85"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:85%">
-							    <span>85%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-md-6 animate-box">
-						<div class="progress-wrap ftco-animate">
-							<h3><span class="icon-paint-brush mr-2" style="color: #ffbd39;"></span>UI/UX Design & Figma</h3>
-							<div class="progress">
-							 	<div class="progress-bar color-6" role="progressbar" aria-valuenow="88"
-							  	aria-valuemin="0" aria-valuemax="100" style="width:88%">
-							    <span>88%</span>
-							  	</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-    <!-- Tech Slider moved to bottom for better flow -->
-
- 
-
-    <section class="ftco-section ftco-project" id="projects-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-12 heading-section text-center">
-          	<h1 class="big big-2">PROJECTS</h1>
-            <h2 class="mb-4">Featured Work</h2>
-            <p>From digitizing mess operations to building automated web testing platforms, here are some of my major projects.</p>
-          </div>
-        </div>
-    		<div class="row">
-    			<!-- Project 1: Prasanna Caterers App -->
-    			<div class="col-md-12 mb-5">
-    				<div class="project-zigzag project-card android ftco-animate">
-    					<div class="row">
-    						<div class="col-md-12">
-    							<div class="project-img mb-4">
-                    <a href="images/projects/prasanna.jpg" class="image-popup">
-                      <img src="images/projects/prasanna.jpg" alt="Prasanna Caterers">
-                    </a>
-                  </div>
-    						</div>
-    						<div class="col-md-12 project-info py-4 text-center">
-    							<span class="category-badge">Sponsored College Project</span>
-    							<h2 class="mb-3"><a href="projects.html" style="color: #fff; font-size: 40px; font-weight: 800;">Prasanna Caterers App</a></h2>
-    							<p class="px-md-5">Digitized mess operations including meal booking, billing, and payments. Successfully reduced manual workload by over 60% through automation and real-time tracking.</p>
-    							<div class="tech-stack mb-4">
-    								<span class="badge badge-primary mr-1"><i class="icon-mobile mr-1"></i>Flutter</span>
-    								<span class="badge badge-primary mr-1"><i class="icon-google mr-1"></i>Firebase</span>
-    								<span class="badge badge-primary mr-1"><i class="icon-money mr-1"></i>UPI Integration</span>
-    								<span class="badge badge-primary mr-1"><i class="icon-database mr-1"></i>MongoDB</span>
-    							</div>
-                  <div class="d-flex justify-content-center flex-wrap">
-    							  <a href="https://play.google.com/store/apps/details?id=com.finolex.mess" target="_blank" class="btn btn-primary px-5 py-3 mr-3 mb-2">Play Store</a>
-                    <a href="https://github.com/Sujal-85/finolex-mess" target="_blank" class="btn btn-outline-white px-5 py-3 mb-2">GitHub Code</a>
-                  </div>
-    						</div>
-    					</div>
-    				</div>
-    			</div>
-
-    			<!-- Project 2: Ratnagreen Techno Services App -->
-    			<div class="col-md-12 mb-5">
-    				<div class="project-zigzag project-card android automation ftco-animate">
-    					<div class="row">
-    						<div class="col-md-12">
-    							<div class="project-img mb-4">
-                    <a href="images/projects/ratnagreen.jpg" class="image-popup">
-                      <img src="images/projects/ratnagreen.jpg" alt="Ratnagreen">
-                    </a>
-                  </div>
-    						</div>
-    						<div class="col-md-12 project-info py-4 text-center">
-    							<span class="category-badge">Freelancing Project</span>
-    							<h2 class="mb-3"><a href="projects.html" style="color: #fff; font-size: 40px; font-weight: 800;">Ratnagreen Techno Services</a></h2>
-    							<p class="px-md-5">Digitized organic waste management (Compost/Biogas). Integrated WhatsApp Business API for real-time customer updates and automated service notifications using n8n workflows.</p>
-    							<div class="tech-stack mb-4">
-    								<span class="badge badge-primary mr-1">Flutter</span>
-    								<span class="badge badge-primary mr-1">Firebase</span>
-    								<span class="badge badge-primary mr-1">n8n</span>
-    								<span class="badge badge-primary mr-1">WhatsApp API</span>
-                    <span class="badge badge-primary mr-1">Google Cloud</span>
-    							</div>
-                  <div class="d-flex justify-content-center flex-wrap">
-    							  <a href="https://play.google.com/store/apps/details?id=com.ratnagreen.business" target="_blank" class="btn btn-primary px-5 py-3 mr-3 mb-2">Play Store</a>
-                    <a href="projects.html" class="btn btn-outline-white px-5 py-3 mb-2">View Details</a>
-                  </div>
-    						</div>
-    					</div>
-    				</div>
-    			</div>
-
-    			<!-- Project 3: WebTestPro -->
-    			<div class="col-md-12 mb-5">
-    				<div class="project-zigzag project-card fullstack automation ftco-animate">
-    					<div class="row">
-    						<div class="col-md-12">
-    							<div class="project-img mb-4">
-                    <a href="images/projects/webtestpro/Screenshot 2026-04-07 214628.png" class="image-popup">
-                      <img src="images/projects/webtestpro/Screenshot 2026-04-07 214628.png" class="d-block w-100" alt="WebTestPro Dashboard">
-                    </a>
-                  </div>
-    						</div>
-    						<div class="col-md-12 project-info py-4 text-center">
-    							<span class="category-badge">Full-Stack AI & Automation</span>
-    							<h2 class="mb-3"><a href="https://webtestpro.vercel.app" target="_blank" style="color: #fff; font-size: 40px; font-weight: 800;">WebTestPro Platform</a></h2>
-    							<p class="px-md-5">A premium automated web testing platform powered by <strong>Python AI Agents</strong> and <strong>n8n</strong> orchestration. Integrated <strong>Playwright</strong> for robust browser automation and scalably deployed using Docker on AWS/GCP.</p>
-    							<div class="tech-stack mb-4">
-    								<span class="badge badge-primary mr-1">Next.js</span>
-    								<span class="badge badge-primary mr-1">Python AI Agents</span>
-                    <span class="badge badge-primary mr-1">n8n Automation</span>
-                    <span class="badge badge-primary mr-1">Playwright</span>
-    								<span class="badge badge-primary mr-1">Docker</span>
-    								<span class="badge badge-primary mr-1">AWS/GCP</span>
-    							</div>
-                  <div class="d-flex justify-content-center flex-wrap">
-    							  <a href="https://webtestpro.vercel.app" target="_blank" class="btn btn-primary px-5 py-3 mr-3 mb-2">Live Demo</a>
-                    <a href="https://github.com/Sujal-85/WebTestPro" target="_blank" class="btn btn-outline-white px-5 py-3 mb-2">GitHub Code</a>
-                  </div>
-    						</div>
-    					</div>
-    				</div>
-    			</div>
-
-    			<!-- Project 4: FlowLink -->
-    			<div class="col-md-12 mb-5">
-    				<div class="project-zigzag project-card android fullstack ftco-animate">
-    					<div class="row">
-    						<div class="col-md-12">
-    							<div class="project-img mb-4">
-                    <a href="images/projects/flowlink.jpg" class="image-popup">
-                      <img src="images/projects/flowlink.jpg" alt="FlowLink Order System">
-                    </a>
-                  </div>
-    						</div>
-    						<div class="col-md-12 project-info py-4 text-center">
-    							<span class="category-badge">Final Year Major Project</span>
-    							<h2 class="mb-3"><a href="projects.html" style="color: #fff; font-size: 40px; font-weight: 800;">FlowLink Order System</a></h2>
-    							<p class="px-md-5">A comprehensive dual-app ecosystem for Customer and Retailer management. Features a robust multi-sector role-based system for Customers, Retailers, and Wholesalers with real-time tracking via Socket.io.</p>
-    							<div class="tech-stack mb-4">
-    								<span class="badge badge-primary mr-1">Flutter</span>
-    								<span class="badge badge-primary mr-1">Node.js</span>
-                    <span class="badge badge-primary mr-1">Socket.io</span>
-    								<span class="badge badge-primary mr-1">Firebase</span>
-                    <span class="badge badge-primary mr-1">JWT</span>
-                    <span class="badge badge-primary mr-1">Google Cloud</span>
-    							</div>
-                  <div class="d-flex justify-content-center flex-wrap">
-                    <a href="https://github.com/Sujal-85/Flowlink" target="_blank" class="btn btn-primary px-5 py-3 mb-2">GitHub Code</a>
-                    <a href="projects.html" class="btn btn-outline-white px-5 py-3 ml-3 mb-2">View Details</a>
-                  </div>
-    						</div>
-    					</div>
-    				</div>
-    			</div>
-
-
-    		</div>
-        <div class="row justify-content-center mt-5">
-          <div class="col-md-7 ftco-animate text-center">
-            <p><a href="projects.html" class="btn btn-primary py-3 px-5">View All Detailed Projects</a></p>
-          </div>
-        </div>
-    	</div>
-    </section>
-
-    <style>
-      .testimony-section {
-        position: relative;
-        overflow: hidden;
-      }
-      .testimony-wrap {
-        background: rgba(255, 255, 255, 0.03);
-        backdrop-filter: blur(10px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 20px;
-        padding: 40px !important;
-        transition: all 0.5s ease;
-        position: relative;
-        margin: 20px 10px;
-      }
-      .testimony-wrap:hover {
-        background: rgba(255, 255, 255, 0.07);
-        transform: translateY(-10px) scale(1.02);
-        border-color: #ffbd39;
-        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-      }
-      .quote-icon {
-        position: absolute;
-        top: 20px;
-        right: 30px;
-        font-size: 50px;
-        color: rgba(255, 189, 57, 0.2);
-        font-family: 'Georgia', serif;
-      }
-      .testimony-wrap .name {
-        color: #ffbd39;
-        font-weight: 700;
-        margin-bottom: 0;
-      }
-      .testimony-wrap .position {
-        font-size: 13px;
-        color: rgba(255,255,255,0.5);
-      }
-      .testimony-wrap .user-img {
-        width: 70px;
-        height: 70px;
-        border-radius: 50%;
-        border: 2px solid #ffbd39;
-        margin-right: 20px;
-      }
-      .testimony-wrap p {
-        font-style: italic;
-        line-height: 1.8;
-      }
-    </style>
-    <section class="ftco-section testimony-section" id="testimony-section">
-      <div class="container">
-        <div class="row justify-content-center pb-5">
-          <div class="col-md-12 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Testimony</h1>
-            <h2 class="mb-4">Client Testimonials</h2>
-            <p>Direct feedback from clients and stakeholders who have experienced my digital solutions first-hand.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-12">
-            <div class="carousel-testimony owl-carousel">
-              <div class="item">
-                <div class="testimony-wrap">
-                  <span class="quote-icon">"</span>
-                  <div class="text">
-                    <p class="mb-4">"Sujal digitized our organic waste management with incredible efficiency. His integration of WhatsApp API and automated workflows completely transformed how we handle customer service."</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/testimonials/manish_apte.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Manish Apte</p>
-		                    <span class="position">Ratnagreen Techno Services</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap">
-                  <span class="quote-icon">"</span>
-                  <div class="text">
-                    <p class="mb-4">"The mess management app Sujal developed reduced our manual workload by over 60%. His ability to simplify complex billing and booking systems is truly impressive for an engineer."</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/testimonials/sandeep_tambe.jpg)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Sandeep Tambe</p>
-		                    <span class="position">Prasanna Caterers</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap">
-                  <span class="quote-icon">"</span>
-                  <div class="text">
-                    <p class="mb-4">"Sujal delivered a stunning brand website that perfectly captured our premium vision. His technical expertise paired with an eye for modern UI design made him our top choice."</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/testimonials/prashant_paranjape.png)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Dr. Prashant Paranjape</p>
-		                    <span class="position">Amrapali Brand</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-              <div class="item">
-                <div class="testimony-wrap">
-                  <span class="quote-icon">"</span>
-                  <div class="text">
-                    <p class="mb-4">"Working with Sujal on the FlowLink ecosystem was seamless. His mastery of real-time tracking and role-based architectures made a complex dual-app system highly reliable."</p>
-                    <div class="d-flex align-items-center">
-                    	<div class="user-img" style="background-image: url(images/testimonials/flowlink.png)"></div>
-                    	<div class="pl-3">
-		                    <p class="name">Team Members</p>
-		                    <span class="position">FlowLink Ecosystem</span>
-		                  </div>
-	                  </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <script>
-      // Testimonial Entry Animations
-      gsap.from(".testimony-wrap", {
-        scrollTrigger: {
-          trigger: "#testimony-section",
-          start: "top 80%"
-        },
-        y: 100,
-        opacity: 0,
-        stagger: 0.2,
-        duration: 1,
-        ease: "power4.out"
-      });
-    </script>
-
-    <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-    	<div class="container">
-				<div class="row d-md-flex align-items-center">
-          <div class="col-6 col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="3">0</strong>
-                <span>Awards</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <div class="d-flex justify-content-center">
-                  <strong class="number" data-number="20">0</strong>
-                  <strong style="color: #ffbd39; font-size: 30px; font-weight: 600;">+</strong>
-                </div>
-                <span>Projects Handled</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <div class="d-flex justify-content-center">
-                  <strong class="number" data-number="7">0</strong>
-                  <strong style="color: #ffbd39; font-size: 30px; font-weight: 600;">+</strong>
-                </div>
-                <span>Certifications</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-6 col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="3">0</strong>
-                <span>Internships</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<div class="container">
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>I'm <span>Available</span> for freelancing</h2>
-						<p>Transforming complex requirements into seamless digital experiences with modern web technologies and smart automation.</p>
-						<p class="mb-0"><a href="#contact-section" class="btn btn-primary py-3 px-5">Hire me</a></p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-    <section class="ftco-section" id="tech-section" style="padding-bottom: 0px !important;">
-      <div class="container">
-        <div class="row justify-content-center mb-4">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h2 class="mb-4">Tech Stack</h2>
-            <p>Empowering businesses with modern technologies and scalable solutions.</p>
-          </div>
-        </div>
-        <div class="row ftco-animate">
-          <div class="col-md-12">
-            <div class="tech-carousel owl-carousel">
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/react.png" alt="React">
-                  <span>React</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/next.png" alt="Next.js">
-                  <span>Next.js</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/node.png" alt="Node.js">
-                  <span>Node.js</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/mongodb.png" alt="MongoDB">
-                  <span>MongoDB</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/firebase.png" alt="Firebase">
-                  <span>Firebase</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/docker.png" alt="Docker">
-                  <span>Docker</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/git.png" alt="Git">
-                  <span>Git</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/github.png" alt="GitHub">
-                  <span>GitHub</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/Google.png" alt="GCP">
-                  <span>GCP</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/mysql.png" alt="MySQL">
-                  <span>MySQL</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/flask.png" alt="Flask">
-                  <span>Flask</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/npm.png" alt="NPM">
-                  <span>NPM</span>
-                </div>
-              </div>
-              <div class="item">
-                <div class="tech-icon-item text-center">
-                  <img src="images/icons/n8n.png" alt="n8n">
-                  <span>n8n</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section" style="padding-top: 0px !important;">
-      <div class="container">
-      	<div class="row justify-content-center mb-0">
-          <div class="col-md-7 heading-section text-center">
-            <h2 class="mb-4">Contact Me</h2>
-            <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5 justify-content-center">
-          <div class="col-3 col-md-6 col-lg-3 d-flex ftco-animate px-1">
-          	<div class="align-self-stretch box p-2 p-md-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Ratnagiri, Maharashtra, India</p>
-	          </div>
-          </div>
-          <div class="col-3 col-md-6 col-lg-3 d-flex ftco-animate px-1">
-          	<div class="align-self-stretch box p-2 p-md-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://9359742537">+91 9359742537</a></p>
-	          </div>
-          </div>
-          <div class="col-3 col-md-6 col-lg-3 d-flex ftco-animate px-1">
-          	<div class="align-self-stretch box p-2 p-md-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p style="word-break: break-all;"><a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-3 col-md-6 col-lg-3 d-flex ftco-animate px-1">
-          	<div class="align-self-stretch box p-2 p-md-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Website</h3>
-	            <p style="word-break: break-all;"><a href="https://portfolio.creoai.in">portfolio.creoai.in</a></p>
-	          </div>
-          </div>
-        </div>
-
-        <div class="row no-gutters block-9">
-          <div class="col-md-6 order-md-last d-flex">
-            <form id="contactForm" class="bg-light p-4 p-md-5 contact-form">
-              <div class="form-group">
-                <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
-              </div>
-              <div class="form-group">
-                <input type="email" id="email" name="email" class="form-control" placeholder="Your Email" required>
-              </div>
-              <div class="form-group">
-                <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject" required>
-              </div>
-              <div class="form-group">
-                <textarea name="message" id="message" cols="30" rows="7" class="form-control" placeholder="Message" required></textarea>
-              </div>
-              <div class="form-group">
-                <input type="submit" id="submitBtn" value="Send Message" class="btn btn-primary py-3 px-5">
-              </div>
-              <div id="formStatus" class="mt-3" style="display: none;"></div>
-            </form>
-          
-          </div>
-
-          <div class="col-md-6 d-flex">
-          	<div class="img" style="background-image: url(images/bg_1.png); background-color: rgb(123, 73, 73);"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-		
-
-    <footer class="ftco-footer ftco-section">
-      <div class="container">
-        <div class="row mb-5">
-          <div class="col-md text-center text-md-left">
-            <div class="ftco-footer-widget mb-4">
-              <h2 class="ftco-heading-2">About</h2>
-              <p>Sujal Khedekar is a Full Stack Developer and Flutter Engineer focused on building scalable web apps and high-performance mobile applications with AI integrations.</p>
-            </div>
-          </div>
-          <div class="col-md text-center text-md-left">
-            <div class="ftco-footer-widget mb-4 ml-md-4">
-              <h2 class="ftco-heading-2">Links</h2>
-              <ul class="list-unstyled">
-                <li><a href="#home-section"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
-                <li><a href="#about-section"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
-                <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Services</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Projects</a></li>
-                <li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md text-center text-md-left">
-             <div class="ftco-footer-widget mb-4">
-              <h2 class="ftco-heading-2">Services</h2>
-              <ul class="list-unstyled">
-                <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Full Stack Development</a></li>
-                <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Flutter Mobile Apps</a></li>
-                <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>n8n Business Automation</a></li>
-                <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>Cloud & DevOps</a></li>
-                <li><a href="#"><span class="icon-long-arrow-right mr-2"></span>UI/UX Design</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md text-center text-md-left">
-            <div class="ftco-footer-widget mb-4">
-            	<h2 class="ftco-heading-2">Have a Questions?</h2>
-            	<div class="block-23 mb-3">
-	              <ul>
-	                <li><span class="icon icon-map-marker"></span><span class="text">Ratnagiri, Maharashtra, India</span></li>
-	                <li><a href="#"><span class="icon icon-phone"></span><span class="text">+91 9359742537</span></a></li>
-	                <li><a href="#"><span class="icon icon-envelope"></span><span class="text">khedekarsujay720@gmail.com</span></a></li>
-	              </ul>
-	            </div>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <div class="ftco-footer-widget mb-4">
-              <ul class="ftco-footer-social list-unstyled mb-4">
-                <li class="ftco-animate"><a href="https://www.instagram.com/thesujay_k.94/" target="_blank" title="Instagram"><span class="icon-instagram"></span></a></li>
-                <li class="ftco-animate"><a href="https://github.com/Sujal-85" target="_blank"><span class="icon-github"></span></a></li>
-                <li class="ftco-animate"><a href="https://gitlab.com/khedekarsujay720" target="_blank"><span class="icon-gitlab"></span></a></li>
-                <li class="ftco-animate"><a href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank"><span class="icon-linkedin"></span></a></li>
-              </ul>
-            </div>
-            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved
-  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-          </div>
-        </div>
-      </div>
-    </footer>
-    <!-- Social Sidebar -->
-    <div class="social-sidebar ftco-animate">
-      <a href="https://wa.me/919359742537" target="_blank" data-label="WhatsApp">
-        <span class="icon-whatsapp"></span>
-      </a>
-      <a href="https://www.instagram.com/thesujay_k.94/" target="_blank" data-label="Instagram">
-        <span class="icon-instagram"></span>
-      </a>
-      <a href="https://github.com/Sujal-85" target="_blank" data-label="GitHub">
-        <span class="icon-github"></span>
-      </a>
-      <a href="https://gitlab.com/khedekarsujay720" target="_blank" data-label="GitLab">
-        <span class="icon-gitlab"></span>
-      </a>
-      <a href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank" data-label="LinkedIn">
-        <span class="icon-linkedin"></span>
-      </a>
-    </div>
-  
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-
-  <!-- EmailJS SDK for contact form (works on GitHub Pages - no backend needed) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-  <script>
-    // Initialize EmailJS with your Public Key
-    // SETUP: Replace with your own keys from https://www.emailjs.com/
-    // Service ID: your Gmail service
-    // Template ID: your email template
-    // Public Key: your account public key
-    (function(){
-      emailjs.init({ publicKey: 'SJffOjr6XEwP6yeyX' });
-    })();
-
-    document.getElementById('contactForm').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      
-      const submitBtn = document.getElementById('submitBtn');
-      const formStatus = document.getElementById('formStatus');
-      const originalBtnValue = submitBtn.value;
-      
-      submitBtn.value = 'Sending...';
-      submitBtn.disabled = true;
-      formStatus.style.display = 'none';
-
-      const templateParams = {
-        to_name:    'Sujal',
-        from_name:  document.getElementById('name').value,
-        from_email: document.getElementById('email').value,
-        subject:    document.getElementById('subject').value,
-        message:    document.getElementById('message').value
-      };
-
-      try {
-        await emailjs.send('service_mkn9nin', 'template_rn3sodg', templateParams);
-        formStatus.innerHTML = `<div class="alert alert-success">✅ Message sent successfully! I'll get back to you soon.</div>`;
-        document.getElementById('contactForm').reset();
-      } catch (error) {
-        console.error('EmailJS error:', error);
-        formStatus.innerHTML = `<div class="alert alert-danger">❌ Failed to send. Please email me directly at <a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a></div>`;
-      } finally {
-        formStatus.style.display = 'block';
-        submitBtn.value = originalBtnValue;
-        submitBtn.disabled = false;
-      }
-    });
-  </script>
-    
-    <!-- GSAP & ScrollTrigger -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <!-- Lenis Smooth Scroll -->
-    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
-
-    <script>
-      // Initialize Lenis Smooth Scroll
-      const lenis = new Lenis({
-        duration: 1.2,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smoothWheel: true
-      });
-
-      // Sync ScrollTrigger with Lenis
-      lenis.on('scroll', ScrollTrigger.update);
-      gsap.ticker.add((time) => {
-        lenis.raf(time * 1000);
-      });
-      gsap.ticker.lagSmoothing(0);
-
-      // Preloader Animation
-      window.addEventListener('load', () => {
-        // Split text for animation
-        const loaderText = document.querySelector('.loader-text');
-        const text = loaderText.textContent;
-        loaderText.textContent = '';
-        text.split('').forEach(char => {
-          const span = document.createElement('span');
-          span.textContent = char;
-          span.style.opacity = '0';
-          span.style.display = 'inline-block';
-          loaderText.appendChild(span);
-        });
-
-        const tl = gsap.timeline();
-        tl.to('.loader-text span', { opacity: 1, y: -10, stagger: 0.1, duration: 0.5, ease: "back.out" })
-          .to('#custom-loader', { 
-            clipPath: 'circle(0% at 50% 50%)', 
-            duration: 1.5, 
-            delay: 0.5, 
-            ease: "power4.inOut",
-            onComplete: () => {
-              document.getElementById('custom-loader').style.display = 'none';
-              // Trigger initial hero animation
-              gsap.from(".hero .text > *", { 
-                y: 50, 
-                opacity: 0, 
-                duration: 1.2, 
-                stagger: 0.2, 
-                ease: "power4.out" 
-              });
-              gsap.from(".hero .img", { 
-                scale: 0.8, 
-                opacity: 0, 
-                duration: 2, 
-                ease: "power2.out" 
-              });
-            }
-          });
-      });
-
-      // Mouse Follower Implementation
-      const follower = document.createElement('div');
-      follower.className = 'mouse-follower';
-      document.body.appendChild(follower);
-
-      window.addEventListener('mousemove', (e) => {
-        gsap.to(follower, {
-          x: e.clientX,
-          y: e.clientY,
-          duration: 0.6,
-          ease: "power2.out"
-        });
-      });
-
-      // Magnetic Effect for interactive elements
-      const magneticElements = document.querySelectorAll('.btn, .social-sidebar a, .navbar-brand');
-      magneticElements.forEach(el => {
-        el.addEventListener('mousemove', (e) => {
-          const rect = el.getBoundingClientRect();
-          const x = e.clientX - rect.left - rect.width / 2;
-          const y = e.clientY - rect.top - rect.height / 2;
-          gsap.to(el, {
-            x: x * 0.3,
-            y: y * 0.3,
-            duration: 0.3,
-            ease: "power2.out"
-          });
-        });
-        el.addEventListener('mouseleave', () => {
-          gsap.to(el, {
-            x: 0,
-            y: 0,
-            duration: 0.6,
-            ease: "elastic.out(1, 0.3)"
-          });
-        });
-      });
-
-      // Background Ambient Floating Animation
-      gsap.to(".hero div[style*='background: radial-gradient']", {
-        y: "20px",
-        duration: 3,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        stagger: 0.5
-      });
-
-      // 3D Scroll Animations
-      gsap.registerPlugin(ScrollTrigger);
-
-      // Smooth reveals for elements with ftco-animate (General)
-      // Reset visibility for elements before starting GSAP
-      gsap.set('.ftco-animate', { opacity: 1, visibility: 'visible' });
-
-      // We exclude specific components that have dedicated 3D animations
-      const specialSections = ['.project', '.project-card', '.services-1', '.testimony-wrap', '.resume-wrap', '.heading-section'];
-      
-      gsap.utils.toArray('.ftco-animate').forEach(el => {
-        // Skip if this element or its parent is a special 3D section
-        const isSpecial = specialSections.some(selector => el.closest(selector));
-        const hasSpecialChild = specialSections.some(selector => el.querySelector(selector));
-        
-        if (isSpecial || hasSpecialChild) return;
-
-        gsap.from(el, {
-          scrollTrigger: {
-            trigger: el,
-            start: "top 90%",
-            toggleActions: "play none none none",
-            once: true
-          },
-          y: 50,
-          opacity: 0,
-          duration: 1,
-          ease: "power3.out"
-        });
-      });
-
-      // Special 3D entry for cards and projects (Consolidated)
-      gsap.utils.toArray('.project, .project-card, .services-1, .testimony-wrap').forEach(card => {
-        gsap.from(card, {
-          scrollTrigger: {
-            trigger: card,
-            start: "top 95%", // Trigger earlier for better reliability
-            toggleActions: "play none none none",
-            once: true
-          },
-          opacity: 0,
-          rotationY: 15,
-          rotationX: 10,
-          scale: 0.9,
-          z: -100,
-          y: 60,
-          duration: 1.5,
-          ease: "expo.out"
-        });
-      });
-
-      // 3D Heading Animation
-      gsap.utils.toArray('.heading-section').forEach(heading => {
-        gsap.from(heading, {
-          scrollTrigger: {
-            trigger: heading,
-            start: "top 85%",
-            toggleActions: "play none none none",
-            once: true
-          },
-          opacity: 0,
-          rotationX: -45,
-          y: 50,
-          z: -100,
-          duration: 1.5,
-          ease: "power4.out"
-        });
-      });
-
-      // Counter Animation with ScrollTrigger
-      gsap.utils.toArray('.number').forEach(num => {
-        const target = num.getAttribute('data-number');
-        gsap.to(num, {
-          scrollTrigger: {
-            trigger: num,
-            start: "top 90%",
-            once: true
-          },
-          innerText: target,
-          duration: 2.5,
-          snap: { innerText: 1 },
-          ease: "power2.out",
-          onUpdate: function() {
-            num.innerText = Math.floor(num.innerText);
-          }
-        });
-      });
-
-      // Resume items 3D list reveal (Individual triggers)
-      gsap.utils.toArray('.resume-wrap').forEach(item => {
-        gsap.from(item, {
-          scrollTrigger: {
-            trigger: item,
-            start: "top 95%",
-            toggleActions: "play none none none",
-            once: true
-          },
-          opacity: 0,
-          x: -50,
-          rotationY: 20,
-          duration: 1.2,
-          ease: "power3.out"
-        });
-      });
-
-      // Refresh ScrollTrigger on load to ensure correct positions
-      window.addEventListener('load', () => {
-        // Initial refresh
-        ScrollTrigger.refresh();
-        // Delayed refresh to catch any late layout shifts from images or Lenis
-        setTimeout(() => {
-          ScrollTrigger.refresh();
-        }, 1000);
-      });
-
-      // Recalculate positions if the window is resized
-      window.addEventListener('resize', () => {
-        ScrollTrigger.refresh();
-      });
-
-      // Tech Carousel Initialization
-      $('.tech-carousel').owlCarousel({
-        loop: true,
-        margin: 30,
-        nav: false,
-        dots: false,
-        autoplay: true,
-        autoplayTimeout: 1500,
-        autoplayHoverPause: true,
-        smartSpeed: 1000,
-        responsive: {
-          0: { items: 2 },
-          600: { items: 4 },
-          1000: { items: 6 }
-        }
-      });
-    </script></body></html>
+  <script src="js/projects-data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
