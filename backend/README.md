@@ -12,7 +12,7 @@ The SMTP password lives only in environment variables — never in the site's co
    `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `SMTP_FROM`,
    `TEST_ALERT_EMAIL_RECIPIENTS`, and `ALLOWED_ORIGINS=https://portfolio.creoai.in`
 4. Click **Deploy**. The API is then at
-   `https://sujal-portfolio-contact.vercel.app/api/contact`.
+   `https://sujal-portfolio-kappa.vercel.app/api/contact`.
 5. If your URL is different, update `data-endpoint` on `<form id="contactForm">` in `index.html`.
 
 ## Run locally
