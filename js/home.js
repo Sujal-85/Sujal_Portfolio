@@ -3,7 +3,7 @@
    Hero intro · rotating role · selected-work index + floating preview ·
    services accordion · testimonials slider · contact form (EmailJS)
    Depends (softly) on: gsap, ScrollTrigger, window.Core, window.PROJECTS,
-   window.PROFILE, emailjs. Every module degrades gracefully if missing.
+   window.PROFILE. Every module degrades gracefully if missing.
    ========================================================================== */
 (function () {
   'use strict';
@@ -429,9 +429,9 @@
     var status = $('#formStatus');
     var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (window.emailjs) {
-      try { emailjs.init({ publicKey: 'SJffOjr6XEwP6yeyX' }); } catch (e) { /* noop */ }
-    }
+    var endpoint = form.getAttribute('data-endpoint') || '';
+    var openedAt = Date.now();
+    var FALLBACK = 'Email me directly at <a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a>.';
 
     function setStatus(type, html) {
       status.className = 'form__status mono' + (type ? ' is-' + type : '');
@@ -460,8 +460,8 @@
         return;
       }
 
-      if (!window.emailjs) {
-        setStatus('error', 'The form could not load. Email me at <a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a>.');
+      if (!endpoint) {
+        setStatus('error', 'The form is offline right now. ' + FALLBACK);
         return;
       }
 
@@ -471,22 +471,39 @@
       form.classList.add('is-sending');
       setStatus('', '');
 
-      var templateParams = {
-        to_name: 'Sujal',
-        from_name: doc.getElementById('name').value,
-        from_email: doc.getElementById('email').value,
+      var payload = {
+        name: doc.getElementById('name').value,
+        email: doc.getElementById('email').value,
         subject: doc.getElementById('subject').value,
-        message: doc.getElementById('message').value
+        message: doc.getElementById('message').value,
+        company: (doc.getElementById('company') || {}).value || '',
+        ts: openedAt
       };
 
+      var ctrl = 'AbortController' in window ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
       try {
-        await emailjs.send('service_mkn9nin', 'template_rn3sodg', templateParams);
+        var res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: ctrl ? ctrl.signal : undefined
+        });
+        var data = {};
+        try { data = await res.json(); } catch (_) { /* non-JSON reply */ }
+        if (!res.ok || !data.success) {
+          var err = new Error(data.message || ('HTTP ' + res.status));
+          err.userMessage = res.status === 400 || res.status === 429 ? data.message : '';
+          throw err;
+        }
         setStatus('success', 'Message sent — thank you. I’ll reply within a day.');
         form.reset();
+        openedAt = Date.now();
       } catch (error) {
-        console.error('EmailJS error:', error);
-        setStatus('error', 'Couldn’t send that. Email me directly at <a href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a>.');
+        console.error('Contact form error:', error);
+        setStatus('error', (error.userMessage ? error.userMessage + ' ' : 'Couldn’t send that. ') + FALLBACK);
       } finally {
+        if (timer) clearTimeout(timer);
         label.textContent = original;
         btn.disabled = false;
         form.classList.remove('is-sending');
