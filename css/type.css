@@ -290,3 +290,7 @@ a.acct:hover { border-color: var(--accent); transform: translateY(-4px); }
 .stack__rows--one .chip:hover .chip__logo img[src*="nextjs"], .stack__rows--one .chip:hover .chip__logo img[src*="github"],
 .stack__rows--one .chip:hover .chip__logo img[src*="express"], .stack__rows--one .chip:hover .chip__logo img[src*="vercel"],
 .stack__rows--one .chip:hover .chip__logo img[src*="flask"] { filter: grayscale(1) invert(1); }
+/* Logos only, larger */
+.stack__rows--one .chip__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.stack__rows--one .chip { margin-right: clamp(48px, 6vw, 96px); }
+.stack__rows--one .chip__logo { width: clamp(56px, 6vw, 88px); height: clamp(56px, 6vw, 88px); }
