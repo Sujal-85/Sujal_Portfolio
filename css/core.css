@@ -331,6 +331,8 @@ a.tag:hover, button.tag:hover, .tag--hover:hover { border-color: var(--accent); 
   background: transparent;
   border: 1px solid var(--muted);
 }
+.status--archived { color: var(--fg-muted, var(--muted)); text-decoration: line-through; text-decoration-thickness: 1px; }
+.status--archived::before { background: transparent; border: 1px solid var(--muted); }
 /* pulse ring: flat outline ring expanding, no glow */
 @keyframes status-pulse {
   0%   { outline: 1px solid rgba(61, 220, 151, .7); outline-offset: 0; }

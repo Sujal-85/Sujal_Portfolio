@@ -94,7 +94,8 @@
   /* ------------------------------------------------------------------------
      3. Selected-work index
      ------------------------------------------------------------------------ */
-  var STATUS_LABEL = { live: 'Live', building: 'Building', concept: 'Concept' };
+  var STATUS_LABEL = { live: 'Live', building: 'Building', concept: 'Concept', archived: 'Archived' };
+  function statusText(s) { return STATUS_LABEL[s] || (s ? s.charAt(0).toUpperCase() + s.slice(1) : ''); }
 
   function coverHTML(p, idx) {
     var num = pad(idx + 1);
@@ -108,7 +109,7 @@
       '<span class="cover__top"><span>' + num + '</span><span>' + esc(p.kind || '') + '</span></span>' +
       '<span class="cover__device" aria-hidden="true"><span></span></span>' +
       '<span class="cover__name">' + esc(p.name) + '</span>' +
-      '<span class="cover__bottom"><span>' + esc(p.year || '') + '</span><span>' + esc(STATUS_LABEL[p.status] || '') + '</span></span>' +
+      '<span class="cover__bottom"><span>' + esc(p.year || '') + '</span><span>' + esc(statusText(p.status)) + '</span></span>' +
       '</div>';
   }
 
@@ -142,7 +143,7 @@
           '<span class="work-row__idx mono">' + pad(i + 1) + '</span>' +
           '<span class="work-row__name">' + esc(p.name) + '</span>' +
           '<span class="work-row__kind mono">' + esc(meta) + '</span>' +
-          '<span class="work-row__status"><span class="status status--' + esc(status) + '">' + esc(STATUS_LABEL[status] || status) + '</span></span>' +
+          '<span class="work-row__status"><span class="status status--' + esc(status) + '" title="' + esc(p.statusLabel || '') + '">' + esc(statusText(status)) + '</span></span>' +
           '<span class="work-row__year mono">' + esc(p.year || '') + '</span>' +
           '<span class="work-row__arrow" aria-hidden="true">→</span>' +
         '</a></li>';
