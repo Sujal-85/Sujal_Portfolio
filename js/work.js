@@ -498,7 +498,12 @@
     if (stack.length) {
       html += '<section class="case-section case-section--tight case-stack"><div class="container case-stack__grid">' +
         '<div>' + sectionLabel(n(), 'Stack', pad(stack.length) + ' tools') + '</div>' +
-        '<ul class="case-stack__tags" data-reveal-stagger>' + stack.map(function (s) { return '<li class="tag">' + esc(s) + '</li>'; }).join('') + '</ul>' +
+        '<div class="case-stack__rail" data-marquee data-speed="34">' + stack.map(function (s) {
+          var ic = window.techIcon ? window.techIcon(s) : null;
+          return '<span class="chip">' + (ic ? '<span class="chip__logo"><img src="' + esc(ic) + '" alt="" width="40" height="40" loading="lazy"></span>'
+            : '<span class="chip__logo chip__logo--mono" aria-hidden="true">' + esc(String(s).charAt(0)) + '</span>') +
+            '<span class="chip__name">' + esc(s) + '</span></span>';
+        }).join('') + '</div>' +
       '</div></section>';
     }
 

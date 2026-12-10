@@ -595,12 +595,12 @@ window.PROJECTS = [
     ],
     outcome: 'Amrapali Homestay now has a website that matches its premium vision, and bookings, payments and feedback run on WhatsApp without manual work.',
     gallery: [
-      'images/projects/amrapali-static/Screenshot%202026-04-28%20235208.png',
-      'images/projects/amrapali-static/Screenshot%202026-04-28%20235226.png',
-      'images/projects/amrapali-static/Screenshot%202026-04-28%20235245.png',
+      'images/projects/amrapali/2.jpg',
+      'images/projects/amrapali/3.jpg',
+      'images/projects/amrapali/4.jpg',
       'images/projects/n8n/amrapali.png'
     ],
-    cover: 'images/projects/amrapali-static/Screenshot%202026-04-28%20235136.png',
+    cover: 'images/projects/amrapali/cover.jpg',
     links: [
       { label: 'Live site', url: 'https://www.amrapalihomestay.in' }
     ],

@@ -104,3 +104,58 @@ body *:not(code):not(pre) { font-style: normal !important; }
   font-family: var(--font-sans); font-weight: 400; letter-spacing: -0.02em; line-height: 1.35;
   font-size: clamp(1.3rem, 2.3vw, 2.1rem);
 }
+
+/* ===== v4 ===== */
+/* Company logos: clean, no border/white rim */
+.exp__logo { border: 0; object-fit: cover; border-radius: 8px; }
+
+/* Marquee separator: spinning star */
+.marquee__sep { margin-inline: .45em; }
+.marquee__star { width: clamp(1.6rem, 3.2vw, 3.2rem); height: auto; display: block; animation: star-spin 14s linear infinite; }
+@keyframes star-spin { to { transform: rotate(360deg); } }
+
+/* Auto-scrolling tool chips (home stack + case studies) */
+.stack__rows { display: grid; gap: 14px; margin-top: clamp(28px, 3.5vw, 48px); }
+.chip {
+  display: inline-flex; align-items: center; gap: 12px; flex: none;
+  margin-right: 14px; padding: 8px 22px 8px 8px;
+  border: 1px solid var(--line); border-radius: 999px; background: #161616;
+  transition: border-color .3s, transform .3s;
+}
+.chip:hover { border-color: var(--accent); transform: translateY(-2px); }
+.chip__logo { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 50%; background: var(--paper); }
+.chip__logo img { width: 24px; height: 24px; object-fit: contain; }
+.chip__logo--mono { color: var(--ink); font-weight: 600; font-size: 1.05rem; }
+.chip__name { font-weight: 500; font-size: clamp(.95rem, 1.1vw, 1.05rem); white-space: nowrap; }
+.stack-row, .case-stack__rail { overflow: hidden; }
+.case-stack__grid { display: block; }
+.case-stack__rail { margin-top: clamp(20px, 2.5vw, 32px); min-width: 0; }
+@media (max-width: 700px) { .chip__logo { width: 38px; height: 38px; } .chip__logo img { width: 20px; height: 20px; } .chip { padding-right: 16px; } }
+
+/* About: words fill in on scroll */
+.about__statement .fw { display: inline; }
+.about__statement.is-filled .fw { opacity: 1; }
+
+/* Giant wordmark at the foot of every page */
+.footer { overflow: hidden; }
+.footer__wordmark { line-height: 0; margin-top: clamp(16px, 2vw, 32px); padding-inline: clamp(12px, 2vw, 28px); overflow: hidden; }
+.footer__wordmark svg { display: block; width: 100%; height: auto; }
+.footer__wordmark text { fill: #262626; font-family: var(--font-serif); font-weight: 700; font-size: 250px; }
+
+/* Floating "Let's talk" pill */
+.talk-pill {
+  position: fixed; right: clamp(14px, 2vw, 28px); bottom: clamp(14px, 2vw, 28px); z-index: 90;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 12px 20px 12px 14px; border-radius: 999px;
+  background: #1C8C4E; color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+  opacity: 0; transform: translateY(140%); pointer-events: none;
+  transition: transform .6s cubic-bezier(.22, 1, .36, 1), opacity .4s, background .3s;
+}
+.talk-pill.is-shown { opacity: 1; transform: none; pointer-events: auto; }
+.talk-pill:hover { background: #17783F; transform: translateY(-3px); }
+.talk-pill svg { width: 22px; height: 22px; }
+@media (max-width: 600px) { .talk-pill { padding: 12px; } .talk-pill span { display: none; } }
+@media (prefers-reduced-motion: reduce) { .marquee__star { animation: none; } }
+.exp__company { grid-template-columns: auto 1fr; }
+.exp__logo--wide { width: 84px; height: 32px; object-fit: contain; }
