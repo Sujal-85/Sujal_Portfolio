@@ -293,8 +293,8 @@ downloads (Cashly), 9.3 CGPA.
 4. **(01) About** — paper section. Large serif statement paragraph with a few
    words in italic, plus education timeline in small table form.
 5. **(02) Selected Work** — typographic work index table of all featured
-   projects (Cashly, WhatsApp CRM, Ratnagreen, SpringOne, Weora, Delegra,
-   FlowLink, Prasanna). Columns: `01` · Name (serif, huge) · kind/client ·
+   projects (Cashly, WhatsApp CRM, Ratnagreen, SpringOne, Weora, CoachIQ,
+   Delegra, Prasanna). Columns: `01` · Name (serif, huge) · kind/client ·
    status dot · year · arrow. Hover: row text shifts right 16px, other rows dim
    to 35%, floating cover follows cursor. Click → `project.html?p=slug`.
    Then "All projects (10) →" link.
@@ -366,3 +366,11 @@ integrates. Specialists work in parallel on separate files:
 | **C. Home page builder** | `index.html`, `css/home.css`, `js/home.js` |
 | **D. Case-study engineer** | `projects.html`, `project.html`, `single.html`, `css/work.css`, `js/work.js` |
 | **E. QA & polish** (after A–D) | any file, small fixes only, with screenshots |
+
+
+## 8. Owner updates (after v1 of the plan)
+- FlowLink removed from the site.
+- WebTestPro: cloud is GCP only (no AWS).
+- Prasanna Caterers: `status: 'archived'`, label "Retired from production" — app taken down; no store links.
+- New: **CoachIQ** — Work POC in progress at the office, status building, order 6 (Delegra moves to 7).
+- Status values are now `live | building | concept | archived`; `.status--archived` = muted dot with a strike line.

@@ -261,6 +261,46 @@ window.PROJECTS = [
 
   // TODO(sujal): add Delegra description
   {
+    // TODO(sujal): confirm CoachIQ description, features and stack (no repo available)
+    slug: 'coachiq',
+    name: 'CoachIQ',
+    tagline: 'An AI coaching assistant, being proven at work.',
+    kind: 'Work POC',
+    client: null,
+    status: 'building',
+    statusLabel: 'Proof of concept · In progress',
+    year: '2026',
+    role: 'Engineer · Proof of concept',
+    platforms: ['Web'],
+    categories: ['web', 'ai'],
+    color: '#3A2E1F',
+    textOnColor: '#F2EFE9',
+    featured: true,
+    order: 6,
+    metrics: [],
+    summary: 'CoachIQ is a proof of concept I am building at my office. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
+    problem: 'Coaching depends on time and attention, which are hard to scale. The team wanted to know quickly whether AI could help — without committing to a full build first.',
+    solution: 'A focused proof of concept: a small, working version of the core idea that the team can try, measure and learn from. More details will be shared once the POC is complete.',
+    features: [
+      { title: 'Core AI flow', text: 'The main AI-assisted coaching flow, built end to end.' },
+      { title: 'Fast iteration', text: 'Built to change quickly as the team gives feedback.' },
+      { title: 'Measurable', text: 'Designed so the team can judge whether the idea works.' },
+      { title: 'Ready to grow', text: 'Structured so it can become a full product if the POC succeeds.' }
+    ],
+    stack: ['AI APIs', 'Web'],
+    process: [
+      { step: 'Frame', text: 'Defined the question the POC needs to answer.' },
+      { step: 'Build', text: 'Building the smallest version that proves the idea.' },
+      { step: 'Evaluate', text: 'Testing it with the team and deciding the next step.' }
+    ],
+    outcome: 'Work in progress. This page will be updated once the proof of concept is complete.',
+    gallery: [],
+    cover: null,
+    links: [],
+    testimonial: null
+  },
+
+  {
     slug: 'delegra',
     name: 'Delegra',
     tagline: 'A small idea, in early exploration.',
@@ -275,7 +315,7 @@ window.PROJECTS = [
     color: '#2C2638',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 6,
+    order: 7,
     metrics: [],
     summary: 'Delegra is an early-stage idea I am exploring. It is still small and still taking shape — details are coming soon.',
     problem: 'Every product starts with a question worth answering. For Delegra, I am still shaping that question and testing whether it matters to real people.',
@@ -300,65 +340,13 @@ window.PROJECTS = [
   },
 
   {
-    slug: 'flowlink',
-    name: 'FlowLink',
-    tagline: 'Two connected apps linking local shops, wholesalers and customers.',
-    kind: 'Academic',
-    client: null,
-    status: 'live',
-    statusLabel: 'Final-year major project',
-    year: '2026',
-    role: 'Lead developer · Mobile, backend & AI',
-    platforms: ['Android'],
-    categories: ['mobile', 'ai'],
-    color: '#1A2140',
-    textOnColor: '#F2EFE9',
-    featured: true,
-    order: 7,
-    metrics: [
-      { value: 2, suffix: '', label: 'Connected apps' }
-    ],
-    summary: 'FlowLink is my final-year major project: a dual-app ecosystem that connects customers, retailers and wholesalers. The Customer app is for shopping, short product videos and cab or auto bookings. The Partner app gives shops and drivers the tools to run their business, with AI analytics built in.',
-    problem: 'Local retailers struggle to compete with big online stores. They have no simple way to show products, take orders, manage stock or understand their sales — and customers have no single app for their local shops and rides.',
-    solution: 'I built two Flutter apps that share one real-time backend. Customers browse many categories, discover products through Shorts-style videos and book rides with live map tracking. Partners manage inventory and orders, scan bills with on-device OCR, get Gemini-powered business insights and export their data to Excel or CSV.',
-    features: [
-      { title: 'Customer & Partner apps', text: 'Two apps with role-based access, built on one shared real-time system.' },
-      { title: 'Shorts-style discovery', text: 'Customers find products through short, swipeable videos.' },
-      { title: 'Cab & auto bookings', text: 'Book rides with live tracking on Google Maps, and a ride dashboard for drivers.' },
-      { title: 'Real-time updates', text: 'Socket.io keeps orders, rides and stock in sync instantly.' },
-      { title: 'AI business analytics', text: 'Gemini AI turns sales data into clear insights for shop owners.' },
-      { title: 'OCR & data export', text: 'ML Kit reads text from bills, and partners can export reports to Excel or CSV.' },
-      { title: 'Secure sign-in', text: 'JWT authentication with automated OTP and email flows built in n8n.' }
-    ],
-    stack: ['Flutter', 'Dart', 'Node.js', 'Socket.io', 'Firebase', 'JWT', 'Google Cloud', 'Google Maps', 'Gemini AI', 'ML Kit', 'Cloudinary', 'n8n'],
-    process: [
-      { step: 'Research', text: 'Studied how local retailers, wholesalers and customers buy and sell today.' },
-      { step: 'Architecture', text: 'Designed two role-based apps on one shared, real-time backend.' },
-      { step: 'Build', text: 'Built both apps feature by feature, with maps, media and AI integrated.' },
-      { step: 'Test', text: 'Tested the full flow — order, delivery, ride and analytics — end to end.' }
-    ],
-    outcome: 'FlowLink brought together almost everything I had learned — mobile, real-time systems, maps, cloud and AI — in one reliable dual-app system. The team described it as seamless to work on, even with its complex, role-based architecture.',
-    gallery: [],
-    cover: 'images/projects/flowlink.jpg',
-    links: [
-      { label: 'GitHub', url: 'https://github.com/Sujal-85/Flowlink' }
-    ],
-    testimonial: {
-      quote: 'Working with Sujal on the FlowLink ecosystem was seamless. His mastery of real-time tracking and role-based architectures made a complex dual-app system highly reliable.',
-      name: 'Team Members',
-      role: 'FlowLink Ecosystem',
-      photo: 'images/testimonials/flowlink.png'
-    }
-  },
-
-  {
     slug: 'prasanna-caterers',
     name: 'Prasanna Caterers',
     tagline: 'A mess app that turned daily paperwork into a few taps.',
     kind: 'Client project',
     client: 'Prasanna Caterers',
-    status: 'live',
-    statusLabel: 'Live on Play Store',
+    status: 'archived',
+    statusLabel: 'Retired from production',
     year: '2025',
     role: 'Full-stack & Flutter engineering',
     platforms: ['Android', 'Web'],
@@ -385,15 +373,12 @@ window.PROJECTS = [
       { step: 'Observe', text: 'Studied how the mess handled bookings and bills on paper.' },
       { step: 'Simplify', text: 'Turned the billing rules into a clear, automatic system.' },
       { step: 'Build', text: 'Built the student app and the admin panel side by side.' },
-      { step: 'Launch', text: 'Published on the Play Store and moved the mess onto the new system.' }
+      { step: 'Launch', text: 'Published on the Play Store and moved the mess onto the new system. The app has since been taken down from production.' }
     ],
-    outcome: 'The mess cut its manual work by more than 60%. Students see clear bills and pay in seconds, and the team spends its time on food instead of paperwork.',
+    outcome: 'The mess cut its manual work by more than 60%. Students saw clear bills and paid in seconds. The app ran in production for the mess and has now been retired.',
     gallery: [],
     cover: 'images/projects/prasanna.jpg',
-    links: [
-      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.finolex.mess' },
-      { label: 'Admin panel', url: 'https://prasanna-caterers.vercel.app' }
-    ],
+    links: [],
     testimonial: {
       quote: 'The mess management app Sujal developed reduced our manual workload by over 60%. His ability to simplify complex billing and booking systems is truly impressive for an engineer.',
       name: 'Sandeep Tambe',
@@ -429,9 +414,9 @@ window.PROJECTS = [
       { title: 'Browser automation', text: 'Playwright runs tests in real browsers.' },
       { title: 'Lighthouse automation', text: 'Performance, SEO and accessibility scores run automatically.' },
       { title: 'Clear reports', text: 'Results explain what is wrong and what to fix first.' },
-      { title: 'Cloud-ready', text: 'Docker-based services that run on AWS and GCP, with n8n workflows.' }
+      { title: 'Cloud-ready', text: 'Docker-based services deployed on Google Cloud (GCP), with n8n workflows.' }
     ],
-    stack: ['Next.js', 'Python', 'AI agents', 'n8n', 'Playwright', 'Docker', 'AWS', 'GCP'],
+    stack: ['Next.js', 'Python', 'AI agents', 'n8n', 'Playwright', 'Docker', 'GCP'],
     process: [
       { step: 'Audit', text: 'Reviewed the existing interface and found the biggest usability gaps.' },
       { step: 'Redesign', text: 'Revamped the UI/UX with a mobile-first approach.' },
@@ -622,13 +607,6 @@ window.PROFILE = {
       role: 'Amrapali Homestay',
       project: 'amrapali',
       photo: 'images/testimonials/prashant_paranjape.png'
-    },
-    {
-      quote: 'Working with Sujal on the FlowLink ecosystem was seamless. His mastery of real-time tracking and role-based architectures made a complex dual-app system highly reliable.',
-      name: 'Team Members',
-      role: 'FlowLink Ecosystem',
-      project: 'flowlink',
-      photo: 'images/testimonials/flowlink.png'
     }
   ]
 };
