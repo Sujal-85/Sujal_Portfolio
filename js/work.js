@@ -184,7 +184,7 @@
             '<div class="wcard__meta">' +
               '<span class="wcard__idx mono">(' + pad(idx) + ')</span>' +
               '<div class="wcard__text">' +
-                '<h2 class="wcard__name">' + esc(p.name) + '</h2>' +
+                '<h2 class="wcard__name">' + (p.logo ? '<img class="wcard__logo" src="' + esc(p.logo) + '" alt="" width="28" height="28">' : '') + esc(p.name) + '</h2>' +
                 (p.tagline ? '<p class="wcard__tagline">' + esc(p.tagline) + '</p>' : '') +
               '</div>' +
               '<div class="wcard__info mono">' +
@@ -399,7 +399,7 @@
       '<section class="case-hero' + (p.cover ? ' case-hero--bg' : '') + '" style="--c:' + c + ';--t:' + t + (p.cover ? ';--bg:url(&quot;' + esc(new URL(p.cover, location.href).href) + '&quot;)' : '') + '" data-case-hero' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '>' +
         '<div class="container">' +
           '<nav class="case-hero__crumb mono" aria-label="Breadcrumb"><a class="link-line" href="projects.html">Work</a><span aria-hidden="true">/</span><span>' + pad(idx) + '</span><span class="case-hero__kind">' + esc(p.kind || '') + '</span></nav>' +
-          '<h1 class="case-hero__title" data-split>' + esc(p.name) + '</h1>' +
+          (p.logo ? '<img class="case-hero__logo" src="' + esc(p.logo) + '" alt="' + esc(p.name) + ' logo" width="72" height="72" data-reveal>' : '') + '<h1 class="case-hero__title" data-split>' + esc(p.name) + '</h1>' +
           '<div class="case-hero__sub">' +
             (p.tagline ? '<p class="case-hero__tagline" data-reveal>' + esc(p.tagline) + '</p>' : '<span></span>') +
             '<div class="case-hero__status" data-reveal>' + statusHtml(p) + '</div>' +
