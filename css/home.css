@@ -237,6 +237,7 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
   align-items: center;
 }
 .work__cols { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.work__cols span:nth-child(5) { text-align: right; }
 .work__list { counter-reset: none; }
 .work-row { transition: opacity .5s var(--ease); }
 .work-row__link {
@@ -251,11 +252,8 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
   font-size: clamp(2.25rem, 5.4vw, 5rem);
   line-height: 1;
   letter-spacing: -0.03em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  padding-right: .1em;
-  transition: transform .7s var(--ease), font-style 0s;
+  padding: .04em .1em .04em 0;
+  transition: transform .7s var(--ease);
 }
 .work-row__kind { color: var(--muted); transition: transform .7s var(--ease); }
 .work-row__year { color: var(--muted); text-align: right; }
@@ -321,7 +319,7 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
 .cover--type {
   display: flex;
   flex-direction: column;
-  padding: 6cqw;
+  padding: 6%; /* % of width — cqw can't reference the container itself */
 }
 .cover__top, .cover__bottom {
   position: relative;
@@ -353,8 +351,8 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
 .cover__device {
   position: absolute;
   right: 9%;
-  top: 22%;
-  width: 24%;
+  top: 17%;
+  width: 19%;
   aspect-ratio: 9 / 18.5;
   border: 1px solid currentColor;
   border-radius: 14% / 7%;
@@ -672,7 +670,8 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
 /* ---------- Footer tweaks (home) ---------- */
 .page-home .footer__col { min-width: 0; }
 .page-home .footer__col a { overflow-wrap: anywhere; }
-.page-home .footer__email { font-size: clamp(1.25rem, 2vw, 1.75rem); }
+.page-home .footer__email { font-size: clamp(1.15rem, 1.55vw, 1.5rem); overflow-wrap: normal; }
+@media (max-width: 899px) { .page-home .footer__col a.footer__email { overflow-wrap: anywhere; } }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1199px) {
@@ -751,6 +750,7 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
 @media (max-width: 599px) {
   .hero__portrait { grid-column: 4 / -1; }
   .hero__bottom { flex-direction: column; align-items: flex-start; }
+  .hero__role { flex-direction: column; align-items: flex-start; gap: 6px; }
   .hero__scroll { display: none; }
   .hero__line--2 { padding-left: .9em; }
   .stats__item { padding-left: 16px; }
