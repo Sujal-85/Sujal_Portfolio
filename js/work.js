@@ -498,9 +498,12 @@
     if (stack.length) {
       html += '<section class="case-section case-section--tight case-stack"><div class="container case-stack__grid">' +
         '<div>' + sectionLabel(n(), 'Stack', pad(stack.length) + ' tools') + '</div>' +
-        '<div class="case-stack__rail" data-marquee data-speed="34">' + stack.map(function (s) {
+        '<div class="case-stack__rail" data-marquee data-speed="34">' + (function () {
+          var seen = {};
+          return stack.filter(function (s) { var ic = window.techIcon ? window.techIcon(s) : null; if (!ic) return true; if (seen[ic]) return false; seen[ic] = 1; return true; });
+        })().map(function (s) {
           var ic = window.techIcon ? window.techIcon(s) : null;
-          return '<span class="chip">' + (ic ? '<span class="chip__logo"><img src="' + esc(ic) + '" alt="" width="40" height="40" loading="lazy"></span>'
+          return '<span class="chip' + (ic ? ' chip--logo' : '') + '" title="' + esc(s) + '">' + (ic ? '<span class="chip__logo"><img src="' + esc(ic) + '" alt="' + esc(s) + '" width="40" height="40" loading="lazy"></span>'
             : '<span class="chip__logo chip__logo--mono" aria-hidden="true">' + esc(String(s).charAt(0)) + '</span>') +
             '<span class="chip__name">' + esc(s) + '</span></span>';
         }).join('') + '</div>' +

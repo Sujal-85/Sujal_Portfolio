@@ -296,3 +296,24 @@ a.acct:hover { border-color: var(--accent); transform: translateY(-4px); }
 .stack__rows--one .chip__logo { width: clamp(56px, 6vw, 88px); height: clamp(56px, 6vw, 88px); }
 /* No visible band: logos float on the section background */
 .stack__rows--one { background: none; border-block: 0; padding-block: clamp(8px, 1.5vw, 20px); }
+
+/* Logos-only style for case-study stacks and service tags */
+.case-stack__rail .chip--logo { padding: 0; margin-right: clamp(36px, 4.5vw, 72px); border: 0; background: none; border-radius: 0; }
+.case-stack__rail .chip--logo .chip__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.case-stack__rail .chip--logo .chip__logo { width: clamp(52px, 5vw, 72px); height: clamp(52px, 5vw, 72px); background: none; border-radius: 0; }
+.case-stack__rail .chip--logo .chip__logo img { width: 100%; height: 100%; }
+.case-stack__rail .chip--logo:hover { transform: translateY(-3px); border: 0; }
+.case-stack__rail .chip:not(.chip--logo) { margin-right: clamp(36px, 4.5vw, 72px); align-self: center; }
+.case-stack__rail .marquee__group { align-items: center; padding-block: 10px; }
+
+.acc__tags .tag--icon { padding: 0; border: 0; background: none; margin-right: 10px; }
+.acc__tags .tag--icon:hover { border: 0; transform: translateY(-2px); }
+.tag__icon { width: 34px; height: 34px; background: none; padding: 0; border-radius: 0; }
+
+/* Black logos stay visible on the dark background */
+.case-stack__rail img[src*="nextjs"], .case-stack__rail img[src*="github"], .case-stack__rail img[src*="express"],
+.case-stack__rail img[src*="vercel"], .case-stack__rail img[src*="flask"], .case-stack__rail img[src*="shadcn"],
+.case-stack__rail img[src*="modelcontextprotocol"],
+.acc__tags img[src*="nextjs"], .acc__tags img[src*="github"], .acc__tags img[src*="express"],
+.acc__tags img[src*="vercel"], .acc__tags img[src*="flask"], .acc__tags img[src*="shadcn"],
+.acc__tags img[src*="modelcontextprotocol"] { filter: invert(1); }
