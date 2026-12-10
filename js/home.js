@@ -9,7 +9,6 @@
   'use strict';
 
   var doc = document;
-  var root = doc.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasGsap = typeof window.gsap !== 'undefined';
   var EASE = 'expo.out';
@@ -43,9 +42,14 @@
     }
     if (reduceMotion) { play(); return; }
     doc.addEventListener('core:ready', play, { once: true });
-    // In case core already finished before this script ran
-    if ((window.Core && Core.ready === true) || root.classList.contains('is-ready')) play();
-    setTimeout(play, 2500);
+    if (window.Core && typeof Core.onReady === 'function') {
+      // core is present: it fires core:ready after the intro curtain (≈3s on
+      // first visit) — keep a generous safety net in case something stalls.
+      Core.onReady(play);
+      setTimeout(play, 6000);
+    } else {
+      setTimeout(play, 2500);
+    }
   }
 
   /* ------------------------------------------------------------------------

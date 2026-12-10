@@ -28,6 +28,13 @@
     return s;
   }
   function isExternal(u) { return /^https?:/i.test(u); }
+  function isLight(hex) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(String(hex || '').trim());
+    if (!m) return false;
+    var v = parseInt(m[1], 16);
+    var r = (v >> 16) & 255, g = (v >> 8) & 255, b = v & 255;
+    return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.6;
+  }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function arr(v) { return Array.isArray(v) ? v : []; }
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -76,7 +83,7 @@
   }
 
   function statusHtml(p) {
-    var s = /^(live|building|concept)$/.test(p.status) ? p.status : 'concept';
+    var s = String(p.status || 'concept').toLowerCase().replace(/[^a-z0-9-]/g, '') || 'concept';
     var label = p.statusLabel || (s.charAt(0).toUpperCase() + s.slice(1));
     return '<span class="status status--' + s + '">' + esc(label) + '</span>';
   }
@@ -389,7 +396,7 @@
     ];
     var links = arr(p.links).filter(function (l) { return l && l.url; });
     html += '' +
-      '<section class="case-hero" style="--c:' + c + ';--t:' + t + '" data-case-hero>' +
+      '<section class="case-hero" style="--c:' + c + ';--t:' + t + '" data-case-hero' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '>' +
         '<div class="container">' +
           '<nav class="case-hero__crumb mono" aria-label="Breadcrumb"><a class="link-line" href="projects.html">Work</a><span aria-hidden="true">/</span><span>' + pad(idx) + '</span><span class="case-hero__kind">' + esc(p.kind || '') + '</span></nav>' +
           '<h1 class="case-hero__title" data-split>' + esc(p.name) + '</h1>' +
@@ -413,11 +420,11 @@
 
     /* 2. Cover */
     if (p.cover) {
-      html += '<figure class="case-cover" style="--c:' + c + '"><div class="case-cover__frame"><div class="case-cover__inner" data-parallax="0.15">' +
+      html += '<figure class="case-cover" style="--c:' + c + '"' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '><div class="case-cover__frame"><div class="case-cover__inner" data-parallax="0.15">' +
         img(p.cover, p.name + ' — project cover', 'case-cover__img', ' fetchpriority="high"') +
         '</div></div></figure>';
     } else {
-      html += '<figure class="case-cover case-cover--type" style="--c:' + c + '"><div class="case-cover__frame">' + tcoverHtml(p, idx, 'tcover--hero') + '</div></figure>';
+      html += '<figure class="case-cover case-cover--type" style="--c:' + c + '"' + (isLight(p.color) ? ' data-cursor-theme="light"' : '') + '><div class="case-cover__frame">' + tcoverHtml(p, idx, 'tcover--hero') + '</div></figure>';
     }
 
     /* 3. Metrics */
@@ -515,7 +522,7 @@
       html += '<section class="case-section section--paper case-quote"><div class="container">' +
         sectionLabel(n(), 'In their words', tm.role || '') +
         '<figure class="quote">' +
-          '<blockquote class="quote__text" data-split><p>“' + esc(tm.quote) + '”</p></blockquote>' +
+          '<blockquote class="quote__text"><p data-split>“' + esc(tm.quote) + '”</p></blockquote>' +
           '<figcaption class="quote__by" data-reveal><span class="quote__name">' + esc(tm.name || '') + '</span>' + (tm.role ? '<span class="mono">' + esc(tm.role) + '</span>' : '') + '</figcaption>' +
         '</figure>' +
       '</div></section>';
@@ -535,7 +542,7 @@
 
     /* 11. Next project */
     if (next && next !== p) {
-      html += '<a class="case-next" href="project.html?p=' + encodeURIComponent(next.slug) + '" style="--c:' + esc(next.color || '#1A1A1A') + ';--t:' + esc(next.textOnColor || '#F2EFE9') + '" data-cursor="view" aria-label="Next project: ' + esc(next.name) + '">' +
+      html += '<a class="case-next" href="project.html?p=' + encodeURIComponent(next.slug) + '" style="--c:' + esc(next.color || '#1A1A1A') + ';--t:' + esc(next.textOnColor || '#F2EFE9') + '" data-cursor="view"' + (isLight(next.color) ? ' data-cursor-theme="light"' : '') + ' aria-label="Next project: ' + esc(next.name) + '">' +
         '<span class="case-next__fill" aria-hidden="true"></span>' +
         '<span class="container case-next__inner">' +
           '<span class="case-next__row mono"><span>Next project</span><span>(' + pad(nextIdx) + ') — ' + esc(next.kind || '') + '</span></span>' +

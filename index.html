@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('pt'))document.documentElement.classList.add('pt-in')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sujal Khedekar — Full Stack &amp; Flutter Engineer</title>
   <meta name="description" content="Sujal Khedekar is a full-stack developer, Flutter engineer and automation builder from Ratnagiri, India — designing and engineering apps, CRMs and WhatsApp automations for real businesses.">
@@ -41,10 +41,12 @@
 
   <!-- ========== Intro curtain ========== -->
   <div class="intro" aria-hidden="true">
-    <div class="intro__inner">
-      <span class="intro__name">Sujal Khedekar</span>
-      <span class="intro__count" data-intro-count>0</span>
+    <div class="intro__top"><span>Sujal Khedekar</span><span>Portfolio ©2026</span></div>
+    <div class="intro__bottom">
+      <span class="intro__name intro__name--serif">Full Stack &amp; Flutter Engineer</span>
+      <span class="intro__counter" data-intro-counter>0</span>
     </div>
+    <span class="intro__bar"></span>
   </div>
 
   <!-- ========== Page transition panel ========== -->
@@ -215,15 +217,13 @@
 
     <!-- ========== Marquee ========== -->
     <section class="marquee-band" aria-label="Services">
-      <div class="marquee">
-        <div class="marquee__track" data-marquee>
-          <span class="marquee__item">Full-stack web</span><span class="marquee__sep" aria-hidden="true">✳</span>
-          <span class="marquee__item">Flutter apps</span><span class="marquee__sep" aria-hidden="true">✳</span>
-          <span class="marquee__item">WhatsApp &amp; n8n automation</span><span class="marquee__sep" aria-hidden="true">✳</span>
-          <span class="marquee__item">AI agents</span><span class="marquee__sep" aria-hidden="true">✳</span>
-          <span class="marquee__item">Cloud &amp; DevOps</span><span class="marquee__sep" aria-hidden="true">✳</span>
-          <span class="marquee__item">Product UI/UX</span><span class="marquee__sep" aria-hidden="true">✳</span>
-        </div>
+      <div class="marquee" data-marquee data-speed="80">
+        <span class="marquee__item">Full-stack web</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Flutter apps</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">WhatsApp &amp; n8n automation</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">AI agents</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Cloud &amp; DevOps</span><span class="marquee__sep" aria-hidden="true">✳</span>
+        <span class="marquee__item">Product UI/UX</span><span class="marquee__sep" aria-hidden="true">✳</span>
       </div>
     </section>
 
@@ -449,25 +449,33 @@
       <p class="footer__big display">Let’s build something <em class="italic">rare.</em></p>
       <div class="footer__cols">
         <div class="footer__col">
-          <span class="mono muted">Say hello</span>
-          <a class="link-line" href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a>
-          <a class="link-line" href="tel:+919359742537">+91 9359742537</a>
+          <span class="mono">Say hello</span>
+          <ul>
+            <li><a class="footer__email" href="mailto:khedekarsujay720@gmail.com">khedekarsujay720@gmail.com</a></li>
+            <li><a href="tel:+919359742537">+91 9359742537</a></li>
+          </ul>
         </div>
         <div class="footer__col">
-          <span class="mono muted">Elsewhere</span>
-          <a class="link-line" href="https://github.com/Sujal-85" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="link-line" href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="link-line" href="https://play.google.com/store/apps/dev?id=7016254060856930064" target="_blank" rel="noopener">Play Store ↗</a>
-          <a class="link-line" href="https://wa.me/919359742537" target="_blank" rel="noopener">WhatsApp ↗</a>
+          <span class="mono">Elsewhere</span>
+          <ul>
+            <li><a href="https://github.com/Sujal-85" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/sujal-khedekar/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://play.google.com/store/apps/dev?id=7016254060856930064" target="_blank" rel="noopener">Play Store ↗</a></li>
+            <li><a href="https://wa.me/919359742537" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+          </ul>
         </div>
         <div class="footer__col">
-          <span class="mono muted">Local time · Ratnagiri</span>
-          <span class="mono footer__clock" data-clock>IST</span>
+          <span class="mono">Based in</span>
+          <ul><li>Ratnagiri, Maharashtra</li><li>India</li></ul>
+        </div>
+        <div class="footer__col">
+          <span class="mono">Local time</span>
+          <ul><li><span data-clock>IST</span></li></ul>
         </div>
       </div>
       <div class="footer__bottom mono muted">
         <span>© 2026 Sujal Khedekar</span>
-        <a href="#main" class="link-line">Back to top ↑</a>
+        <a href="#main">Back to top ↑</a>
       </div>
     </div>
   </footer>

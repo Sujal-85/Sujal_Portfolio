@@ -1,7 +1,7 @@
 /* ==========================================================================
    core.css — "The Studio Ledger" design system
    Tokens, reset, typography, grid, shared components, chrome.
-   Flat colour only: no gradients, no glow shadows. Blur only on .nav.
+   Flat colour only: solid fills, no glow shadows. Blur only on .nav.
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
@@ -563,6 +563,9 @@ html.has-cursor .cursor.is-hidden { opacity: 0; }
 .cursor--view .cursor__ring em { opacity: 1; transform: none; }
 .cursor--view .cursor__dot { opacity: 0; }
 .cursor--hover .cursor__ring { width: 64px; height: 64px; margin: -32px 0 0 -32px; border-color: var(--accent); }
+.cursor--light .cursor__ring { border-color: rgba(20, 20, 20, .4); }
+.cursor--light.cursor--view .cursor__ring { background-color: var(--paper-ink); border-color: var(--paper-ink); }
+.cursor--light.cursor--view .cursor__ring em { color: var(--paper); }
 .cursor--down .cursor__ring { width: 40px; height: 40px; margin: -20px 0 0 -20px; }
 @media (hover: none), (pointer: coarse) {
   .cursor, html.has-cursor .cursor { display: none !important; }
@@ -721,10 +724,6 @@ html:not(.js) .intro { display: none; }
   display: flex;
   flex: none;
   align-items: center;
-}
-/* without JS the content simply sits there (clipped) */
-@media (prefers-reduced-motion: reduce) {
-  [data-marquee] { white-space: normal; }
 }
 
 /* ---------- 14. Reveal initial states (only when JS is running) ---------- */
