@@ -8,95 +8,102 @@
 
 window.PROJECTS = [
 
-  // TODO(sujal): confirm Cashly features, stack, Play Store link
   {
     slug: 'cashly',
     name: 'Cashly',
-    tagline: 'A calm, simple way to see where your money goes.',
+    tagline: 'An expense tracker for India that fills itself in.',
     kind: 'Own product',
     client: null,
     status: 'live',
-    statusLabel: 'Live on Play Store',
+    statusLabel: 'Live on Play Store · 100+ downloads',
     year: '2026',
     role: 'Founder · Design & Engineering',
     platforms: ['Android'],
-    categories: ['mobile'],
+    categories: ['mobile', 'ai'],
     color: '#1F3D2B',
     textOnColor: '#F2EFE9',
     featured: true,
     order: 1,
     metrics: [
-      { value: 100, suffix: '+', label: 'Downloads on Play Store' }
+      { value: 100, suffix: '+', label: 'Downloads' },
+      { value: 4.2, suffix: '★', label: 'Average rating', decimals: 1 },
+      { value: 90, suffix: '', label: 'Monthly active devices' }
     ],
-    summary: 'Cashly is my own personal money app for Android. It helps people track their spending, set simple budgets and understand their habits — without the clutter of a banking app. It is live on the Play Store and has crossed 100 downloads.',
-    problem: 'Most money apps feel heavy. They ask for too much, show too many numbers and make a simple question — "where did my money go this month?" — hard to answer. Many people give up after a few days.',
-    solution: 'I designed Cashly around one idea: adding an expense should take seconds, and the answer should be clear at a glance. Clean categories, simple budgets and easy-to-read insights keep the app light, so people keep using it.',
+    summary: 'Cashly: Expense Tracker & UPI is my own Android app, live on the Play Store. It reads bank and UPI SMS on the phone and records every payment automatically, so people always know where their money goes — with no manual entry and no bank login.',
+    problem: 'Most expense apps fail because people stop typing in their spending after a week. In India, almost every payment already creates a bank SMS, but that information just sits in the inbox.',
+    solution: 'Cashly turns those SMS into clean transactions on the device itself. On top of that it adds live bank balances, budgets with alerts, autopay reminders, an AI receipt scanner and an AI assistant you can ask about your money.',
     features: [
-      { title: 'Quick expense entry', text: 'Log spending in a few taps, with a category and a short note.' },
-      { title: 'Simple budgets', text: 'Set a monthly limit and see how much is left before you overspend.' },
-      { title: 'Clear insights', text: 'Easy charts show where your money goes by category and by month.' },
-      { title: 'Calm, focused design', text: 'A clean interface with only what you need — nothing to distract you.' }
+      { title: 'Hands-free tracking', text: 'Detects UPI, card, NEFT, IMPS and ATM payments from bank SMS for all major Indian banks, with smart duplicate protection.' },
+      { title: 'Live bank balances', text: 'The latest balance of each account, updated automatically from bank SMS.' },
+      { title: 'AI receipt scanner', text: 'Scan a bill or PDF invoice — amount, shop and date are filled in using Gemini AI.' },
+      { title: 'Ask about your money', text: 'An AI assistant that answers questions like “Where am I spending the most?”.' },
+      { title: 'Budgets & alerts', text: 'Monthly and category budgets with alerts before you overspend.' },
+      { title: 'Autopay reminders', text: 'Finds e-mandates, SIPs and NACH debits and reminds you before every debit.' },
+      { title: 'Reports & export', text: 'Daily, weekly and monthly charts, with export to PDF or Excel.' },
+      { title: 'Private by design', text: 'SMS are read only on the phone; app lock, cloud sync, and English, Hindi and Marathi.' }
     ],
-    stack: ['Flutter', 'Firebase'],
+    stack: ['Flutter', 'Dart', 'Firebase', 'Gemini AI', 'On-device SMS parsing'], // TODO(sujal): confirm stack
     process: [
-      { step: 'Idea', text: 'Started from my own need for a simple, honest money tracker.' },
-      { step: 'Design', text: 'Kept the flows short: add, review, adjust — and removed everything else.' },
-      { step: 'Build', text: 'Built the Android app and tested it with real daily use.' },
-      { step: 'Launch', text: 'Published it on the Play Store for anyone to use.' }
+      { step: 'Problem', text: 'Noticed that every payment already sends an SMS, but nobody uses that data.' },
+      { step: 'Engine', text: 'Built a reliable SMS-to-transaction engine that works across many banks.' },
+      { step: 'Intelligence', text: 'Added AI receipt scanning, insights and a money assistant.' },
+      { step: 'Launch', text: 'Published on the Play Store and kept improving from real user feedback.' }
     ],
-    outcome: 'Cashly is live on the Play Store with 100+ downloads. It is a small product, but it is fully mine — from the first sketch to the store listing — and it taught me how to ship, listen to users and keep improving.',
-    gallery: [],
-    cover: null,
+    outcome: 'Cashly is live on the Play Store with 100+ downloads, a 4.2★ average rating and about 90 monthly active devices — a real product used by real people every day.',
+    gallery: ['images/projects/cashly/1.jpg', 'images/projects/cashly/2.jpg', 'images/projects/cashly/3.jpg', 'images/projects/cashly/4.jpg', 'images/projects/cashly/5.jpg', 'images/projects/cashly/6.jpg'],
+    cover: 'images/projects/cashly/cover.jpg',
     links: [
-      { label: 'Play Store', url: 'https://play.google.com/store/apps/dev?id=7016254060856930064' }
+      { label: 'Get it on Play Store', url: 'https://play.google.com/store/apps/details?id=com.dynamisch.expensetracker' }
     ],
     testimonial: null
   },
 
   {
     slug: 'whatsapp-crm',
-    name: 'WhatsApp CRM',
-    tagline: 'One shared WhatsApp inbox, pipeline and automation hub for small teams.',
+    name: 'Flowza',
+    tagline: 'Grow your business on WhatsApp, on autopilot.',
     kind: 'Own product',
     client: null,
     status: 'live',
-    statusLabel: 'Live · Used by paying clients',
+    statusLabel: 'Live · 2 businesses onboard',
     year: '2026',
-    role: 'Product owner · Full-stack engineering',
-    platforms: ['Web'],
+    role: 'Founder · Product & Engineering',
+    platforms: ['Web', 'WhatsApp'],
     categories: ['web', 'automation', 'ai'],
     color: '#0E4A43',
     textOnColor: '#F2EFE9',
     featured: true,
     order: 2,
     metrics: [
-      { value: 2, suffix: '', label: 'Paying clients using it today' }
+      { value: 2, suffix: '', label: 'Client businesses using it' },
+      { value: 15, suffix: '', label: 'Permission areas per role' },
+      { value: 4, suffix: '', label: 'Interface languages' }
     ],
-    summary: 'A complete CRM that runs on the official WhatsApp Business API. A whole team can work from one number: chat with customers, track deals, send broadcasts and automate replies. It is built on an open-source foundation and extended by me, then set up and deployed for clients — two businesses pay for it and use it every day.',
-    problem: 'Small businesses sell and support customers on WhatsApp, but they do it from one phone. Chats get lost, nobody knows who replied, follow-ups are missed, and there is no record of which customer is at which stage.',
-    solution: 'I took a solid open-source WhatsApp CRM foundation (MIT licensed) and shaped it into a product I can deploy for clients. Each business gets its own space with a shared inbox, contacts, sales pipelines, broadcasts, no-code automations and an AI reply assistant — plus features I added for real client needs, such as caller reports that show each caller\'s calls, reached contacts, completed and paid leads, day by day.',
+    summary: 'Flowza is my WhatsApp CRM, sold as a monthly plan to Indian businesses. It brings every customer chat into one team inbox and runs follow-ups, payment reminders, appointment updates and campaigns on autopilot. Two businesses currently use it.',
+    problem: 'Small businesses in India sell on WhatsApp, but they do it by hand: one phone, copy-pasted messages, forgotten follow-ups and leads that go cold because nobody replied in time.',
+    solution: 'I started from an open-source, MIT-licensed CRM foundation and turned it into a product: visual journeys, smart sending, failed-message recovery, a callback desk, custom roles, AI agents, a multilingual inbox and clear monthly pricing — all on the official WhatsApp Business API.',
     features: [
-      { title: 'Shared team inbox', text: 'Many agents work one WhatsApp number, with assignment, status and internal notes on every chat.' },
-      { title: 'Contacts & sales pipelines', text: 'Tags, custom fields and CSV import, plus Kanban pipelines with deals linked to conversations.' },
-      { title: 'Broadcasts', text: 'Send Meta-approved templates to many customers, with delivery and read tracking.' },
-      { title: 'No-code automations', text: 'A visual builder for flows triggered by messages, keywords, new contacts or a schedule.' },
-      { title: 'AI reply assistant', text: 'AI-drafted replies and an optional auto-reply bot that answers from the business\'s own knowledge base.' },
-      { title: 'Caller reports', text: 'Per-caller performance — calls made, reached, completed, paid and still open — tracked day by day.' },
-      { title: 'Roles & real-time dashboard', text: 'Owner, admin, agent and viewer roles, with live response times, volume and pipeline value.' },
-      { title: 'Public API & MCP server', text: 'A REST API with scoped keys and an MCP server, so other tools and AI assistants can work with the CRM.' }
+      { title: 'Shared team inbox', text: 'Every WhatsApp chat in one place, with assignment, presence, quick replies and media.' },
+      { title: 'Journeys', text: 'Visual multi-step funnels with waits, branches, loops, HTTP and code steps — and conversion on every step.' },
+      { title: 'Broadcasts', text: 'Template campaigns to segments, scheduled ahead, with delivery and reply tracking.' },
+      { title: 'Failed-message recovery', text: 'See what Meta refused and why, then resend, schedule or send as text in one click.' },
+      { title: 'AI agents', text: 'AI drafts and auto-replies with the business’s own OpenAI or Anthropic key, grounded in its knowledge base.' },
+      { title: 'Callback desk', text: 'Leads who ask for a call land in a queue with reminders and “no answer” follow-ups.' },
+      { title: 'Custom roles', text: 'None / View / Edit for 15 areas, enforced all the way down to the database.' },
+      { title: 'API, webhooks & MCP', text: 'A public REST API, outbound webhooks and an MCP server to drive the CRM from AI tools.' }
     ],
-    stack: ['Next.js 16', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'pgvector', 'WhatsApp Cloud API', 'Tailwind CSS', 'shadcn/ui', 'React Flow', 'Recharts', 'Vitest', 'Docker', 'MCP'],
+    stack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'pgvector', 'WhatsApp Cloud API', 'Tailwind CSS', 'React Flow', 'Docker', 'MCP'],
     process: [
-      { step: 'Choose the base', text: 'Picked a well-built, MIT-licensed WhatsApp CRM instead of starting from zero, so clients get a stable core fast.' },
-      { step: 'Extend', text: 'Added what clients actually asked for — like caller reports and reminder policies — on top of the core.' },
-      { step: 'Deploy', text: 'Set up each client with their own WhatsApp Business number, database and domain.' },
-      { step: 'Support', text: 'Keep it updated, fix issues quickly and add features as the clients grow.' }
+      { step: 'Foundation', text: 'Chose a solid open-source CRM base instead of rebuilding the basics.' },
+      { step: 'Product', text: 'Added journeys, smart sending, recovery, callback desk and custom roles for real sales teams.' },
+      { step: 'Business', text: 'Branded it as Flowza with simple plans from ₹999 a month.' },
+      { step: 'Clients', text: 'Onboarded two businesses and kept shipping features from their feedback.' }
     ],
-    outcome: 'The CRM is live and two paying clients run their daily WhatsApp sales and support on it. It turned a scattered phone-based process into one shared, trackable system — and it is now a product I can set up for new businesses quickly.',
-    gallery: [],
-    cover: null,
+    outcome: 'Flowza is live at flowza.creoai.in with two businesses running their WhatsApp sales on it. It is my own SaaS product — from code to pricing to onboarding.',
+    gallery: ['images/projects/whatsapp-crm/1.jpg', 'images/projects/whatsapp-crm/2.jpg'],
+    cover: 'images/projects/whatsapp-crm/cover.jpg',
     links: [
-      { label: 'Live app', url: 'https://whatsapp-crm-delta-three.vercel.app' }
+      { label: 'Visit Flowza', url: 'https://flowza.creoai.in' }
     ],
     testimonial: null
   },
@@ -166,46 +173,45 @@ window.PROJECTS = [
   {
     slug: 'springone',
     name: 'SpringOne',
-    tagline: 'A growth and patient-relationship platform for a modern clinic.',
+    tagline: 'Smart patient care for skin & hair clinics.',
     kind: 'Client project',
-    client: 'Spring Clinic',
-    status: 'live',
-    statusLabel: 'Live',
+    client: 'Springs Skin and Cosmetology Laser Clinic',
+    status: 'building',
+    statusLabel: 'Closed testing on Play Store',
     year: '2026',
-    role: 'Full-stack engineering · Product design',
-    platforms: ['Web'],
-    categories: ['web', 'automation', 'ai'],
+    role: 'Full-stack & mobile engineering',
+    platforms: ['Android', 'Web'],
+    categories: ['mobile', 'web', 'automation', 'ai'],
     color: '#1F4A6E',
     textOnColor: '#F2EFE9',
     featured: true,
     order: 4,
-    metrics: [
-      { value: 11, suffix: '', label: 'Modules in one platform' }
-    ],
-    summary: 'SpringOne is a private platform built for Spring Clinic. It keeps patient records, runs follow-ups and campaigns, collects feedback and Google reviews, and helps the clinic plan its social media — all from one calm dashboard.',
-    problem: 'The clinic was growing, but its patient relationships lived in registers and phone contacts. Follow-ups depended on memory, happy patients rarely left reviews, and marketing tasks like posters and social posts took time away from patient care.',
-    solution: 'I built one web platform around the clinic\'s daily work. Staff add patients, and follow-ups are scheduled automatically. After a visit, patients scan a QR code to share feedback and are guided to leave a Google review. Campaigns and WhatsApp messages reach the right patients, while a poster generator, social planner and AI assistant save hours of marketing work.',
+    metrics: [],
+    summary: 'SpringOne is a clinic app built for Springs Skin and Cosmetology Laser Clinic (Spring Clinic). Patients, the doctor’s queue and WhatsApp follow-ups live in one simple app, backed by a web platform for campaigns, reviews and analytics. It is currently in closed testing on the Play Store.',
+    problem: 'A busy skin and hair clinic was managing patients, waiting queues, treatment history and follow-ups across paper files, phones and WhatsApp. Important details like drug allergies were easy to miss.',
+    solution: 'I built a mobile app for the front desk and doctor, plus a web platform for the clinic team. Every patient has a full history, the live queue is visible at a glance, and follow-ups, campaigns and review requests run automatically.',
     features: [
-      { title: 'Patient records', text: 'A clean, searchable record for every patient, with visit history and notes.' },
-      { title: 'Automated follow-ups', text: 'Follow-up reminders are created on time, so no patient is forgotten after treatment.' },
-      { title: 'Feedback & Google reviews', text: 'Patients scan a QR code to share feedback, and happy patients are guided to Google reviews.' },
-      { title: 'Campaigns & WhatsApp', text: 'Plan campaigns and message the right group of patients on WhatsApp.' },
-      { title: 'Social planner & posters', text: 'Plan social media posts and create clinic posters in minutes.' },
-      { title: 'AI assistant', text: 'A built-in assistant that helps staff write messages and find answers quickly.' },
-      { title: 'Analytics dashboard', text: 'Clear charts on patients, follow-ups and feedback, plus a full database view.' }
+      { title: 'Live doctor queue', text: 'Patients waiting, in consultation and the longest wait — visible at once.' },
+      { title: 'Full patient history', text: 'Visits, treatments, records and alerts such as drug allergies on one screen.' },
+      { title: 'One-tap treatments', text: 'Every treatment (HydraFacial, laser hair reduction, PRP and more) is one tap away.' },
+      { title: 'AI case-paper scan', text: 'Photograph a paper case sheet and AI fills in the form.' },
+      { title: 'Daily numbers', text: 'New patients, waiting, average wait and done today, updated live.' },
+      { title: 'WhatsApp follow-ups', text: 'Automated follow-ups, campaigns and reminders over WhatsApp.' },
+      { title: 'Reviews via QR', text: 'Feedback and Google-review collection with a simple QR code.' },
+      { title: 'Marketing tools', text: 'Social media planner, poster generator and analytics dashboard.' }
     ],
-    stack: ['TanStack Start', 'React', 'TypeScript', 'Tailwind CSS', 'Radix / shadcn', 'Firebase', 'Firestore', 'Node.js', 'Framer Motion', 'Recharts'],
+    stack: ['Flutter', 'TanStack Start', 'React', 'TypeScript', 'Firebase', 'Firestore', 'Node.js', 'Tailwind CSS', 'WhatsApp API'], // TODO(sujal): confirm the mobile stack
     process: [
-      { step: 'Listen', text: 'Learned how the clinic team handles patients from first visit to follow-up.' },
-      { step: 'Design', text: 'Designed a calm, clinical interface that is easy to use between appointments.' },
-      { step: 'Build', text: 'Built the platform module by module, starting with patients and follow-ups.' },
-      { step: 'Launch', text: 'Deployed it for the clinic and kept refining it from the team\'s feedback.' }
+      { step: 'Shadow', text: 'Watched how the front desk and doctor really work through a clinic day.' },
+      { step: 'Design', text: 'Designed a calm, simple UI around the queue and the patient file.' },
+      { step: 'Build', text: 'Built the mobile app and the web platform on one shared backend.' },
+      { step: 'Test', text: 'Running closed testing with the clinic team before public launch.' }
     ],
-    outcome: 'Spring Clinic now manages patients, follow-ups, reviews and marketing from one platform. Work that used to live in registers and phones is organised, automatic and easy to measure.',
-    gallery: [],
-    cover: null,
+    outcome: 'SpringOne is in closed testing on the Play Store, with the clinic team using it day to day. It replaces paper files and scattered chats with one place for every patient.',
+    gallery: ['images/projects/springone/1.jpg', 'images/projects/springone/2.jpg', 'images/projects/springone/3.jpg', 'images/projects/springone/4.jpg'],
+    cover: 'images/projects/springone/cover.jpg',
     links: [
-      { label: 'Live platform', url: 'https://spring-clinic.vercel.app' }
+      { label: 'Play Store (closed testing)', url: 'https://play.google.com/store/apps/details?id=com.springclinic.springone' }
     ],
     testimonial: null
   },
@@ -213,13 +219,13 @@ window.PROJECTS = [
   {
     slug: 'weora',
     name: 'Weora',
-    tagline: 'Better meals. Better everyday.',
+    tagline: 'Nourishing your weekdays — home-style meals, delivered.',
     kind: 'Client project',
     client: 'Weora Meals',
     status: 'building',
-    statusLabel: 'In progress · Waitlist open',
+    statusLabel: 'In progress · Ordering live',
     year: '2026',
-    role: 'Design & full-stack engineering',
+    role: 'Product design & full-stack engineering',
     platforms: ['Web'],
     categories: ['web'],
     color: '#A64B30',
@@ -227,39 +233,38 @@ window.PROJECTS = [
     featured: true,
     order: 5,
     metrics: [
-      { value: 3, suffix: '', label: 'Diet choices — Veg, Non-Veg, Jain' }
+      { value: 22, suffix: '', label: 'Service days per plan' },
+      { value: 4, suffix: '', label: 'Daily thali formats' },
+      { value: 200, suffix: '', label: 'Founding member spots' }
     ],
-    summary: 'Weora is a premium, home-style meal service for working professionals in Hinjawadi, Pune. I designed and built its launch website and a founding-member waitlist that learns what each person wants to eat. The project is still in progress.',
-    problem: 'Working professionals in Hinjawadi want food that tastes like home, but most options are either unhealthy or inconsistent. Before launching, Weora needed a website that builds trust and a way to understand real demand.',
-    solution: 'I built a warm, premium landing site in Weora\'s own palette — ivory, evergreen and terracotta — with smooth scrolling and gentle motion. A multi-step waitlist asks about diet, how often people want meals and their budget, and sends every sign-up straight to the team by email.',
+    summary: 'Weora is a home-style meal subscription service for working professionals in Hinjawadi, Pune. I am building its full web platform: the brand site, daily menu, 22-day meal plans, ordering and a founding-member programme.',
+    problem: 'People who move to Hinjawadi for work have long days and late evenings. Cooking becomes one more thing to worry about, and outside food is rarely healthy or consistent.',
+    solution: 'A warm, premium web experience that makes subscribing easy: see today’s meal, compare plans, choose veg, mixed or non-veg, pick lunch, dinner or both, and order — with referrals and a Founding 200 membership built in.',
     features: [
-      { title: 'Premium landing site', text: 'A calm, story-led page with smooth scrolling and soft, scroll-driven animations.' },
-      { title: 'Founding-member waitlist', text: 'A friendly, multi-step questionnaire instead of a long, boring form.' },
-      { title: 'Meal preferences', text: 'Collects diet type (Veg, Non-Veg, Jain), meal frequency and budget.' },
-      { title: 'Instant email alerts', text: 'Server functions send each sign-up to the team by email with Nodemailer.' },
-      { title: 'Validated forms', text: 'React Hook Form and Zod keep every answer clean and complete.' },
-      { title: 'Smart navigation', text: 'The header hides as you scroll down and returns as soon as you scroll up.' }
+      { title: 'Today’s meal', text: 'The day’s home-style thali with what is inside and the price.' },
+      { title: '22-day plans', text: 'Green Everyday, Balanced Choice and Protein Everyday plans with GST-inclusive pricing.' },
+      { title: 'Four thali formats', text: 'Standard Veg, Egg, Double Egg and Chicken, packed in 5-compartment eco containers.' },
+      { title: 'Founding 200', text: 'The first 200 members get a P-series member ID and a year of free delivery.' },
+      { title: 'Refer & earn', text: 'Friends who subscribe with your code — you both get a meal.' },
+      { title: 'Location & slots', text: 'Delivery across Hinjawadi Phase 1 & 2 with fixed lunch and dinner windows.' },
+      { title: 'Orders', text: 'Login, plan selection and order tracking from one account.' }
     ],
-    stack: ['TanStack Start', 'React', 'Vite', 'Tailwind CSS v4', 'Framer Motion', 'Lenis', 'React Hook Form', 'Zod', 'Nodemailer'],
+    stack: ['React', 'TypeScript', 'TanStack', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Lenis', 'React Hook Form', 'Zod', 'Firebase Hosting', 'Nodemailer'],
     process: [
-      { step: 'Brand', text: 'Built the look around Weora\'s ivory, evergreen and terracotta palette.' },
-      { step: 'Story', text: 'Wrote the page to speak to busy professionals who miss home food.' },
-      { step: 'Waitlist', text: 'Designed a short, step-by-step questionnaire to learn real demand.' },
-      { step: 'Next', text: 'The full meal service is still being built, step by step.' }
+      { step: 'Brand', text: 'Shaped a warm brand palette — ivory, evergreen and saffron — that feels like home.' },
+      { step: 'Waitlist', text: 'Launched a landing page and founding-member waitlist to test demand.' },
+      { step: 'Platform', text: 'Built menus, plans, referrals and ordering on top of it.' },
+      { step: 'Launch', text: 'Finishing the last flows before the full launch.' }
     ],
-    outcome: 'The website and waitlist are live and collecting founding members. Every answer helps Weora plan its menu, pricing and delivery before the first meal goes out. Work on the full service continues.',
-    gallery: [
-      'images/projects/weora/1.jpg',
-      'images/projects/weora/2.jpg'
-    ],
+    outcome: 'Weora’s platform is live with menus, plans and ordering, and the final pieces are in progress. It shows how I take a client from an idea and a waitlist to a working product.',
+    gallery: ['images/projects/weora/1.jpg', 'images/projects/weora/2.jpg', 'images/projects/weora/3.jpg'],
     cover: 'images/projects/weora/cover.jpg',
     links: [
-      { label: 'Live site', url: 'https://www.weora.in' }
+      { label: 'Visit Weora', url: 'https://weora-india.web.app' }
     ],
     testimonial: null
   },
 
-  // TODO(sujal): add Delegra description
   {
     // TODO(sujal): confirm CoachIQ description, features and stack (no repo available)
     slug: 'coachiq',
@@ -300,6 +305,7 @@ window.PROJECTS = [
     testimonial: null
   },
 
+  // TODO(sujal): add Delegra description
   {
     slug: 'delegra',
     name: 'Delegra',
@@ -464,8 +470,7 @@ window.PROJECTS = [
       { title: 'Payment flow', text: 'Payment steps and confirmations are handled automatically.' },
       { title: 'Guest feedback', text: 'Feedback is collected after each stay without anyone having to ask.' }
     ],
-    // TODO(sujal): confirm the Amrapali website stack (only n8n + WhatsApp are confirmed)
-    stack: ['n8n', 'WhatsApp API', 'Responsive web design'],
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Framer Motion', 'i18next', 'n8n', 'WhatsApp API'],
     process: [
       { step: 'Brand', text: 'Captured the homestay\'s premium, family-friendly feel in the design.' },
       { step: 'Build', text: 'Built a fast website with galleries, location and contact options.' },
