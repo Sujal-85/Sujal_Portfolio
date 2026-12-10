@@ -272,11 +272,11 @@ window.PROJECTS = [
     name: 'CoachIQ',
     tagline: 'An AI coaching assistant, being proven at work.',
     kind: 'Work POC',
-    client: null,
+    client: 'Dynamisch LLP',
     status: 'building',
     statusLabel: 'Proof of concept · In progress',
     year: '2026',
-    role: 'Engineer · Proof of concept',
+    role: 'Junior Software Engineer · Proof of concept',
     platforms: ['Web'],
     categories: ['web', 'ai'],
     color: '#3A2E1F',
@@ -284,7 +284,7 @@ window.PROJECTS = [
     featured: true,
     order: 6,
     metrics: [],
-    summary: 'CoachIQ is a proof of concept I am building at my office. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
+    summary: 'CoachIQ is a proof of concept I am building at Dynamisch LLP, where I work as a Junior Software Engineer. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
     problem: 'Coaching depends on time and attention, which are hard to scale. The team wanted to know quickly whether AI could help — without committing to a full build first.',
     solution: 'A focused proof of concept: a small, working version of the core idea that the team can try, measure and learn from. More details will be shared once the POC is complete.',
     features: [
@@ -524,9 +524,9 @@ window.PROFILE = {
   ],
 
   experience: [
-    { period: 'Jun 2026 — Present', role: 'Junior Software Engineer · React Native', company: 'Dynamisch LLP', location: 'Hinjawadi, Pune · On-site', impact: 'Building production mobile apps with React Native and Flutter.' },
+    { period: 'Jun 2026 — Present', role: 'Junior Software Engineer · React Native', company: 'Dynamisch LLP', location: 'Hinjawadi, Pune · On-site', impact: 'Building production mobile apps with React Native and Flutter — including the CoachIQ POC.' },
     { period: 'May 2026 — Present', role: 'Founder', company: 'Creoai.ai', location: 'Remote', impact: 'Running my own product studio — Flowza and apps and automations for client businesses.' },
-    { period: 'Dec 2025 — Present', role: 'Full Stack Developer Intern', company: 'Aivalytics', location: 'Remote', impact: 'Building scalable modules and AI/ML API integrations, with 40% faster deployments.' },
+    { period: 'Dec 2025 — Jun 2026', role: 'Full Stack Developer Intern', company: 'Aivalytics', location: 'Remote', impact: 'Building scalable modules and AI/ML API integrations, with 40% faster deployments.' },
     { period: 'Jun 2024', role: 'Web Developer Intern', company: 'Gadre Infotech', location: '', impact: 'Worked in a team of 6, cut server load time by 25% and shipped 10+ features.' }
   ],
 
