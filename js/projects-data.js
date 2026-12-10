@@ -28,7 +28,7 @@ window.PROJECTS = [
     metrics: [
       { value: 2100, suffix: '+', label: 'npm downloads · @fireota/cli (12 mo)' },
       { value: 2000, suffix: '+', label: 'npm downloads · React Native SDK (12 mo)' },
-      { value: 691, suffix: '', label: 'pub.dev downloads · Flutter SDK (30 days)' },
+      { value: 600, suffix: '+', label: 'pub.dev downloads · Flutter SDK' },
       { value: 160, suffix: '/160', label: 'pub.dev points' }
     ],
     summary: 'FireOTA is my over-the-air update platform for React Native and Flutter apps. Teams ship JavaScript and Dart fixes straight to users without waiting for a store review — and every bundle is served from their own cloud storage, not mine.',
@@ -66,6 +66,7 @@ window.PROJECTS = [
 
   {
     slug: 'cashly',
+    logo: 'images/projects/cashly/logo.png',
     name: 'Cashly',
     tagline: 'An expense tracker for India that fills itself in.',
     kind: 'Own product',
@@ -116,6 +117,7 @@ window.PROJECTS = [
 
   {
     slug: 'whatsapp-crm',
+    logo: 'images/projects/whatsapp-crm/logo.png',
     name: 'Flowza',
     tagline: 'Grow your business on WhatsApp, on autopilot.',
     kind: 'Own product',
@@ -167,6 +169,7 @@ window.PROJECTS = [
 
   {
     slug: 'ratnagreen',
+    logo: 'images/projects/ratnagreen/logo.png',
     name: 'Ratnagreen Techno Services',
     tagline: 'A complete digital system for an organic waste management company.',
     kind: 'Client project',
@@ -229,6 +232,7 @@ window.PROJECTS = [
 
   {
     slug: 'springone',
+    logo: 'images/projects/springone/logo.png',
     name: 'SpringOne',
     tagline: 'Smart patient care for skin & hair clinics.',
     kind: 'Client project',
@@ -275,6 +279,7 @@ window.PROJECTS = [
 
   {
     slug: 'weora',
+    logo: 'images/projects/weora/logo.png',
     name: 'Weora',
     tagline: 'Nourishing your weekdays — home-style meals, delivered.',
     kind: 'Client project',
@@ -365,7 +370,7 @@ window.PROJECTS = [
   {
     slug: 'delegra',
     name: 'Delegra',
-    logo: 'images/projects/delegra/logo-dark.svg',
+    logo: 'images/projects/delegra/logo.png',
     tagline: 'Orchestrate every agent — on the AI plans you already have.',
     kind: 'Own product',
     client: null,
@@ -555,6 +560,7 @@ window.PROJECTS = [
 
   {
     slug: 'amrapali',
+    logo: 'images/projects/amrapali/logo.png',
     name: 'Amrapali Homestay',
     tagline: 'A premium brand website with WhatsApp bookings that run on their own.',
     kind: 'Client project',
@@ -614,8 +620,8 @@ window.PROFILE = {
   title: 'Full Stack Developer, Flutter Engineer & Automation builder',
   lead: 'I design & engineer products — apps, CRMs and automations — for real businesses.',
   roles: ['Flutter apps', 'Web platforms', 'WhatsApp automation', 'AI agents'],
-  location: 'Ratnagiri, Maharashtra, India',
-  locationShort: 'Ratnagiri, IN',
+  location: 'Thane, Maharashtra, India',
+  locationShort: 'Thane, IN',
   timezone: 'Asia/Kolkata',
   available: true,
   email: 'khedekarsujay720@gmail.com',
@@ -630,7 +636,7 @@ window.PROFILE = {
   ],
 
   education: [
-    { period: '2022 — 2026', title: 'B.E. Information Technology', place: 'Finolex Academy of Management and Technology', detail: 'CGPA 9.3' },
+    { period: '2022 — 2026', title: 'B.E. Information Technology', place: 'Finolex Academy of Management and Technology', detail: 'CGPA 9.40' },
     { period: 'HSC', title: 'Higher Secondary Certificate', place: 'DBJ College, Chiplun', detail: '85.5%' },
     { period: 'SSC', title: 'Secondary School Certificate', place: 'Paranjape Motiwale Highschool', detail: '94.2% · School rank 1' }
   ],
@@ -681,11 +687,25 @@ window.PROFILE = {
     { value: 10, suffix: '+', label: 'Shipped projects' },
     { value: 5, suffix: '', label: 'Client businesses' },
     { value: 2, suffix: '', label: 'Companies' },
-    { value: 4, suffix: 'K+', label: 'Package downloads (npm)' },
-    { value: 9.3, suffix: '', label: 'CGPA', decimals: 1 }
+    { value: 600, suffix: '+', label: 'Flutter package downloads' },
+    { value: 9.4, suffix: '', label: 'CGPA', decimals: 1 }
   ],
 
   testimonials: [
+    {
+      quote: 'Flowza now runs our whole WhatsApp follow-up — masterclass reminders, lead journeys and replies go out on their own. Sujal built exactly what our team needed and keeps improving it with us.',
+      name: 'Swapnil Gautam',
+      role: 'Transformation Coach · Flowza client',
+      project: 'whatsapp-crm',
+      photo: 'images/testimonials/swapnil_gautam.jpg'
+    },
+    {
+      quote: 'Event enquiries on WhatsApp used to be chaos. With Flowza every lead lands in one inbox, gets tagged and is followed up automatically. Sujal understood our workflow and delivered fast.',
+      name: 'Shamang Events LLP',
+      role: 'Events company · Flowza client',
+      project: 'whatsapp-crm',
+      photo: 'images/testimonials/shamang_events.jpg'
+    },
     {
       quote: 'Sujal digitized our organic waste management with incredible efficiency. His integration of WhatsApp API and automated workflows completely transformed how we handle customer service.',
       name: 'Manish Apte',

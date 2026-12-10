@@ -812,3 +812,30 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
 .band__inner { display: grid; gap: 28px; justify-items: start; }
 .band__title { font-family: var(--font-serif); font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: .95; letter-spacing: -0.03em; margin: 0; max-width: 12em; }
 .band__lead { max-width: 34em; color: rgba(242, 239, 233, .8); margin: 0; }
+
+/* ===== v2.2 — full-bleed images, no coloured frame ===== */
+.cover--img { aspect-ratio: auto; background: transparent; }
+.cover--img img { position: static; height: auto; padding: 0; object-fit: initial; }
+.preview .cover--img { height: 100%; background: var(--ink-2); }
+.preview .cover--img img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: top center; }
+
+/* Intro: keep the title still while the counter climbs */
+.intro__counter, .intro [data-intro-counter] { flex: none; min-width: 3ch; text-align: right; }
+.intro__name { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 700px) {
+  .intro__bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .intro__counter, .intro [data-intro-counter] { align-self: flex-end; }
+}
+
+/* Testimonials: larger, clearer photos & logos */
+.quote__photo { width: 72px; height: 72px; }
+.quote__photo--logo { object-fit: contain; background: #fff; padding: 4px; }
+@media (max-width: 700px) { .quote__photo { width: 60px; height: 60px; } }
+
+/* Experience: company logos */
+.exp__company { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
+.exp__logo { flex: none; width: 32px; height: 32px; border-radius: 8px; object-fit: cover; border: 1px solid var(--line); }
+.exp__logo--mono { display: inline-flex; align-items: center; justify-content: center; background: var(--paper); color: var(--ink); font-family: var(--font-serif); font-size: 1.15rem; }
+.exp__company { display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; row-gap: 2px; align-items: center; }
+.exp__company .muted { grid-column: 2; font-size: .9em; font-weight: 400; }
+.exp__logo { grid-row: span 2; align-self: start; }
