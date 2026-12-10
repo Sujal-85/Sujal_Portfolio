@@ -9,6 +9,62 @@
 window.PROJECTS = [
 
   {
+    slug: 'fireota',
+    name: 'FireOTA',
+    logo: 'images/projects/fireota/logo.png',
+    tagline: 'Ship React Native & Flutter updates in minutes, not app-store weeks.',
+    kind: 'Own product',
+    client: 'Creoai.ai',
+    status: 'live',
+    statusLabel: 'Live · npm & pub.dev packages',
+    year: '2026',
+    role: 'Founder · Product & Engineering',
+    platforms: ['Web', 'Android', 'iOS'],
+    categories: ['mobile', 'web', 'automation'],
+    color: '#2A1A12',
+    textOnColor: '#F7EFE6',
+    featured: true,
+    order: 1,
+    metrics: [
+      { value: 2100, suffix: '+', label: 'npm downloads · @fireota/cli (12 mo)' },
+      { value: 2000, suffix: '+', label: 'npm downloads · React Native SDK (12 mo)' },
+      { value: 691, suffix: '', label: 'pub.dev downloads · Flutter SDK (30 days)' },
+      { value: 160, suffix: '/160', label: 'pub.dev points' }
+    ],
+    summary: 'FireOTA is my over-the-air update platform for React Native and Flutter apps. Teams ship JavaScript and Dart fixes straight to users without waiting for a store review — and every bundle is served from their own cloud storage, not mine.',
+    problem: 'A one-line bug fix in a mobile app can take days to reach users because every change waits for an app-store review. Existing OTA services also hold your code on their servers and charge for storage and bandwidth.',
+    solution: 'FireOTA keeps only the release metadata. Bundles go directly from CI to the team’s own bucket (Firebase, Cloudflare R2, AWS S3, GCS, Azure or MinIO), and the SDK downloads them from there, checks the SHA-256 and applies them on the next launch — with automatic rollback if anything crashes.',
+    features: [
+      { title: 'One-command publish', text: '`npx fireota publish` bundles Hermes bytecode and assets and uploads them to your bucket.' },
+      { title: 'Staged rollouts', text: 'Deterministic per-device buckets: 10% → 25% → 50% → 100%, with no device ever flipping back.' },
+      { title: '1-click rollback', text: 'Revert a channel atomically; devices that crash before start roll back automatically.' },
+      { title: 'Your own storage', text: 'Firebase, Cloudflare R2, AWS S3, GCS, Azure Blob or MinIO — FireOTA never proxies downloads.' },
+      { title: 'React Native & Flutter', text: 'An npm SDK for React Native and a pub.dev plugin with Dart code push on Android.' },
+      { title: 'Teams & roles', text: 'Organizations, five roles and Postgres row-level security for every action.' },
+      { title: 'CI/CD ready', text: 'Scoped API keys, a CLI for GitHub Actions, GitLab, Bitrise and Fastlane, and signed webhooks.' },
+      { title: 'Audit & safety', text: 'Server-side checksums, runtime matching, audit logs and auto-pause on high failure rates.' }
+    ],
+    stack: ['TanStack Start', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Firebase', 'Google Cloud', 'Kotlin', 'Swift', 'Dart', 'Node.js CLI', 'Tailwind CSS'],
+    process: [
+      { step: 'Problem', text: 'Felt the pain of waiting days on store reviews for small fixes.' },
+      { step: 'Architecture', text: 'Split a metadata-only control plane from a customer-owned artifact plane.' },
+      { step: 'SDKs', text: 'Built native SDKs for React Native and Flutter, plus a CI-ready CLI.' },
+      { step: 'Launch', text: 'Published on npm and pub.dev and launched the dashboard at fireota.creoai.in.' }
+    ],
+    outcome: 'FireOTA is live with its dashboard, docs and open-source SDKs. The npm CLI and React Native SDK have passed 2,000 downloads each, and the Flutter plugin scores the full 160/160 pub.dev points.',
+    gallery: ['images/projects/fireota/architecture.jpg', 'images/projects/fireota/1.jpg', 'images/projects/fireota/2.jpg', 'images/projects/fireota/demo.jpg'],
+    cover: 'images/projects/fireota/cover.jpg',
+    links: [
+      { label: 'Visit FireOTA', url: 'https://fireota.creoai.in' },
+      { label: 'npm · @fireota/cli', url: 'https://www.npmjs.com/package/@fireota/cli' },
+      { label: 'npm · @fireota/react-native', url: 'https://www.npmjs.com/package/@fireota/react-native' },
+      { label: 'pub.dev · fireota', url: 'https://pub.dev/packages/fireota' },
+      { label: 'GitHub', url: 'https://github.com/Sujay-Dynamisch/FireOTA' }
+    ],
+    testimonial: null
+  },
+
+  {
     slug: 'cashly',
     name: 'Cashly',
     tagline: 'An expense tracker for India that fills itself in.',
@@ -23,7 +79,7 @@ window.PROJECTS = [
     color: '#1F3D2B',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 1,
+    order: 3,
     metrics: [
       { value: 100, suffix: '+', label: 'Downloads' },
       { value: 4.2, suffix: '★', label: 'Average rating', decimals: 1 },
@@ -124,7 +180,7 @@ window.PROJECTS = [
     color: '#4A5126',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 3,
+    order: 5,
     metrics: [
       { value: 4, suffix: '', label: 'Connected products' }
     ],
@@ -186,7 +242,7 @@ window.PROJECTS = [
     color: '#1F4A6E',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 4,
+    order: 6,
     metrics: [],
     summary: 'SpringOne is a clinic app built for Springs Skin and Cosmetology Laser Clinic (Spring Clinic). Patients, the doctor’s queue and WhatsApp follow-ups live in one simple app, backed by a web platform for campaigns, reviews and analytics. It is currently in closed testing on the Play Store.',
     problem: 'A busy skin and hair clinic was managing patients, waiting queues, treatment history and follow-ups across paper files, phones and WhatsApp. Important details like drug allergies were easy to miss.',
@@ -232,7 +288,7 @@ window.PROJECTS = [
     color: '#A64B30',
     textOnColor: '#FBF6EE',
     featured: true,
-    order: 5,
+    order: 7,
     metrics: [
       { value: 22, suffix: '', label: 'Service days per plan' },
       { value: 4, suffix: '', label: 'Daily thali formats' },
@@ -282,7 +338,7 @@ window.PROJECTS = [
     color: '#3A2E1F',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 6,
+    order: 8,
     metrics: [],
     summary: 'CoachIQ is a proof of concept I am building at Dynamisch LLP, where I work as a Junior Software Engineer. The goal is to test whether an AI assistant can make coaching smarter and easier to scale before it becomes a full product.',
     problem: 'Coaching depends on time and attention, which are hard to scale. The team wanted to know quickly whether AI could help — without committing to a full build first.',
@@ -306,43 +362,99 @@ window.PROJECTS = [
     testimonial: null
   },
 
-  // TODO(sujal): add Delegra description
   {
     slug: 'delegra',
     name: 'Delegra',
-    tagline: 'A small idea, in early exploration.',
+    logo: 'images/projects/delegra/logo-dark.svg',
+    tagline: 'Orchestrate every agent — on the AI plans you already have.',
     kind: 'Own product',
     client: null,
-    status: 'concept',
-    statusLabel: 'Concept · Early exploration',
+    status: 'live',
+    statusLabel: 'Open source · Runs locally',
     year: '2026',
-    role: 'Founder · Concept & design',
-    platforms: ['To be decided'],
-    categories: ['web'],
-    color: '#2C2638',
+    role: 'Creator · Design & Engineering',
+    platforms: ['Web'],
+    categories: ['web', 'ai', 'automation'],
+    color: '#1B1640',
     textOnColor: '#F2EFE9',
     featured: true,
-    order: 7,
-    metrics: [],
-    summary: 'Delegra is an early-stage idea I am exploring. It is still small and still taking shape — details are coming soon.',
-    problem: 'Every product starts with a question worth answering. For Delegra, I am still shaping that question and testing whether it matters to real people.',
-    solution: 'Right now the work is research, sketches and small experiments. I will share more once the idea is clear and tested.',
+    order: 4,
+    metrics: [
+      { value: 18, suffix: '', label: 'Ready-made specialist agents' },
+      { value: 0, suffix: '', label: 'API keys needed' }
+    ],
+    summary: 'Delegra is a local web app that runs Claude Code and Antigravity agents across any project on your computer — using the AI plans you already pay for, with no API keys. You split work into steps and give each step to the cheapest agent that can do it well.',
+    problem: 'Most coding work does not need the most expensive model, but switching models by hand is slow, and running agents through APIs means surprise bills and stored keys.',
+    solution: 'Delegra drives the Claude Code and Antigravity CLIs that are already signed in on your machine. An n8n-style workflow editor routes each step to the right model and effort level — Haiku or Gemini Flash to research, Sonnet to build, Opus to review — and you watch it all happen live.',
     features: [
-      { title: 'Early research', text: 'Talking to people and checking whether the problem is real.' },
-      { title: 'Sketches', text: 'Rough flows and screens to test the idea quickly.' },
-      { title: 'Small experiments', text: 'Tiny prototypes to learn before building anything big.' },
-      { title: 'More soon', text: 'Details will be added here as the idea grows.' }
+      { title: 'Workflow editor', text: 'An n8n-style canvas with Trigger, Claude agent, If, Merge and Sticky note nodes, each with its own model and file access.' },
+      { title: 'Model router', text: 'Give every step the cheapest model and effort level that can do it well.' },
+      { title: 'Agent library', text: '18 specialists — Tech Lead, Architect, QA, Security Reviewer, Debugger, DevOps and more.' },
+      { title: 'Project chat', text: 'Chats are Claude Code sessions, so they continue in the terminal or IDE.' },
+      { title: 'Tasks & executions', text: 'Live activity, changed files, tokens and duration, with Run, Stop and Re-run.' },
+      { title: 'Access levels', text: 'Read only, Edit files or Full access per project — credentials are never stored.' },
+      { title: 'Analytics', text: 'Token use by model, success rate and 7-day activity.' }
     ],
-    stack: [],
+    stack: ['Next.js 16', 'React', 'TypeScript', 'Tailwind CSS 4', 'React Flow', 'shadcn/ui', 'Claude Code CLI', 'Antigravity CLI'],
     process: [
-      { step: 'Explore', text: 'Understand the problem and the people who have it.' },
-      { step: 'Sketch', text: 'Turn the idea into simple flows and screens.' },
-      { step: 'Test', text: 'Try small prototypes and decide what to build next.' }
+      { step: 'Idea', text: 'Wanted to use cheaper models for simple steps without juggling terminals.' },
+      { step: 'Engine', text: 'Built a local runner that starts one CLI process per step with safe defaults.' },
+      { step: 'Editor', text: 'Added an n8n-style canvas, agent library and live execution view.' },
+      { step: 'Open source', text: 'Released it on GitHub with a step-by-step guide inside the app.' }
     ],
-    outcome: 'Delegra is still a concept. This page will grow as the idea does.',
+    outcome: 'Delegra runs entirely on your own machine and turns several AI subscriptions into one coordinated team of agents — token-lean by design.',
+    gallery: ['images/projects/delegra/1.jpg', 'images/projects/delegra/2.jpg', 'images/projects/delegra/3.jpg'],
+    cover: 'images/projects/delegra/cover.jpg',
+    links: [
+      { label: 'GitHub', url: 'https://github.com/Sujay-Dynamisch/Delegra' }
+    ],
+    testimonial: null
+  },
+
+  {
+    slug: 'open-source',
+    name: 'Open-source packages',
+    tagline: 'Flutter & Dart packages on pub.dev, published by creoai.in.',
+    kind: 'Open source',
+    client: 'Creoai.ai',
+    status: 'live',
+    statusLabel: 'Live on pub.dev · 160/160 points',
+    year: '2026',
+    role: 'Author & maintainer',
+    platforms: ['Android', 'iOS', 'Web', 'Desktop'],
+    categories: ['mobile', 'ai'],
+    color: '#14304A',
+    textOnColor: '#F2EFE9',
+    featured: true,
+    order: 9,
+    metrics: [
+      { value: 3, suffix: '', label: 'Published packages' },
+      { value: 160, suffix: '/160', label: 'pub.dev points each' },
+      { value: 1200, suffix: '+', label: 'Downloads in 30 days' }
+    ],
+    summary: 'Three Flutter and Dart packages I publish on pub.dev under the verified creoai.in publisher. Each one scores the full 160/160 pub.dev points.',
+    problem: 'Flutter developers keep rebuilding the same hard pieces — OTA updates, AI chat screens and good rules for AI coding agents.',
+    solution: 'I package what I build into reusable, well-documented libraries with MIT licenses, so other developers can add these features in minutes.',
+    features: [
+      { title: 'fireota', text: 'Over-the-air updates for Flutter: Dart code push on Android, asset and config updates on Android and iOS, signed releases, staged rollouts and rollback.' },
+      { title: 'omnichat_ui', text: 'A complete AI chat app in one Flutter widget — streaming, saved conversations and any provider (OpenAI, Anthropic, Gemini, Ollama).' },
+      { title: 'flutter_agent_skills', text: 'Flutter-aware skills and project rules for AI coding agents like Claude Code and Codex, installed with one command.' },
+      { title: 'Quality first', text: 'Full 160/160 pub.dev points, null-safe, Dart 3 and multi-platform.' }
+    ],
+    stack: ['Flutter', 'Dart', 'Kotlin', 'Swift', 'pub.dev'],
+    process: [
+      { step: 'Extract', text: 'Pulled reusable pieces out of real products.' },
+      { step: 'Polish', text: 'Wrote docs, examples and tests to reach full pub.dev points.' },
+      { step: 'Publish', text: 'Released under the verified creoai.in publisher with MIT licenses.' }
+    ],
+    outcome: 'Three packages live on pub.dev with 1,200+ downloads in the last 30 days and the maximum pub.dev score.',
     gallery: [],
-    cover: null,
-    links: [],
+    cover: 'images/projects/packages/cover.jpg',
+    links: [
+      { label: 'fireota', url: 'https://pub.dev/packages/fireota' },
+      { label: 'omnichat_ui', url: 'https://pub.dev/packages/omnichat_ui' },
+      { label: 'flutter_agent_skills', url: 'https://pub.dev/packages/flutter_agent_skills' }
+    ],
     testimonial: null
   },
 
@@ -360,8 +472,8 @@ window.PROJECTS = [
     categories: ['mobile', 'web'],
     color: '#5B3A22',
     textOnColor: '#F2EFE9',
-    featured: true,
-    order: 8,
+    featured: false,
+    order: 10,
     metrics: [
       { value: 60, suffix: '%+', label: 'Less manual work' }
     ],
@@ -409,7 +521,7 @@ window.PROJECTS = [
     color: '#2F3034',
     textOnColor: '#F2EFE9',
     featured: false,
-    order: 9,
+    order: 11,
     metrics: [],
     summary: 'WebTestPro is an AI web-testing platform that checks a website for performance, SEO, accessibility and security issues. I built it as a college project — from the interface to the automated testing pipeline.',
     problem: 'Testing a website properly takes many tools and a lot of time. Reports are long and technical, and teams often do not know what to fix first.',
@@ -456,7 +568,7 @@ window.PROJECTS = [
     color: '#D9C9A6',
     textOnColor: '#16302F',
     featured: false,
-    order: 10,
+    order: 12,
     metrics: [
       { value: 3, suffix: '', label: 'Automated flows — booking, payment, feedback' }
     ],
@@ -569,7 +681,7 @@ window.PROFILE = {
     { value: 10, suffix: '+', label: 'Shipped projects' },
     { value: 5, suffix: '', label: 'Client businesses' },
     { value: 2, suffix: '', label: 'Companies' },
-    { value: 100, suffix: '+', label: 'App downloads (Cashly)' },
+    { value: 4, suffix: 'K+', label: 'Package downloads (npm)' },
     { value: 9.3, suffix: '', label: 'CGPA', decimals: 1 }
   ],
 

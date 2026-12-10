@@ -798,3 +798,44 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .wcard__media:has(.wcard__img) { aspect-ratio: 16 / 11; }
 .wcard__img img { padding: 5%; }
 .case-hero--bg::after { opacity: .84; }
+
+/* Work page header on the night-lake background */
+.work-hero-bg { position: relative; isolation: isolate; background: url(../images/bg_1.jpg) center 45% / cover no-repeat; }
+.work-hero-bg::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(14, 14, 14, .62); }
+/* Project logos */
+.wcard__name { display: flex; align-items: center; gap: 12px; }
+.wcard__logo { width: 28px; height: 28px; object-fit: contain; border-radius: 7px; background: var(--paper); padding: 3px; flex: none; }
+.case-hero__logo { display: block; width: clamp(56px, 6vw, 80px); height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 18px; background: var(--paper); padding: 10px; margin-bottom: 24px; }
+.case-hero--bg::before { filter: blur(22px) saturate(1.2); inset: -8%; }
+.case-hero--bg::after { opacity: .9; }
+
+/* ===== Case hero v3: sharp photo background + floating project preview ===== */
+.case-hero--photo { position: relative; isolation: isolate; overflow: hidden; }
+.case-hero--photo::before {
+  content: ""; position: absolute; inset: 0; z-index: -2;
+  background: url(../images/bg_1.jpg) center 42% / cover no-repeat;
+}
+.case-hero--photo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--c); opacity: .74; }
+.case-hero--light::after { opacity: .9; }
+.case-hero__top { margin-bottom: clamp(48px, 6vw, 96px); }
+.case-hero__top .case-hero__sub { margin-bottom: 0; }
+.case-hero__top--shot {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 5vw, 88px); align-items: center;
+}
+.case-hero__top--shot .case-hero__sub { flex-direction: column; align-items: flex-start; gap: 20px; }
+.case-hero__shot {
+  margin: 0; border-radius: 12px; overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .22);
+  background: #0E0E0E;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, .35);
+  transform: perspective(1600px) rotateY(-9deg) rotateX(4deg) rotateZ(1deg);
+  transition: transform 1.2s var(--w-ease, cubic-bezier(.22,1,.36,1));
+}
+.case-hero__shot:hover { transform: perspective(1600px) rotateY(0) rotateX(0) rotateZ(0); }
+.case-hero__shot img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  .case-hero__top--shot { grid-template-columns: 1fr; }
+  .case-hero__shot { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .case-hero__shot { transform: none; transition: none; } }
