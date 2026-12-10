@@ -435,7 +435,7 @@
           var num = Number(m.value);
           var isNum = isFinite(num) && String(m.value).trim() !== '';
           var val = isNum
-            ? '<span class="case-metric__value" data-count="' + esc(num) + '"' + (m.suffix ? ' data-suffix="' + esc(m.suffix) + '"' : '') + '>' + esc(num) + esc(m.suffix || '') + '</span>'
+            ? '<span class="case-metric__value" data-count="' + esc(num) + '"' + (m.suffix ? ' data-suffix="' + esc(m.suffix) + '"' : '') + (m.decimals ? ' data-decimals="' + esc(m.decimals) + '"' : '') + '>' + esc(num) + esc(m.suffix || '') + '</span>'
             : '<span class="case-metric__value">' + esc(m.value) + esc(m.suffix || '') + '</span>';
           return '<li class="case-metric">' + val + '<span class="case-metric__label mono">' + esc(m.label || '') + '</span></li>';
         }).join('') +
@@ -559,6 +559,15 @@
     initNavOnHero($('[data-case-hero]', root), p);
     initProcess(root);
     if (gallery.length) initLightbox(root, gallery, p);
+    // Portrait (phone) screenshots: switch the gallery to a row of phone frames
+    $$('.gallery__img', root).forEach(function (im) {
+      function check() {
+        if (im.naturalHeight > im.naturalWidth * 1.15) {
+          var g = im.closest('.gallery'); if (g && !g.classList.contains('gallery--phones')) { g.classList.add('gallery--phones'); if (window.Core) Core.refresh(); }
+        }
+      }
+      if (im.complete && im.naturalWidth) check(); else im.addEventListener('load', check);
+    });
     coreInit(root);
     refreshOnImages(root);
   }

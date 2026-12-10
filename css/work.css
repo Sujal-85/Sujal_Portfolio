@@ -601,8 +601,17 @@ html:not(.js) .process__fill { transform: none; }
 }
 .gallery__btn:hover .gallery__img, .gallery__btn:focus-visible .gallery__img { transform: scale(1.03); }
 .gallery__cap { display: block; margin-top: 12px; color: var(--muted); }
+/* Phone screenshots: even row of portrait frames, never cropped */
+.gallery--phones { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); }
+.gallery--phones .gallery__item { grid-column: auto; margin-top: 0 !important; }
+.gallery--phones .gallery__item:nth-child(even) { transform: translateY(clamp(0px, 4vw, 56px)); }
+.gallery--phones .gallery__btn { aspect-ratio: 9 / 16; }
+.gallery--phones .gallery__img { object-fit: contain; object-position: center; }
+@media (max-width: 900px) { .gallery--phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) {
   .gallery { grid-template-columns: 1fr; }
+  .gallery.gallery--phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery--phones .gallery__item--sm .gallery__btn { aspect-ratio: 9 / 16; }
   .gallery__item--sm:nth-of-type(3n) { margin-top: 0; }
   .gallery__item--sm .gallery__btn { aspect-ratio: 16 / 10; }
 }
