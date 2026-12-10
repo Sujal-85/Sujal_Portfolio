@@ -76,8 +76,9 @@ window.PROJECTS = [
     order: 2,
     metrics: [
       { value: 2, suffix: '', label: 'Client businesses using it' },
-      { value: 15, suffix: '', label: 'Permission areas per role' },
-      { value: 4, suffix: '', label: 'Interface languages' }
+      { value: 32, suffix: 'K+', label: 'Messages sent in 30 days (one client)' },
+      { value: 4300, suffix: '+', label: 'Leads through one webinar funnel' },
+      { value: 5.4, suffix: 'M', label: 'AI tokens used by auto-replies', decimals: 1 }
     ],
     summary: 'Flowza is my WhatsApp CRM, sold as a monthly plan to Indian businesses. It brings every customer chat into one team inbox and runs follow-ups, payment reminders, appointment updates and campaigns on autopilot. Two businesses currently use it.',
     problem: 'Small businesses in India sell on WhatsApp, but they do it by hand: one phone, copy-pasted messages, forgotten follow-ups and leads that go cold because nobody replied in time.',
@@ -99,9 +100,9 @@ window.PROJECTS = [
       { step: 'Business', text: 'Branded it as Flowza with simple plans from ₹999 a month.' },
       { step: 'Clients', text: 'Onboarded two businesses and kept shipping features from their feedback.' }
     ],
-    outcome: 'Flowza is live at flowza.creoai.in with two businesses running their WhatsApp sales on it. It is my own SaaS product — from code to pricing to onboarding.',
-    gallery: ['images/projects/whatsapp-crm/1.jpg', 'images/projects/whatsapp-crm/2.jpg'],
-    cover: 'images/projects/whatsapp-crm/cover.jpg',
+    outcome: 'Flowza is live at flowza.creoai.in with two businesses running their WhatsApp sales on it. For one client alone it sent 32,000+ messages in 30 days and moved 4,300+ webinar leads through an automated funnel, with the AI agent handling replies around the clock. It is my own SaaS product — from code to pricing to onboarding.',
+    gallery: ['images/projects/whatsapp-crm/funnel.jpg', 'images/projects/whatsapp-crm/journeys.jpg', 'images/projects/whatsapp-crm/ai-agents.jpg', 'images/projects/whatsapp-crm/inbox.jpg', 'images/projects/whatsapp-crm/cover.jpg', 'images/projects/whatsapp-crm/2.jpg'],
+    cover: 'images/projects/whatsapp-crm/dashboard.jpg',
     links: [
       { label: 'Visit Flowza', url: 'https://flowza.creoai.in' }
     ],
