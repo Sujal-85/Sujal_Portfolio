@@ -51,8 +51,8 @@
 .hero__line {
   display: block;
   overflow: hidden;
-  padding: 0 .12em .1em 0;
-  margin-bottom: -.1em;
+  padding: 0 .12em .22em 0;
+  margin-bottom: -.22em;
 }
 .hero__line > span { display: inline-block; will-change: transform; }
 .hero__line--2 { padding-left: clamp(1.2ch, 1.9em, 22vw); }
@@ -153,7 +153,7 @@
 }
 
 /* hero entrance (JS adds .is-in after core:ready) */
-html.js .hero__line > span { transform: translateY(140%); transition: transform 1.3s var(--ease); }
+html.js .hero__line > span { transform: translateY(160%); transition: transform 1.3s var(--ease); }
 html.js .hero__line--2 > span { transition-delay: .1s; }
 html.js .hero__fade { opacity: 0; transform: translateY(18px); transition: opacity 1s var(--ease) .45s, transform 1s var(--ease) .45s, color .3s; }
 html.js .hero__frame { clip-path: inset(100% 0 0 0); transition: clip-path 1.4s var(--ease) .2s; }
@@ -502,7 +502,7 @@ html.js .hero.is-in .hero__bottom .hero__fade { transition-delay: .7s; }
   line-height: 1.08;
   letter-spacing: -0.02em;
 }
-.q-line { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.q-line { display: block; overflow: hidden; padding-bottom: .22em; margin-bottom: -.22em; }
 .q-line__in { display: block; }
 .quote__by { display: flex; align-items: center; gap: 16px; margin-top: clamp(32px, 4vw, 56px); }
 .quote__by strong { display: block; font-weight: 500; }
