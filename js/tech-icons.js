@@ -10,7 +10,7 @@
     [/shadcn/i, 'shadcnui.svg'], [/framer/i, 'framer.svg'], [/gsap|greensock/i, 'greensock.svg'], [/zod/i, 'zod.svg'],
     [/i18next/i, 'i18next.svg'], [/firebase|firestore|cloud functions/i, 'firebase.svg'], [/supabase/i, 'supabase.svg'],
     [/postgres|pgvector/i, 'postgresql.svg'], [/mongo/i, 'mongodb.svg'], [/mysql/i, 'mysql.svg'],
-    [/google cloud|gcp|cloud run/i, 'googlecloud.svg'], [/docker/i, 'docker.svg'], [/vercel/i, 'vercel.svg'],
+    [/cloud run/i, 'googlecloudrun.svg'], [/google cloud|gcp/i, 'googlecloud.svg'], [/\baws\b|amazon web/i, 'aws.svg'], [/docker/i, 'docker.svg'], [/vercel/i, 'vercel.svg'],
     [/whatsapp/i, 'whatsapp.svg'], [/gemini/i, 'googlegemini.svg'], [/claude|anthropic/i, 'claude.svg'],
     [/\bmcp\b|model context/i, 'modelcontextprotocol.svg'], [/n8n/i, 'n8n.png'], [/playwright/i, 'playwright.svg'],
     [/figma/i, 'figma.svg'], [/github/i, 'github.svg'], [/\bgit\b/i, 'git.svg']
