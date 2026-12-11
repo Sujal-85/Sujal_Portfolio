@@ -52,7 +52,7 @@ window.PROJECTS = [
       { step: 'Launch', text: 'Published on npm and pub.dev and launched the dashboard at fireota.creoai.in.' }
     ],
     outcome: 'FireOTA is live with its dashboard, docs and open-source SDKs. The npm CLI and React Native SDK have passed 2,000 downloads each, and the Flutter plugin scores the full 160/160 pub.dev points.',
-    gallery: ['images/projects/fireota/architecture.jpg', 'images/projects/fireota/1.jpg', 'images/projects/fireota/2.jpg', 'images/projects/fireota/demo.jpg'],
+    gallery: ['images/projects/fireota/architecture.webp', 'images/projects/fireota/agents.jpg', 'images/projects/fireota/storage.jpg', 'images/projects/fireota/comparison.jpg', 'images/projects/fireota/docs.jpg'],
     cover: 'images/projects/fireota/cover.jpg',
     links: [
       { label: 'Visit FireOTA', url: 'https://fireota.creoai.in' },
@@ -274,7 +274,12 @@ window.PROJECTS = [
     links: [
       { label: 'Play Store (closed testing)', url: 'https://play.google.com/store/apps/details?id=com.springclinic.springone' }
     ],
-    testimonial: null
+    testimonial: {
+      quote: 'SpringOne put our patient records, the doctor’s queue and WhatsApp follow-ups in one simple app. Our team uses it every day, and Sujal understood how a clinic actually runs.',
+      name: 'Spring Clinic',
+      role: 'Springs Skin & Cosmetology Laser Clinic',
+      photo: 'images/testimonials/spring_clinic.jpg'
+    }
   },
 
   {
@@ -727,6 +732,15 @@ window.PROFILE = {
       role: 'Amrapali Homestay',
       project: 'amrapali',
       photo: 'images/testimonials/prashant_paranjape.png'
+    },
+    {
+      // TODO(sujal): confirm this wording with Spring Clinic before going live
+      quote: 'SpringOne put our patient records, the doctor’s queue and WhatsApp follow-ups in one simple app. Our team uses it every day, and Sujal understood how a clinic actually runs.',
+      name: 'Spring Clinic',
+      role: 'Springs Skin & Cosmetology Laser Clinic · SpringOne',
+      project: 'springone',
+      photo: 'images/testimonials/spring_clinic.jpg',
+      logo: true
     }
   ]
 };

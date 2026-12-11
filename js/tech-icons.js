@@ -5,7 +5,7 @@
     [/^react native|expo/i, 'reactnative.svg'], [/react flow|xyflow/i, 'xyflow.svg'], [/react hook form/i, 'reacthookform.svg'],
     [/tanstack/i, 'tanstack.svg'], [/^react/i, 'react.svg'], [/next\.?js/i, 'nextjs.svg'],
     [/typescript/i, 'typescript.svg'], [/javascript/i, 'javascript.svg'], [/node/i, 'nodejs.svg'], [/express/i, 'express.svg'],
-    [/python/i, 'python.svg'], [/flask/i, 'flask.svg'], [/flutter|shorebird/i, 'flutter.svg'], [/dart|pub\.dev/i, 'dart.svg'],
+    [/python/i, 'python.svg'], [/flask/i, 'flask.svg'], [/shorebird/i, 'shorebird.svg'], [/google maps/i, 'googlemaps.svg'], [/flutter|pub\.dev/i, 'flutter.svg'], [/dart/i, 'dart.svg'],
     [/kotlin/i, 'kotlin.svg'], [/swift/i, 'swift.svg'], [/vite/i, 'vite.svg'], [/tailwind/i, 'tailwindcss.svg'],
     [/shadcn/i, 'shadcnui.svg'], [/framer/i, 'framer.svg'], [/gsap|greensock/i, 'greensock.svg'], [/zod/i, 'zod.svg'],
     [/i18next/i, 'i18next.svg'], [/firebase|firestore|cloud functions/i, 'firebase.svg'], [/supabase/i, 'supabase.svg'],
