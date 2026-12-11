@@ -280,7 +280,7 @@
       return;
     }
     if (!hasGsap) { ioReveal(el); return; }
-    gsap.set(lines, { yPercent: 110 });
+    gsap.set(lines, { yPercent: 140 });
     var delay = parseFloat(el.getAttribute('data-delay')) || 0;
     var cfg = {
       yPercent: 0,

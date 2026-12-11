@@ -738,7 +738,7 @@ html.js [data-reveal] { opacity: 0; transform: translateY(40px); }
 html.js [data-reveal-stagger] > * { opacity: 0; transform: translateY(40px); }
 html.js [data-split] { visibility: hidden; }
 html.js [data-split].is-split { visibility: visible; }
-html.js [data-split] .line { transform: translateY(110%); }
+html.js [data-split] .line { transform: translateY(140%); }
 html.js [data-split].is-revealed .line { transform: none; }
 
 /* reveal-done fallbacks (also used by JS when GSAP is unavailable) */
