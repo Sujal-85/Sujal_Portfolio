@@ -284,14 +284,14 @@
     var delay = parseFloat(el.getAttribute('data-delay')) || 0;
     var cfg = {
       yPercent: 0,
-      duration: 0.7,
+      duration: 0.55,
       ease: EASE,
-      stagger: 0.05,
+      stagger: 0.04,
       delay: delay,
       onComplete: function () { el.classList.add('is-revealed'); gsap.set(lines, { clearProps: 'transform' }); }
     };
     if (el._splitTween) { el._splitTween.scrollTrigger && el._splitTween.scrollTrigger.kill(); el._splitTween.kill(); }
-    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top 97%', once: true };
+    if (hasST) cfg.scrollTrigger = { trigger: el, start: 'top bottom', once: true };
     el._splitTween = gsap.to(lines, cfg);
   }
 
