@@ -729,7 +729,7 @@ html:not(.js) .intro { display: none; }
 }
 
 /* ---------- 14. Reveal initial states (only when JS is running) ---------- */
-.line-mask { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
+.line-mask { display: block; overflow: hidden; padding-bottom: .22em; margin-bottom: -.22em; }
 .line { display: block; }
 /* inline splits (e.g. inside a <span>) keep their own flow */
 .line-mask--inline { display: inline-block; vertical-align: top; }
@@ -738,7 +738,7 @@ html.js [data-reveal] { opacity: 0; transform: translateY(40px); }
 html.js [data-reveal-stagger] > * { opacity: 0; transform: translateY(40px); }
 html.js [data-split] { visibility: hidden; }
 html.js [data-split].is-split { visibility: visible; }
-html.js [data-split] .line { transform: translateY(140%); }
+html.js [data-split] .line { transform: translateY(160%); }
 html.js [data-split].is-revealed .line { transform: none; }
 
 /* reveal-done fallbacks (also used by JS when GSAP is unavailable) */

@@ -353,7 +353,7 @@
       var inLines = splitLines($('.quote__text', to));
       var outBy = $('.quote__by', from);
       var inBy = $('.quote__by', to);
-      gsap.set(inLines, { yPercent: 140 });
+      gsap.set(inLines, { yPercent: 160 });
       gsap.set(inBy, { autoAlpha: 0, y: 12 });
       var tl = gsap.timeline({
         defaults: { ease: EASE },
@@ -362,7 +362,7 @@
           gsap.set([outLines, outBy], { clearProps: 'all' });
         }
       });
-      tl.to(outLines, { yPercent: -140, duration: 0.6, stagger: 0.04, ease: 'power3.in' })
+      tl.to(outLines, { yPercent: -160, duration: 0.6, stagger: 0.04, ease: 'power3.in' })
         .to(outBy, { autoAlpha: 0, y: -8, duration: 0.4 }, 0)
         .add(function () {
           from.classList.remove('is-active'); from.setAttribute('aria-hidden', 'true');
